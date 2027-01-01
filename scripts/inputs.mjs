@@ -29,6 +29,7 @@ export function context({ cfg, questions, doc, support }, release) {
     rights: describeRights(cfg, doc, { release, url }), attribution: cfg.attribution, licences: cfg.licences, unlicensed: cfg.no_licence_yet, support,
     stats: stats(doc), outline: outline(doc), sampleFile: doc.sample ? 'manifesto-sample.md' : 'manifesto-beta.md',
     editionLine: doc.edition_line || `Edition ${doc.edition}`, temporary: /^local-/.test(doc.edition),
+    afterDiscussion: (id) => cfg.after_reading_discussions?.edition === doc.edition ? cfg.after_reading_discussions.links[id] : null,
     // A paragraph is offered for a question only after someone has checked it in this edition.
     passage: (q) => (q.passage_id && q.verified_for_edition === doc.edition ? q.passage_id : null),
   };

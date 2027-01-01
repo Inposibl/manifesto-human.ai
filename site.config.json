@@ -69,5 +69,12 @@
     "counterexamples": "https://github.com/Inposibl/manifesto-human.ai/discussions/new?category=counterexamples",
     "research_requests": "https://github.com/Inposibl/manifesto-human.ai/discussions/new?category=research-requests",
     "alternative_approaches": "https://github.com/Inposibl/manifesto-human.ai/discussions/new?category=alternative-approaches"
+  },
+  "after_reading_discussions": {
+    "edition": "beta-1.0",
+    "links": {
+      "need-to-develop": "https://github.com/Inposibl/manifesto-human.ai/discussions/8",
+      "limits-of-care": "https://github.com/Inposibl/manifesto-human.ai/discussions/9"
+    }
   }
 }

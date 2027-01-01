@@ -12,7 +12,7 @@ export const write = (f, t) => (writeFileSync(f, t), f);
 export const blankQuestions = () => JSON.parse(read(`${root}/questions/questions.json`)).map((q) => ({ ...q, passage_id: null, verified_for_edition: null, discussion_url: null }));
 export const blankConfig = () => {
   const c = JSON.parse(read(`${root}/site.config.json`));
-  c.canonical_origin = null; c.rights_confirmed_for_edition = null;
+  c.canonical_origin = null; c.rights_confirmed_for_edition = null; delete c.after_reading_discussions;
   c.github = Object.fromEntries(Object.keys(c.github).map(k => [k, null]));
   return c;
 };

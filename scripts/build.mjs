@@ -26,6 +26,15 @@ const shape = { repository: '', source: '/(tree|blob)/[\\w./-]+', contributors: 
 const address = (k, v, rest, what) => { const home = repo.exec(v)?.[0]; if (!home) problems.push(`GitHub address for ${k} is not a https://github.com/ address of a repository.`); else { homes.add(home.toLowerCase()); if (!new RegExp(`^${rest}$`).test(v.slice(home.length))) problems.push(`GitHub address for ${k} is not ${what}.`); } };
 for (const [k, v] of Object.entries(cfg.github)) if (v) { const slug = k.replaceAll('_', '-'); address(k, v, shape[k] ?? `/discussions/(new\\?category=|categories/)${slug}`, k in shape ? 'the kind of page it should be' : `the address of the category "${slug}"`); }
 for (const q of questions) if (q.discussion_url) address(`question ${q.id}`, q.discussion_url, '/discussions/\\d+', 'one discussion. It has to end in a number');
+const after = cfg.after_reading_discussions;
+if (after && after.edition === doc.edition) {
+  const expectedIds = (doc.after?.units || []).map(u => u.id);
+  const links = after.links || {};
+  if (!expectedIds.length || Object.keys(links).length !== expectedIds.length || expectedIds.some(id => typeof links[id] !== 'string' || !links[id])) problems.push('Final question discussion links must match exactly the questions of this edition.');
+  const addresses = Object.values(links);
+  if (new Set(addresses).size !== addresses.length || addresses.some(v => questions.some(q => q.discussion_url === v))) problems.push('Final questions must have separate discussions, distinct from editorial questions.');
+  for (const [id, v] of Object.entries(links)) if (typeof v === 'string' && v) address(`final question ${id}`, v, '/discussions/\\d+', 'one discussion. It has to end in a number');
+} else if (after && release) problems.push('Final question discussion links were not checked for this edition.');
 if (homes.size > 1) problems.push(`The GitHub addresses belong to different repositories: ${[...homes].join(', ')}.`);
 const qr = {};
 for (const a of support.assets) try {
