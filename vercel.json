@@ -17,10 +17,12 @@
     { "source": "/(.*)", "missing": [{ "type": "host", "value": "manifesto-human.ai" }], "headers": [
       { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
     ] },
-    { "source": "/manifesto.md", "headers": [{ "key": "Content-Type", "value": "text/markdown; charset=utf-8" }] },
+    { "source": "/manifesto.md", "headers": [{ "key": "Content-Type", "value": "text/markdown; charset=utf-8" }, { "key": "Link", "value": "<https://manifesto-human.ai/manifesto>; rel=\"canonical\"" }] },
+    { "source": "/sitemap.xml", "headers": [{ "key": "Content-Type", "value": "application/xml; charset=utf-8" }] },
+    { "source": "/robots.txt", "headers": [{ "key": "Content-Type", "value": "text/plain; charset=utf-8" }] },
     { "source": "/licences/(.*)", "headers": [{ "key": "Content-Type", "value": "text/plain; charset=utf-8" }] },
     { "source": "/llms.txt", "headers": [{ "key": "Content-Type", "value": "text/plain; charset=utf-8" }] },
     { "source": "/project.json", "headers": [{ "key": "Content-Type", "value": "application/json; charset=utf-8" }] },
-    { "source": "/downloads/manifesto.html", "headers": [{ "key": "Content-Disposition", "value": "attachment; filename=\"manifesto.html\"" }] }
+    { "source": "/downloads/manifesto.html", "headers": [{ "key": "Content-Disposition", "value": "attachment; filename=\"manifesto.html\"" }, { "key": "Link", "value": "<https://manifesto-human.ai/manifesto>; rel=\"canonical\"" }] }
   ]
 }

@@ -112,7 +112,7 @@ test('nothing private or external in the site or in the repository', () => {
   }
   assert.deepEqual(files(dist).filter(f => f.endsWith('.png')), ['assets/social-card.png']);
   const png = readFileSync(`${dist}/assets/social-card.png`); assert.equal(png.readUInt32BE(16),1200); assert.equal(png.readUInt32BE(20),630);
-  assert.ok(files(dist).every((f) => /\.(html|md|txt|json|css|js|svg|woff2|png)$/.test(f)));
+  assert.ok(files(dist).every((f) => /\.(html|md|txt|json|css|js|svg|woff2|png|xml)$/.test(f)));
   const publicRepo = JSON.parse(read(`${root}/site.config.json`)).github.repository;
   for (const f of files(root)) for (const m of (f.startsWith('tests/') || f === 'src/social-card.png' ? '' : readFileSync(`${root}/${f}`, 'utf8')).match(/https:\/\/github\.com\/[\w.-]+\/[\w.-]+/g) || []) assert.ok(f === 'package-lock.json' || m === publicRepo, `${f}: ${m}`);
 });
