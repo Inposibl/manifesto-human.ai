@@ -89,7 +89,7 @@ function arrive() {
   const t = d.getElementById(id), made = new URLSearchParams(location.search).get('edition');
   if (!t) say($('.book').firstElementChild, `“${id.slice(0, 40)}” is not in edition ${EDITION}. It may belong to another edition. You are at the start of the text, not at the passage you were looking for.`, ['Open contents', openContents], ['Search the text', search]);
   else if (made && made !== EDITION && t.dataset.para) { say(t, `This link was made for edition ${made.slice(0, 20)}. You are reading edition ${EDITION}, where ${id} may say something else. Check a quotation before you rely on it.`, ['Search the text', search]); go(id); scrollBy({ top: -$('.say').offsetHeight - 12, behavior: 'instant' }); }
-  else if (t !== toc) go(id);
+  else if (t.dataset.para) go(id);
   if (!t) scrollTo({ top: 0, behavior: 'instant' });
   if (t === toc) openContents();
   return true;
@@ -114,7 +114,7 @@ if (initialHash && (!new URLSearchParams(location.search).get("edition") || new 
     if (!hold || location.hash !== initialHash) return;
     let id; try { id = decodeURIComponent(initialHash.slice(1)); } catch { return; }
     const t = d.getElementById(id);
-    if (t && t !== toc) go(id);
+    if (t?.dataset.para) go(id);
   };
   requestAnimationFrame(align);
   d.fonts?.ready.then(align);
