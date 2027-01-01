@@ -117,6 +117,13 @@ test('release mode fills in every address from the configuration (local stand-in
   assert.equal(p.licensing.details, 'https://example.org/rights');
   for (const [k, f] of ['manifesto.md', 'downloads/manifesto.html'].entries()) assert.equal(p.documents[k].sha256, sha256(read(`${dir}/rel/${f}`)));
   // The credit line is not part of the text: same paragraphs, same last line.
+  const insights = '<script defer src="/_vercel/insights/script.js"></script>';
+  for (const f of ['index.html', 'manifesto/index.html', 'agents/index.html', 'participate/index.html']) {
+    const html = read(`${dir}/rel/${f}`);
+    assert.equal(html.split(insights).length, 2, f);
+    assert.ok(html.includes(insights + '\n</head>'), f);
+  }
+  assert.ok(!read(`${dir}/rel/downloads/manifesto.html`).includes('/_vercel/'));
   const web = readHtml(read(`${dir}/rel/manifesto/index.html`)); assert.deepEqual(web.at(-1), ['sig-1', 'Someone, Nowhere']); assert.deepEqual(readMarkdown(read(`${dir}/rel/manifesto.md`)), web); assert.deepEqual(readHtml(read(`${dir}/rel/downloads/manifesto.html`)), web);
   assert.equal(read(`${dir}/rel/manifesto.md`).trimEnd().split('\n').at(-1), 'End of edition 1.0.');
   assert.match(read(`${dir}/rel/participate/index.html`), /category=alternative-approaches[\s\S]*example-repo\/issues\/new\/choose[\s\S]*example-repo\/pulls/);

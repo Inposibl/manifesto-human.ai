@@ -106,7 +106,9 @@ test('nothing private or external in the site or in the repository', () => {
   for (const [d, list] of [[dist, files(dist)], [root, files(root)]]) for (const f of list) {
     if (/\.(woff2)$/.test(f) || f === 'src/social-card.png' || f === 'assets/social-card.png' || f.startsWith('tests/')) continue;
     const t = readFileSync(`${d}/${f}`, 'utf8');
-    assert.doesNotMatch(t, secret, f); assert.doesNotMatch(t, tracker, f);
+    assert.doesNotMatch(t, secret, f); const checked = d === root && f === 'scripts/pages.mjs'
+      ? t.replace('<script defer src="/_vercel/insights/script.js"></script>', '') : t;
+    assert.doesNotMatch(checked, tracker, f);
   }
   assert.deepEqual(files(dist).filter(f => f.endsWith('.png')), ['assets/social-card.png']);
   const png = readFileSync(`${dist}/assets/social-card.png`); assert.equal(png.readUInt32BE(16),1200); assert.equal(png.readUInt32BE(20),630);

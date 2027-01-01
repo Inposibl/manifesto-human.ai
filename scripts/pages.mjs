@@ -129,7 +129,7 @@ ${c.release ? `<link rel="canonical" href="${c.url(path)}">
 <link rel="stylesheet" href="/assets/style.css">
 <script src="/assets/boot.js"></script>
 ${scripts.map((s) => `<script type="module" src="/assets/${s}"></script>`).join('\n')}
-</head>
+${c.release && path !== '/404' ? '<script defer src="/_vercel/insights/script.js"></script>\n' : ''}</head>
 <body>
 <a class="skip" href="#ui-main">Skip to content</a>
 ${body}
