@@ -8,6 +8,7 @@ import { root, option, load, context } from './inputs.mjs';
 import { staleDocs, documents } from './docs.mjs';
 import { signatureMatches, licencePath } from './rights.mjs';
 import { readQr, svgModules } from './qr.mjs';
+import { addSearchPages, EN_LABELS, EN_DESCRIPTIONS, CONTENT_ROUTES } from './seo.mjs';
 
 const args = process.argv.slice(2);
 // On Vercel anything that is not explicitly a preview has to pass the release checks.
@@ -119,6 +120,13 @@ try {
     questions: questions.map((q) => ({ id: q.id, text: q.text, context: q.context || null, written_by: 'editors', url: url(`/#${q.id}`), passage_url: c.passage(q) ? url(`/manifesto#${c.passage(q)}`) : null, discussion_url: q.discussion_url })),
     repository: cfg.github.repository, discussions: cfg.github.discussions, research_requests: cfg.github.research_requests, rights: c.rights.line, licensing: c.rights.data, participation: url('/participate'), governance: url('/governance'),
   }, null, 2) + '\n');
+  // Until the multilingual build is integrated, the only released locale is EN.
+  // The same generator accepts the already release-gated registry from that build.
+  const locale = !doc.sample && doc.approved && doc.released_at && cfg.canonical_origin ? {
+    lang: 'en', hreflang: 'en', prefix: '', nativeName: 'English', dir: 'ltr', published: true,
+    doc, labels: EN_LABELS, descriptions: doc.edition === 'beta-1.0' ? EN_DESCRIPTIONS : {}, routes: CONTENT_ROUTES
+  } : null;
+  addSearchPages({ files, locales: locale ? [locale] : [], origin: cfg.canonical_origin, release, brand: cfg.brand });
 } catch (e) { fail([e.message]); }
 
 const tmp = `${out}.next`;
