@@ -91,7 +91,7 @@ const nav = (c, here) => `<nav aria-label="Main">${[['/manifesto', c.doc.sample 
 const CREATED = '/how-it-was-created';
 // Stands next to the facts about an edition. The sample was not written that way, so beside the sample it says whose history this is.
 const made = (c) => `${c.doc.sample ? 'About the Manifesto, not this sample: ' : ''}<a href="${CREATED}">Created with nine AI collaborators</a>`;
-const foot = (c) => `<footer class="wrap foot">${c.doc.sample || !c.signed ? '' : `<span>${esc(c.attribution)}</span>`}<span>${esc(c.editionLine)}</span><a href="/llms.txt">Agent reading guide</a><a href="/project.json">Project metadata</a><a href="/rights">Rights</a><a href="/participate">How to participate</a><a href="${CREATED}">How this Manifesto was created</a><a href="/support">Support the author</a></footer>`;
+const foot = (c, showEdition = true) => `<footer class="wrap foot">${c.doc.sample || !c.signed ? '' : `<span>${esc(c.attribution)}</span>`}${showEdition ? `<span>${esc(c.editionLine)}</span>` : ''}<a href="/llms.txt">Agent reading guide</a><a href="/project.json">Project metadata</a><a href="/rights">Rights</a><a href="/participate">How to participate</a><a href="${CREATED}">How this Manifesto was created</a><a href="/support">Support the author</a></footer>`;
 // Each kind of response has its own address, and works as a draft without one.
 const places = (c) => ({ question: c.gh.open_questions, objection: c.gh.objections, evidence: c.gh.research_requests });
 const rootData = (c) => ` data-edition="${esc(c.doc.edition)}" data-title="${esc(c.doc.title)}"${c.release ? ` data-canonical="${c.origin}"` : ''}${Object.entries(places(c)).map(([k, v]) => (v ? ` data-gh-${k}="${esc(v)}"` : '')).join('')}`;
@@ -106,7 +106,21 @@ function shell(c, { title, description, path, body, scripts = [], reader = false
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
-${c.release ? `<link rel="canonical" href="${c.url(path)}">` : '<meta name="robots" content="noindex, nofollow">'}
+${c.release ? `<link rel="canonical" href="${c.url(path)}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="${esc(c.brand)}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description)}">
+<meta property="og:url" content="${c.url(path)}">
+<meta property="og:image" content="${c.url('/assets/social-card.png')}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Manifesto on human and artificial intelligence developing together, beta edition, 1 January 2027">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(title)}">
+<meta name="twitter:description" content="${esc(description)}">
+<meta name="twitter:image" content="${c.url('/assets/social-card.png')}">` : '<meta name="robots" content="noindex, nofollow">'}
 <link rel="alternate" type="text/markdown" href="/manifesto.md" title="Full text in Markdown">
 <link rel="alternate" type="application/json" href="/project.json" title="Project metadata">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="Reading guide for AI agents">
@@ -160,7 +174,7 @@ export function home(c) {
 
 <section class="part" id="manifesto"><h2${long(doc.title)}><span class="num">03 / ${doc.sample ? 'The reader, with sample text' : 'The manifesto'}</span>${esc(doc.title)}</h2>
 <div><p>${doc.sample ? 'A short story about a harbour notebook. It is here to test the reader and is not part of the Manifesto.' : 'The chapters build on one another, so it is best read in order. Every paragraph has its own link, and you can respond to any of them.'}</p>
-<ul class="facts"><li>${esc(c.editionLine)}</li>${doc.released_at ? `<li>${doc.released_at}</li>` : ''}${stats.parts ? `<li>${plural(stats.parts, 'part')}</li>` : ''}<li>${plural(stats.chapters, 'chapter')}</li><li>${plural(stats.words, 'word')}</li></ul>
+<ul class="facts"><li>${esc(c.editionLine)}</li>${doc.released_at && doc.released_at !== doc.edition_date ? `<li>Released: ${esc(doc.released_at)}</li>` : ''}${stats.parts ? `<li>${plural(stats.parts, 'part')}</li>` : ''}<li>${plural(stats.chapters, 'chapter')}</li><li>${plural(stats.words, 'word')}</li></ul>
 <p class="note">${made(c)}</p>
 <p class="row"><a class="btn" href="/manifesto">Read online <span aria-hidden="true">→</span></a><a class="btn quiet" href="/downloads/manifesto.html" download>Download HTML</a><a class="btn quiet" href="/manifesto.md" download="${c.release ? 'manifesto.md' : c.sampleFile}">Download Markdown</a>${c.gh.source ? outside(c.gh.source, 'Source on GitHub') : ''}</p>
 <details class="toc-home"><summary>Contents</summary>${toc(c, '/manifesto')}</details>
@@ -172,7 +186,7 @@ export function home(c) {
 <ol class="ways">${ways.map(([k, title, text, label]) => `<li id="${k === 'objection' ? 'challenge' : `respond-${k}`}"><h3>${title}</h3><p>${text}</p>${k === 'objection' ? `<p>To quote a paragraph automatically, open <a href="/manifesto">the reader</a> and choose Options beside it.</p>` : ''}<div class="row">${gh[k] ? outside(gh[k], label, '') : ''}<button type="button" class="btn quiet" data-js data-draft="${k}">${FORMS[k].title}</button></div><noscript><pre>${esc(blankForm(c, k))}</pre></noscript></li>`).join('')}</ol>
 <p class="note">There are seven ways to take part, and you don’t have to agree with the text. <a href="/participate">How to participate</a></p></div></section>
 </main>
-${foot(c)}`;
+${foot(c, false)}`;
   return shell(c, { title: `${head.title}${head.subtitle ? `: ${head.subtitle}` : ''} | ${c.brand}`, description: 'Can we help another intelligence surpass us and still have a future of our own?', path: '/', body, scripts: ['home.js', 'actions.js'] });
 }
 

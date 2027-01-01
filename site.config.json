@@ -46,7 +46,8 @@
         "docs/",
         "manifesto/README.md",
         "questions/",
-        "sample/"
+        "sample/",
+        "SECURITY.md"
       ]
     }
   ],

@@ -70,6 +70,7 @@ try {
   for (const l of cfg.licences) put(licencePath(l).slice(1), text(l.file));
   for (const [id, svg] of Object.entries(qr)) put(`assets/qr-${id}.svg`, svg);
   put('assets/style.css', css);
+  put('assets/social-card.png', readFileSync(`${root}/src/social-card.png`));
   for (const s of ['boot.js', 'field.js', 'forms.js', 'home.js', 'actions.js', 'reader.js']) put(`assets/${s}`, text(`src/${s}`));
   put('assets/field.svg', pages.fieldSvg());
   put('assets/icon.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path fill="#05080f" d="M0 0h32v32H0z"/><path stroke="#22e6df" stroke-width="3" d="M8 7v18M14 7v18"/><path stroke="#f3efe6" stroke-width="3" d="M19 10h8M19 16h8M19 22h8"/></svg>\n');
