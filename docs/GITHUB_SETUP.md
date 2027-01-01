@@ -1,10 +1,10 @@
 # Opening GitHub
 
-The repository `Inposibl/manifesto-human.ai` already exists and is empty. Don't create another one. Nothing else in this file has been done yet.
+The repository `Inposibl/manifesto-human.ai` is the existing repository. Don't create another one. The steps below describe how the publication was set up and how to check it.
 
-Every step below changes something in public, so each one needs the owner's explicit permission, starting with the first push. Until the repository holds the released files, leave `github.repository` empty: the site would otherwise link to an empty page.
+Every change below changes something in public, so each one needs the owner's explicit permission. Before the repository holds the released files, leave `github.repository` empty: the site would otherwise link to an empty page.
 
-The files in `.github/` are local drafts. A file there does not create a category on GitHub, and a form works only after its category exists.
+The files in `.github/` define the forms. A file there does not create a category on GitHub, and a form works only after its category exists.
 
 ## Order of steps
 

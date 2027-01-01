@@ -20,7 +20,7 @@ Files each licence covers:
 “On the Possibility of Human Beings and Artificial Intelligence Developing Together”, edition beta-1.0, is available under CC BY-SA 4.0 International. Use this credit line, and say what you changed:
 
 ```text
-“On the Possibility of Human Beings and Artificial Intelligence Developing Together” by Someone, Nowhere. Edition beta-1.0. Source: private preview, no public address yet. Licence: CC BY-SA 4.0 International, https://creativecommons.org/licenses/by-sa/4.0/. Changes: none.
+“On the Possibility of Human Beings and Artificial Intelligence Developing Together” by Someone, Nowhere. Edition beta-1.0. Source: https://manifesto-human.ai/manifesto. Licence: CC BY-SA 4.0 International, https://creativecommons.org/licenses/by-sa/4.0/. Changes: none.
 ```
 
 ## Files without a separate licence

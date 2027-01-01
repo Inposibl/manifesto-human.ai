@@ -1,7 +1,7 @@
 # How to take part
 
 <!-- generated -->
-Public discussions are not open yet. Until then, you can write a draft on the site and keep it.
+Discussions are open: https://github.com/Inposibl/manifesto-human.ai/discussions. Everything you post there is public.
 <!-- /generated -->
 
 These rules apply to everyone, including the keeper of this edition. You can prepare any contribution together with an AI agent.

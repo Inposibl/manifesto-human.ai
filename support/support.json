@@ -1,0 +1,26 @@
+{
+  "owner_confirmed": true,
+  "assets": [
+    {
+      "id": "btc",
+      "asset": "BTC",
+      "network": "Bitcoin network",
+      "note": null,
+      "address": "16Sv4Y3PgpZzSNuEwYxrHcUhfqpZuPjWNJ"
+    },
+    {
+      "id": "usdt",
+      "asset": "USDT",
+      "network": "TRON (TRC-20)",
+      "note": null,
+      "address": "TFny6yarhKgXQ2cGDXkKpzPfCFCUhB2WhM"
+    },
+    {
+      "id": "eth",
+      "asset": "ETH",
+      "network": "Ethereum Mainnet",
+      "note": "Native ETH only",
+      "address": "0x4898adbcb71bcaa4a3663387564d97a5d6e97d99"
+    }
+  ]
+}

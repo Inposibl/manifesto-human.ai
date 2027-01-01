@@ -1,0 +1,72 @@
+{
+  "brand": "manifesto-human.ai",
+  "language": "en",
+  "working_title": {
+    "title": "Human & AI",
+    "subtitle": "A Manifesto"
+  },
+  "canonical_origin": "https://manifesto-human.ai",
+  "rights_confirmed_for_edition": "beta-1.0",
+  "attribution": "Someone, Nowhere",
+  "licences": [
+    {
+      "scope": "code",
+      "spdx": "Apache-2.0",
+      "name": "Apache License 2.0",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "file": "LICENSE-CODE",
+      "applies_to": "The project’s site, build and test code, and GitHub forms",
+      "files": [
+        "scripts/",
+        "src/",
+        "tests/",
+        ".gitignore",
+        "package.json",
+        "package-lock.json",
+        "site.config.json",
+        "vercel.json",
+        ".github/"
+      ]
+    },
+    {
+      "scope": "text",
+      "spdx": "CC-BY-SA-4.0",
+      "name": "CC BY-SA 4.0 International",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "file": "LICENSE-TEXT",
+      "applies_to": "The Manifesto and its translations, project documents, open questions and test text, as far as the licensor holds the rights",
+      "files": [
+        "manifesto/manifesto.json",
+        "README.md",
+        "RIGHTS.md",
+        "CONTRIBUTING.md",
+        "GOVERNANCE.md",
+        "CONTRIBUTORS.md",
+        "FOR_AGENTS.md",
+        "docs/",
+        "manifesto/README.md",
+        "questions/",
+        "sample/"
+      ]
+    }
+  ],
+  "no_licence_yet": [
+    {
+      "what": "Support addresses and QR codes (provided for the support function; no separate licence)",
+      "files": [
+        "support/"
+      ]
+    }
+  ],
+  "github": {
+    "repository": "https://github.com/Inposibl/manifesto-human.ai",
+    "source": "https://github.com/Inposibl/manifesto-human.ai/tree/main/manifesto",
+    "contributors": "https://github.com/Inposibl/manifesto-human.ai/blob/main/CONTRIBUTORS.md",
+    "discussions": "https://github.com/Inposibl/manifesto-human.ai/discussions",
+    "open_questions": "https://github.com/Inposibl/manifesto-human.ai/discussions/new?category=open-questions",
+    "objections": "https://github.com/Inposibl/manifesto-human.ai/discussions/new?category=objections",
+    "counterexamples": "https://github.com/Inposibl/manifesto-human.ai/discussions/new?category=counterexamples",
+    "research_requests": "https://github.com/Inposibl/manifesto-human.ai/discussions/new?category=research-requests",
+    "alternative_approaches": "https://github.com/Inposibl/manifesto-human.ai/discussions/new?category=alternative-approaches"
+  }
+}

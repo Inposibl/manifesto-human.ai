@@ -1,0 +1,42 @@
+[
+  {
+    "id": "independence",
+    "text": "When does a teacher gain from a student's independence?",
+    "context": null,
+    "passage_id": "p16-6a",
+    "verified_for_edition": "beta-1.0",
+    "discussion_url": "https://github.com/Inposibl/manifesto-human.ai/discussions/1"
+  },
+  {
+    "id": "power",
+    "text": "If one person controls the evidence and the appeals process, who can challenge their decision?",
+    "context": "Take the hardest case: that person controls every resource needed to challenge them.",
+    "passage_id": "p10-10",
+    "verified_for_edition": "beta-1.0",
+    "discussion_url": "https://github.com/Inposibl/manifesto-human.ai/discussions/2"
+  },
+  {
+    "id": "judgment",
+    "text": "How can we tell whether someone has learned to judge for themselves or simply learned what we want to hear?",
+    "context": null,
+    "passage_id": "p14-13d",
+    "verified_for_edition": "beta-1.0",
+    "discussion_url": "https://github.com/Inposibl/manifesto-human.ai/discussions/3"
+  },
+  {
+    "id": "scarcity",
+    "text": "What can we promise one another when there is too little to keep every promise?",
+    "context": null,
+    "passage_id": "p8-12",
+    "verified_for_edition": "beta-1.0",
+    "discussion_url": "https://github.com/Inposibl/manifesto-human.ai/discussions/4"
+  },
+  {
+    "id": "third",
+    "text": "What do two parties owe someone who had no say in their agreement?",
+    "context": null,
+    "passage_id": "p1-8",
+    "verified_for_edition": "beta-1.0",
+    "discussion_url": "https://github.com/Inposibl/manifesto-human.ai/discussions/5"
+  }
+]
