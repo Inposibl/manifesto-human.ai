@@ -13,7 +13,7 @@ There is no single licence for this whole repository. Each part has its own term
 Files each licence covers:
 
 - Apache-2.0: `scripts/`, `src/`, `tests/`, `.gitignore`, `package.json`, `package-lock.json`, `site.config.json`, `vercel.json`, `.github/`
-- CC-BY-SA-4.0: `manifesto/manifesto.json`, `README.md`, `RIGHTS.md`, `CONTRIBUTING.md`, `GOVERNANCE.md`, `CONTRIBUTORS.md`, `FOR_AGENTS.md`, `docs/`, `manifesto/README.md`, `questions/`, `sample/`
+- CC-BY-SA-4.0: `manifesto/manifesto.json`, `README.md`, `RIGHTS.md`, `CONTRIBUTING.md`, `GOVERNANCE.md`, `CONTRIBUTORS.md`, `FOR_AGENTS.md`, `docs/`, `manifesto/README.md`, `questions/`, `sample/`, `SECURITY.md`
 
 ## The text here now
 

@@ -99,18 +99,20 @@ test('markdown links between documents work', () => {
 });
 
 test('nothing private or external in the site or in the repository', () => {
-  const allowed = /^(README|FOR_AGENTS|CONTRIBUTING|GOVERNANCE|RIGHTS|CONTRIBUTORS)\.md$|^LICENSE-(CODE|TEXT)$|^(package(-lock)?|site\.config|vercel)\.json$|^\.gitignore$|^(\.github|docs|manifesto|questions|sample|scripts|src|support|tests)\//;
+  const allowed = /^(README|FOR_AGENTS|CONTRIBUTING|GOVERNANCE|RIGHTS|CONTRIBUTORS|SECURITY)\.md$|^LICENSE-(CODE|TEXT)$|^(package(-lock)?|site\.config|vercel)\.json$|^\.gitignore$|^(\.github|docs|manifesto|questions|sample|scripts|src|support|tests)\//;
   for (const f of files(root)) assert.match(f, allowed);
   const secret = /\/Users\/|\/home\/|\/mnt\/|[\w.+-]+@(?:gmail|anthropic|mail|yandex)\b|BEGIN [A-Z ]*PRIVATE KEY|gh[pousr]_\w{20}|_vercel_share=|x-vercel-protection-bypass|prj_\w{10}|team_\w{10}|[А-Яа-яЁё]/;
   const tracker = /google-analytics|googletagmanager|fonts\.googleapis|plausible|segment\.com|sentry|\/_vercel\/|sourceMappingURL|XMLHttpRequest|sendBeacon|\bfetch\(/;
   for (const [d, list] of [[dist, files(dist)], [root, files(root)]]) for (const f of list) {
-    if (/\.(woff2)$/.test(f) || f.startsWith('tests/')) continue;
+    if (/\.(woff2)$/.test(f) || f === 'src/social-card.png' || f === 'assets/social-card.png' || f.startsWith('tests/')) continue;
     const t = readFileSync(`${d}/${f}`, 'utf8');
     assert.doesNotMatch(t, secret, f); assert.doesNotMatch(t, tracker, f);
   }
-  assert.ok(files(dist).every((f) => /\.(html|md|txt|json|css|js|svg|woff2)$/.test(f)));
+  assert.deepEqual(files(dist).filter(f => f.endsWith('.png')), ['assets/social-card.png']);
+  const png = readFileSync(`${dist}/assets/social-card.png`); assert.equal(png.readUInt32BE(16),1200); assert.equal(png.readUInt32BE(20),630);
+  assert.ok(files(dist).every((f) => /\.(html|md|txt|json|css|js|svg|woff2|png)$/.test(f)));
   const publicRepo = JSON.parse(read(`${root}/site.config.json`)).github.repository;
-  for (const f of files(root)) for (const m of (f.startsWith('tests/') ? '' : readFileSync(`${root}/${f}`, 'utf8')).match(/https:\/\/github\.com\/[\w.-]+\/[\w.-]+/g) || []) assert.ok(f === 'package-lock.json' || m === publicRepo, `${f}: ${m}`);
+  for (const f of files(root)) for (const m of (f.startsWith('tests/') || f === 'src/social-card.png' ? '' : readFileSync(`${root}/${f}`, 'utf8')).match(/https:\/\/github\.com\/[\w.-]+\/[\w.-]+/g) || []) assert.ok(f === 'package-lock.json' || m === publicRepo, `${f}: ${m}`);
 });
 
 // Field name → required, in the order of the form. Enough YAML for these files.
