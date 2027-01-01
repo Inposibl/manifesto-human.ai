@@ -112,15 +112,15 @@ ${c.release ? `<link rel="canonical" href="${c.url(path)}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${c.url(path)}">
-<meta property="og:image" content="${c.url('/assets/social-card.png')}">
+<meta property="og:image" content="${c.url('/assets/social-card.png?v=2')}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/png">
-<meta property="og:image:alt" content="Manifesto on human and artificial intelligence developing together, beta edition, 1 January 2027">
+<meta property="og:image:alt" content="Can humanity and AI develop together? Intersecting patterns in cyan and white.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(description)}">
-<meta name="twitter:image" content="${c.url('/assets/social-card.png')}">` : '<meta name="robots" content="noindex, nofollow">'}
+<meta name="twitter:image" content="${c.url('/assets/social-card.png?v=2')}">` : '<meta name="robots" content="noindex, nofollow">'}
 <link rel="alternate" type="text/markdown" href="/manifesto.md" title="Full text in Markdown">
 <link rel="alternate" type="application/json" href="/project.json" title="Project metadata">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="Reading guide for AI agents">
