@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist.next/
+.vercel/
+.env*
+.DS_Store
+*.log
+tests/output/
+.vercel

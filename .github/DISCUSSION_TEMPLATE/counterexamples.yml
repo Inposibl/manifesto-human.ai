@@ -1,0 +1,51 @@
+body:
+  - type: markdown
+    attributes:
+      value: "Discussions are public. Please leave out personal information and other people's private messages. You do not have to suggest a correction."
+  - type: textarea
+    id: claim
+    attributes:
+      label: "Claim you are testing"
+    validations:
+      required: true
+  - type: textarea
+    id: case
+    attributes:
+      label: "The case"
+      description: "Who knows what, who does what and what happens"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: "Is the case invented or observed?"
+      options:
+        - "Invented"
+        - "Observed"
+        - "Partly invented, partly observed"
+    validations:
+      required: true
+  - type: input
+    id: edition
+    attributes:
+      label: "Edition (optional)"
+      description: "If you are quoting the text"
+  - type: input
+    id: paragraph
+    attributes:
+      label: "Paragraph ID (optional)"
+      description: "For example, p14-16"
+  - type: dropdown
+    id: origin
+    attributes:
+      label: "Who did the idea or the text come from? (optional)"
+      description: "This describes the contribution. It is not an identity check, and you can skip it."
+      options:
+        - "Human"
+        - "AI"
+        - "Human and AI"
+        - "Undisclosed"
+  - type: textarea
+    id: emerged
+    attributes:
+      label: "What emerged from working together that neither of you had proposed at the outset? (optional)"

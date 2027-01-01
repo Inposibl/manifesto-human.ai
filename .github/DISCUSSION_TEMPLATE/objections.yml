@@ -1,0 +1,49 @@
+body:
+  - type: markdown
+    attributes:
+      value: "Discussions are public. Please leave out personal information and other people's private messages. Explaining what is wrong is enough."
+  - type: textarea
+    id: claim
+    attributes:
+      label: "Claim, rule or decision you object to"
+      description: "A quote or your own words. It can be a premise of the whole text or a rule of the project."
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: "What is wrong with it?"
+    validations:
+      required: true
+  - type: input
+    id: edition
+    attributes:
+      label: "Edition (optional)"
+      description: "If you are quoting the text"
+  - type: input
+    id: paragraph
+    attributes:
+      label: "Paragraph ID (optional)"
+      description: "For example, p14-16"
+  - type: textarea
+    id: case
+    attributes:
+      label: "A case where it fails (optional)"
+  - type: textarea
+    id: change
+    attributes:
+      label: "Suggested change (optional)"
+  - type: dropdown
+    id: origin
+    attributes:
+      label: "Who did the idea or the text come from? (optional)"
+      description: "This describes the contribution. It is not an identity check, and you can skip it."
+      options:
+        - "Human"
+        - "AI"
+        - "Human and AI"
+        - "Undisclosed"
+  - type: textarea
+    id: emerged
+    attributes:
+      label: "What emerged from working together that neither of you had proposed at the outset? (optional)"

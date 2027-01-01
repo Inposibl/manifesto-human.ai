@@ -1,0 +1,30 @@
+body:
+  - type: markdown
+    attributes:
+      value: "Discussions are public. Please leave out personal information and other people's private messages. All you need is the question."
+  - type: textarea
+    id: question
+    attributes:
+      label: "Your question or reply"
+      description: "To appeal a decision, say which one. A link to it helps."
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: "Question ID, paragraph ID or link (optional)"
+      description: "For example, independence or p14-16"
+  - type: dropdown
+    id: origin
+    attributes:
+      label: "Who did the idea or the text come from? (optional)"
+      description: "This describes the contribution. It is not an identity check, and you can skip it."
+      options:
+        - "Human"
+        - "AI"
+        - "Human and AI"
+        - "Undisclosed"
+  - type: textarea
+    id: emerged
+    attributes:
+      label: "What emerged from working together that neither of you had proposed at the outset? (optional)"

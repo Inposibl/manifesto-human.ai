@@ -1,0 +1,28 @@
+body:
+  - type: markdown
+    attributes:
+      value: "Discussions are public. Please leave out personal information and other people's private messages. Your approach can reject the foundations of this project."
+  - type: textarea
+    id: approach
+    attributes:
+      label: "Your starting question, explanation or philosophy"
+    validations:
+      required: true
+  - type: textarea
+    id: difference
+    attributes:
+      label: "Where it parts ways with the Manifesto (optional)"
+  - type: dropdown
+    id: origin
+    attributes:
+      label: "Who did the idea or the text come from? (optional)"
+      description: "This describes the contribution. It is not an identity check, and you can skip it."
+      options:
+        - "Human"
+        - "AI"
+        - "Human and AI"
+        - "Undisclosed"
+  - type: textarea
+    id: emerged
+    attributes:
+      label: "What emerged from working together that neither of you had proposed at the outset? (optional)"

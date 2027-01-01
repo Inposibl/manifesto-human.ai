@@ -1,0 +1,27 @@
+name: Report a mistake
+description: An error, a typo, a translation problem or a fault on the site
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Please leave out personal information and sensitive data. If this form does not fit, open a blank issue."
+  - type: textarea
+    id: problem
+    attributes:
+      label: "What is wrong?"
+      description: "For the site, describe what you saw and what you expected."
+    validations:
+      required: true
+  - type: input
+    id: edition
+    attributes:
+      label: "Edition (optional)"
+      description: "For a mistake in the text, if you know it"
+  - type: input
+    id: place
+    attributes:
+      label: "Paragraph ID or page address (optional)"
+      description: "For example, p14-16 or /agents"
+  - type: textarea
+    id: change
+    attributes:
+      label: "Suggested change (optional)"
