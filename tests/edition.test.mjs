@@ -27,6 +27,22 @@ test('every address of the source still leads somewhere, online and offline', ()
   assert.deepEqual(readMarkdown(file('manifesto.md')), readHtml(file('manifesto/index.html'))); assert.deepEqual(readHtml(file('downloads/manifesto.html')), readHtml(file('manifesto/index.html')));
 });
 
+test('final questions have their own direct discussion links, outside author text', () => {
+  const cfg = JSON.parse(read(`${root}/site.config.json`));
+  const links = cfg.after_reading_discussions.links;
+  assert.deepEqual(Object.keys(links), m.after.units.map(u => u.id));
+  assert.equal(cfg.after_reading_discussions.edition, m.edition);
+  assert.equal(new Set(Object.values(links)).size, 2);
+  for (const f of ['manifesto/index.html', 'downloads/manifesto.html']) {
+    const page = file(f);
+    for (const u of m.after.units) {
+      assert.ok(page.includes(`<p id="${u.id}" data-unit="${u.id}" class="with-discussion">${plain(u.inline)}</p>\n<div class="question-discussion" data-ui><a href="${links[u.id]}" rel="noopener" aria-describedby="${u.id}">Discuss this question ↗</a></div>`), f + ': ' + u.id);
+    }
+    assert.equal((page.match(/Discuss this question ↗/g) || []).length, 2);
+  }
+  assert.doesNotMatch(file('manifesto.md'), /Discuss this question/);
+});
+
 test('the two questions stand after the signature and are announced nowhere', () => {
   for (const f of ['manifesto/index.html', 'downloads/manifesto.html', 'manifesto.md']) { const t = file(f), at = (x) => t.lastIndexOf(x); assert.ok(at('Someone, Nowhere', 0) > 0); const sign = t.search(/Someone, Nowhere(?=<\/p><div|\n\n---)/), q = m.after.units.map((u) => t.indexOf(plain(u.inline))); assert.ok(sign > 0 && sign < q[0] && q[0] < q[1] && q[1] < at('End of edition'), f); }
   const told = /Two questions after reading|need-to-develop|limits-of-care|knowing system|perfect conditions/;

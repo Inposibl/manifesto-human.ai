@@ -73,8 +73,8 @@ function book(c, offline) {
   out += doc.parts ? doc.parts.map((p) => `<section class="book-part" id="${p.id}"><h2 data-unit="${p.id}"><span class="no">${esc(p.label)}<span class="sr">.</span></span> ${esc(p.title)}</h2>\n${p.chapters.map((id) => chapter(doc.chapters.find((ch) => ch.id === id))).join('\n')}</section>`).join('\n') : doc.chapters.map(chapter).join('\n');
   if (doc.notes.length) out += `\n<section id="ui-notes"><h2>Notes</h2><ol>${doc.notes.map((n) => unit(n, 'li', 'p', Array.from({ length: seen[n.id] || 0 }, (_, k) => ` <a data-ui href="#ui-ref-${n.id}-${k + 1}" aria-label="Back to the text">↩</a>`).join(''))).join('\n')}</ol></section>`;
   if (doc.signature.length) out += `\n<footer id="ui-signature">${doc.signature.map((s) => unit(s)).join('\n')}</footer>`;
-  // Two questions that are not part of the book. They need no buttons: reading may simply end here.
-  if (doc.after) out += `\n<aside id="${doc.after.id}" aria-labelledby="${doc.after.title_id}"><h2 id="${doc.after.title_id}" data-unit="${doc.after.id}">${esc(doc.after.title)}</h2>\n${doc.after.units.map((u) => `<p id="${u.id}" data-unit="${u.id}">${il(u.inline)}</p>`).join('\n')}</aside>`;
+  // Final questions remain separate from the book; optional discussion links are interface, not author text.
+  if (doc.after) out += `\n<aside id="${doc.after.id}" aria-labelledby="${doc.after.title_id}"><h2 id="${doc.after.title_id}" data-unit="${doc.after.id}">${esc(doc.after.title)}</h2>\n${doc.after.units.map((u) => { const href = c.afterDiscussion(u.id); return `<p id="${u.id}" data-unit="${u.id}"${href ? ' class="with-discussion"' : ''}>${il(u.inline)}</p>${href ? `\n<div class="question-discussion" data-ui><a href="${esc(href)}" rel="noopener" aria-describedby="${u.id}">Discuss this question ↗</a></div>` : ''}`; }).join('\n')}</aside>`;
   return `${out}\n<p class="meta" id="ui-end" data-ui>${esc(endLine(doc.edition))}${offline ? '' : ' <a href="/#questions">Open questions</a>'}</p>
 ${rightsNote(c, offline)}`;
 }
