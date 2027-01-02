@@ -37,4 +37,4 @@ Each record contains the previous published English fragments, exact new wording
 - Current edition and all languages: [manifesto-human.ai](https://manifesto-human.ai/manifesto).
 - [Open questions, objections and counterexamples](https://github.com/Inposibl/manifesto-human.ai/discussions).
 
-A reader may disagree with any decision without accepting the rest, record a counterexample, or develop the earlier text independently. The release PR is evidence of the changes, not an invented public discussion.
+A reader may disagree with any decision without accepting the rest, record a counterexample, or develop the earlier text independently. [Release PR #13](https://github.com/Inposibl/manifesto-human.ai/pull/13) is evidence of the changes, not an invented public discussion.
