@@ -14,8 +14,9 @@ export function fieldSvg() {
 }
 
 // One generator for the home page, /agents and FOR_AGENTS.md. Each task has to make sense in a new chat.
+const readingBatches = (c) => Array.from({length: Math.ceil((c.doc.chapters.length + 1) / 5)}, (_, i) => c.url(`/manifesto/reading/batch-${i + 1}.txt`)).join('\n');
 export function tasks(c) {
-  const { doc } = c, { t } = c.lang, at = { title: c.name, edition: doc.edition, end: endLine(doc.edition, c.lang), markdown: c.url('/manifesto.md'), web: c.url('/manifesto'), index: c.url('/manifesto/reading/index.txt') };
+  const { doc } = c, { t } = c.lang, at = { title: c.name, edition: doc.edition, end: endLine(doc.edition, c.lang), markdown: c.url('/manifesto.md'), plain: c.url('/manifesto.txt'), batches: readingBatches(c), web: c.url('/manifesto'), index: c.url('/manifesto/reading/index.txt') };
   const source = t(c.release ? 'prompts.source_release' : doc.sample ? 'sample_prompts.source_file' : 'prompts.source_file', at), stop = t(c.release ? 'prompts.stop_release' : 'prompts.stop_file', at), guard = t(doc.sample ? 'sample_prompts.guard' : 'prompts.guard');
   return ['read', 'challenge', 'alternative'].map((id) => ({ id, title: t(`prompts.${id}.title`), why: t(`prompts.${id}.why`), text: `${source}${stop}\n\n${t(`prompts.${id}.text`)}\n\n${guard}` }));
 }
@@ -350,7 +351,7 @@ ${list(L('check_body', { chapters: count('chapter', stats.chapters), first: o.bo
     L('check_notes', { notes: o.notes ? L(o.notes.count > 1 ? 'check_notes_many' : 'check_notes_one', o.notes) : L('none') }),
     L('check_signature', { signature: o.signature ? L('check_signature_ends', o.signature) : L('none') }), L('check_last', { end }))}
 
-${L('check_text', { index: c.url('/manifesto/reading/index.txt') })}
+${L('check_text', { index: c.url('/manifesto/reading/index.txt'), plain: c.url('/manifesto.txt'), batches: readingBatches(c) })}
 
 ## ${L('cite_title')}
 
