@@ -145,9 +145,23 @@ try {
     c.fontLicences = [...fontLicences, ...[...new Set(lang.fonts.map((f) => f.licence).filter(Boolean))].map((f) => { const t = readFileSync(at(f), 'utf8'); put(`assets/${f.split('/').at(-1)}`, t); return t; })];
 
     const want = expected(doc, lang);
-    const md = toMarkdown(doc, { lang, edition: doc.edition, released_at: doc.released_at, status: status.toLowerCase(), rights: c.rights.line || c.rights.missing, note: c.training && lang.t('evolution.training'), link: (id) => (c.release ? url(`/manifesto#${id}`) : null) });
+    const fragments = [];
+    const md = toMarkdown(doc, { fragments, lang, edition: doc.edition, released_at: doc.released_at, status: status.toLowerCase(), rights: c.rights.line || c.rights.missing, note: c.training && lang.t('evolution.training'), link: (id) => (c.release ? url(`/manifesto#${id}`) : null) });
     assertSame(`${inside}manifesto.md`, want, readMarkdown(md));
     add('manifesto.md', md);
+    const readingRoot = 'manifesto/reading/';
+    const readingItems = fragments.map((f, i) => {
+      const ending = f.id === 'closing' ? endLine(doc.edition, lang) : `END-FRAGMENT ${doc.edition} ${doc.language} ${f.id}`;
+      const b = [...f.header, `Fragment ${i + 1}/${fragments.length}: ${f.id}`, ...f.chunks, ...(f.id === 'closing' ? [] : [ending])].join('\n\n') + '\n';
+      const parsed = readMarkdown(b), path = `${readingRoot}${f.id}.md`;
+      add(path, b);
+      return { id: f.id, position: i + 1, url: url('/' + path), ...(f.id === 'closing' ? {} : { html: url(`/manifesto/chapters/${f.id}`) }), paragraphs: f.paragraphs, units: parsed.map(([id]) => id), bytes: Buffer.byteLength(b), sha256: sha256(Buffer.from(b)), last_line: ending };
+    });
+    assertSame(`${inside}reading fragments`, want, readingItems.flatMap(f => readMarkdown(files.get(inside + readingRoot + f.id + '.md').toString('utf8'))));
+    if (readingItems.reduce((sum, f) => sum + f.paragraphs, 0) !== c.stats.paragraphs) throw new Error(`${inside}reading fragments have the wrong paragraph count`);
+    const readingIndex = [lang.t('llms.reading_intro', { title: c.name, edition: doc.edition, language: doc.language, chapters: c.stats.chapters, paragraphs: c.stats.paragraphs }), ...readingItems.map(f => `${f.position}. ${f.id} | ${f.url}\n${f.html ? `HTML: ${f.html}\n` : ''}IDs (${f.units.length}): ${f.units.join(', ')}\nLast line: ${f.last_line}`), lang.t('llms.reading_end', { end: endLine(doc.edition, lang) })].join('\n\n') + '\n';
+    add(`${readingRoot}index.txt`, readingIndex);
+    c.reading = { index: url('/' + readingRoot + 'index.txt'), fragments: readingItems };
 
     const inlineCss = css.replace(/url\(\/assets\/([\w-]+\.woff2)\)/g, (_, n) => `url(data:font/woff2;base64,${fonts[n].toString('base64')})`) + (lang.dir === 'rtl' ? text('src/languages.css').replace(/\n\s*/g, '\n') : '') + faces.map((f) => `${face(f, `data:font/woff2;base64,${f.data.toString('base64')}`)}\n`).join('');
     const off = pages.offline(c, { css: inlineCss, scripts: [text('src/boot.js'), (script('forms.js') + script('actions.js')).replace(/^import .*$/gm, '').replace(/^export /gm, ''), script('reader.js')] });
@@ -182,6 +196,7 @@ try {
     add('project.json', plainSpaces(JSON.stringify({
       schema_version: 2, status: c.release ? 'published' : 'preview', project_question: lang.t('project_question'), sample_text: doc.sample, language: doc.language, title: doc.title, edition: doc.edition, released_at: doc.released_at, ...(doc.edition_line ? { edition_line: doc.edition_line, edition_date: doc.edition_date, edition_id_status: c.temporary ? 'temporary' : 'assigned' } : {}),
       canonical_url: c.release ? cfg.canonical_origin + (lang.prefix || '/') : null, reading_guide: url('/llms.txt'), web_text: url('/manifesto'), access: lang.t(c.release ? 'metadata.access_public' : 'metadata.access_preview'), documents: c.documents,
+      reading_fragments: c.reading,
       complete_text: { chapters: c.outline.chapters.length, body: c.outline.body, notes: c.outline.notes, signature: c.outline.signature, final_id: c.outline.final, last_line_of_markdown: endLine(doc.edition, lang) },
       ...(doc.parts ? { parts: doc.parts.map((p) => ({ id: p.id, label: p.label, title: p.title, url: url(`/manifesto#${p.id}`), chapters: p.chapters })) } : {}),
       chapters: c.outline.chapters.map((h) => ({ id: h.id, ...(h.number ? { number: h.number } : {}), title: h.title, url: url(`/manifesto#${h.id}`), paragraphs: h.count, first_paragraph: h.first, last_paragraph: h.last })),

@@ -232,7 +232,7 @@ const inlineMd = (list, link) => list.map((x) => {
   return `<${x.t}>${inlineMd(x.c, link)}</${x.t}>`;
 }).join('');
 
-export function toMarkdown(m, { edition, released_at, status, rights, lang, note, link = () => null }) {
+export function toMarkdown(m, { edition, released_at, status, rights, lang, note, link = () => null, fragments = null }) {
   const { t, count } = lang, o = outline(m), md = (list) => inlineMd(list, link);
   const out = [];
   if (m.sample) out.push(t('book.sample'));
@@ -242,10 +242,12 @@ export function toMarkdown(m, { edition, released_at, status, rights, lang, note
   if (m.edition_line) out.push(mdEsc(m.edition_line));
   out.push(`${t('book.facts', { edition: mdEsc(edition), status })}${released_at ? t('book.facts_released', { date: released_at }) : ''}${t('book.facts_language', { language: m.language })}`);
   if (rights) out.push(t('book.rights', { rights }));
+  const fragmentHeader = out.slice();
   out.push(t('book.ids', { notes: o.notes ? t('book.ids_notes', { id: o.notes.first }) : '', first: o.body.first, numbering: numbering(m, lang) }).replaceAll('[^', '\\[^'));
   out.push(t('book.complete', { chapters: count('chapter', m.chapters.length), first: o.body.first, last: o.body.last, notes: o.notes ? t(o.notes.count > 1 ? 'book.complete_notes' : 'book.complete_note', o.notes) : '', signature: o.signature ? t('book.complete_signature', o.signature) : '', end: endLine(edition, lang) }));
   const deep = m.parts ? '#' : '';
   for (const c of m.chapters) {
+    const sliceStart = out.length;
     const part = partStarting(m, c.id); if (part) out.push(`## [${part.id}] ${mdEsc(partName(part, lang))}`);
     out.push(`##${deep} [${c.id}] ${c.label ? `${c.label} ` : ''}${md(c.title)}`);
     for (const b of c.blocks) {
@@ -255,12 +257,15 @@ export function toMarkdown(m, { edition, released_at, status, rights, lang, note
       else if (b.items) out.push(b.items.map((i, k) => `${b.type === 'ol' ? k + 1 + '.' : '-'} [${i.id}] ${md(i.inline).replace(/\n/g, '\n   ')}`).join('\n'));
       else out.push(`[${b.id}] ${md(b.inline)}`);
     }
+    if (fragments) fragments.push({ id: c.id, header: fragmentHeader, paragraphs: flat(c.blocks).filter(u => u.type !== 'h3').length, chunks: out.slice(sliceStart) });
   }
+  const closingStart = out.length;
   if (m.notes.length) { out.push(`## ${t('common.notes')}`); for (const n of m.notes) out.push(`[^${n.id}]: ${md(n.inline).replace(/\n/g, '\n    ')}`); }
   if (m.signature.length) { out.push('---'); for (const s of m.signature) out.push(`[${s.id}] ${md(s.inline)}`); }
   // Kept apart from the book: it stands below the signature, under its own rule and heading.
   if (m.after) { out.push('---', `## [${m.after.id}] ${mdEsc(m.after.title)}`); for (const u of m.after.units) out.push(`[${u.id}] ${md(u.inline)}`); }
   out.push('---', endLine(edition, lang));
+  if (fragments) fragments.push({ id: 'closing', header: fragmentHeader, paragraphs: 0, chunks: out.slice(closingStart) });
   return out.join('\n\n') + '\n';
 }
 
