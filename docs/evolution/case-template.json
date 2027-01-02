@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "FILL IN: short-name-of-the-question",
+  "kind": "FILL IN: original | translation | site | rules",
+  "origin": {
+    "argument_by": "FILL IN: human | ai | both | undisclosed",
+    "may_be_published": false,
+    "posted_by": "FILL IN: same | other | keeper | undisclosed"
+  },
+  "fragments": [
+    { "id": "place-1", "language": "en", "edition": "beta-1.0", "paragraph": "FILL IN: paragraph ID", "quote": "FILL IN: the exact words, or leave this field out for the whole paragraph" }
+  ],
+  "proposals": [
+    { "id": "wording-1", "fragment": "place-1", "text": "FILL IN: the suggested wording. Leave proposals out if there is none" }
+  ],
+  "discussion": { "url": "FILL IN: address of the discussion", "state": "open" },
+  "events": [
+    { "id": "question", "date": "YYYY-MM-DD", "type": "question", "links": [{ "role": "discussion", "url": "FILL IN: address of the discussion" }] },
+    { "id": "wording", "date": "YYYY-MM-DD", "type": "proposal", "proposals": ["wording-1"] },
+    {
+      "id": "decision", "date": "YYYY-MM-DD", "type": "decision", "proposals": ["wording-1"],
+      "decision": {
+        "outcome": "FILL IN: accepted | declined | postponed",
+        "interest": "FILL IN: none_known | disclosed",
+        "stepped_aside": "FILL IN: yes | no | not_needed",
+        "by": "FILL IN: keeper | independent",
+        "review": "FILL IN: independent | not_requested | unavailable"
+      },
+      "links": [{ "role": "discussion", "url": "FILL IN: address of the comment with the decision" }]
+    }
+  ],
+  "text": {
+    "title": "FILL IN: the question, in one sentence",
+    "origin": "FILL IN: where the question came from",
+    "objection": "FILL IN: the strongest objection",
+    "answer": "FILL IN: the answer to it",
+    "events": {
+      "question": { "summary": "FILL IN: one sentence" },
+      "wording": { "summary": "FILL IN: one sentence" },
+      "decision": {
+        "summary": "FILL IN: one sentence",
+        "subject": "FILL IN",
+        "options": ["FILL IN", "FILL IN"],
+        "reasons": "FILL IN",
+        "objections": "FILL IN: what still speaks against it",
+        "revisit": "FILL IN: what would open the question again"
+      }
+    }
+  }
+}

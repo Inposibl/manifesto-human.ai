@@ -1,0 +1,16 @@
+{
+  "book": {
+    "end_line": "版本 {edition} 到此结束。",
+    "numbering": "这些 ID 早于章节编号，两者可能不一致：{id} 开头的段落属于第 {chapter} 章。",
+    "facts": "版本：{edition}。状态：{status}。",
+    "facts_released": "发布日期：{date}。",
+    "facts_language": "语言：{language}。",
+    "rights": "权利：{rights}",
+    "ids": "每个段落前方方括号中的代码是它的固定 ID。引用或质疑文本时，请连同版本一起使用。{notes}箭头（如 (→ {first})）指向另一个段落。{numbering}",
+    "ids_notes": "形如 [^{id}] 的注释，引用时写作 {id}。",
+    "complete": "完整文件共 {chapters}，段落从 {first} 到 {last}{notes}{signature}。最后一行是“{end}”；如果缺少这一行，说明文件不完整。",
+    "complete_notes": "，注释从 {first} 到 {last}",
+    "complete_note": "，注释 {first}",
+    "complete_signature": "，以及署名，止于 {last}"
+  }
+}

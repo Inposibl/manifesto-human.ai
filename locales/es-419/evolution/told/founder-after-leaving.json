@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "founder-after-leaving",
+  "text": {
+    "title": "Protección del fundador sin impunidad",
+    "origin": "El responsable autorizó la primera revisión editorial de la beta-1.0 inglesa publicada antes de una discusión pública. Este registro describe el cambio, no una discusión ni una votación pública.",
+    "objection": "La segunda decisión parecía garantizar sustento y voz; la protección tras salir podía implicar impunidad o salario previo. Un pago fijo no garantiza futuros encargos.",
+    "answer": "Separar subsistencia y voz, proteger contra represalias sin cancelar responsabilidad, mantener promesas y evitar que futuras asignaciones dependan del dictamen.",
+    "still_open": "No se garantiza reconocimiento, salario anterior no prometido ni independencia total.",
+    "events": {
+      "question": {
+        "summary": "La segunda decisión parecía garantizar sustento y voz; la protección tras salir podía implicar impunidad o salario previo. Un pago fijo no garantiza futuros encargos."
+      },
+      "wording": {
+        "summary": "Separar subsistencia y voz, proteger contra represalias sin cancelar responsabilidad, mantener promesas y evitar que futuras asignaciones dependan del dictamen."
+      },
+      "decision": {
+        "summary": "Decisión editorial del responsable",
+        "subject": "Protección del fundador sin impunidad",
+        "options": [
+          "Mantener la formulación anterior",
+          "Adoptar la formulación final exacta"
+        ],
+        "reasons": "Separar subsistencia y voz, proteger contra represalias sin cancelar responsabilidad, mantener promesas y evitar que futuras asignaciones dependan del dictamen.",
+        "objections": "No se garantiza reconocimiento, salario anterior no prometido ni independencia total.",
+        "revisit": "No se garantiza reconocimiento, salario anterior no prometido ni independencia total."
+      }
+    }
+  }
+}

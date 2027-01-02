@@ -12,7 +12,7 @@ export const write = (f, t) => (writeFileSync(f, t), f);
 export const blankQuestions = () => JSON.parse(read(`${root}/questions/questions.json`)).map((q) => ({ ...q, passage_id: null, verified_for_edition: null, discussion_url: null }));
 export const blankConfig = () => {
   const c = JSON.parse(read(`${root}/site.config.json`));
-  c.canonical_origin = null; c.rights_confirmed_for_edition = null; delete c.after_reading_discussions;
+  c.canonical_origin = null; c.rights_confirmed_for_edition = null; delete c.after_reading_discussions; delete c.search_copy_edition; delete c.indexnow_public_key;
   c.github = Object.fromEntries(Object.keys(c.github).map(k => [k, null]));
   return c;
 };
@@ -22,6 +22,13 @@ const neutral = write(`${temp()}/questions.json`, JSON.stringify(blankQuestions(
 // Tests use the sample unless they name a text themselves. runReal works with the files of the project as they are.
 export const run = (script, args = [], env = {}) => runReal(script, script === 'import.mjs' ? args : [...args, ...(args.includes('--manuscript') ? [] : ['--sample']), ...(args.includes('--questions') ? [] : ['--questions', neutral]), ...(args.includes('--config') ? [] : ['--config', neutralConfig]), ...(args.includes('--support') ? [] : ['--support', neutralSupport])], env);
 export const runReal = (script, args = [], env = {}) => {
+  // Synthetic locale sets and manuscripts predate real search metadata. Keep the feature
+  // gate on for the exact actual release; explicitly omit it only in temporary fixture config.
+  const li = args.indexOf('--locales'), testLocale = li >= 0 && resolve(args[li + 1]) !== resolve(root, 'locales');
+  if (script === 'build.mjs' && (testLocale || args.includes('--manuscript') || args.includes('--sample')) && !args.includes('--config')) {
+    const cfg = JSON.parse(read(`${root}/site.config.json`)); delete cfg.search_copy_edition; delete cfg.indexnow_public_key;
+    args = [...args, '--config', write(`${temp()}/fixture-config.json`, JSON.stringify(cfg))];
+  }
   const r = spawnSync(process.execPath, [`${root}/scripts/${script}`, ...args], { encoding: 'utf8', env: { ...process.env, VERCEL: '', VERCEL_ENV: '', ...env } });
   return { code: r.status, text: r.stdout + r.stderr };
 };

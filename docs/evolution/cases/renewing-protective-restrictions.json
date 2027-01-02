@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "renewing-protective-restrictions",
+  "text": {
+    "title": "When a protective restriction can be renewed",
+    "origin": "The keeper authorized the first editorial revision of the published English beta-1.0 before public discussion. This record describes the change, not a public discussion or a vote.",
+    "objection": "Being capable of harm or having an old fault may be used to justify indefinite restriction, including by renaming the measure. A real danger can also persist after a deadline.",
+    "answer": "Require a shared deadline, reversible first measures, evidence of the current path to harm, review of less restrictive measures and responsibility for delays; end restrictions when the threat is not established.",
+    "still_open": "The text does not supply a general way to distinguish capability from threat, or guarantee an independent reviewer.",
+    "events": {
+      "question": {
+        "summary": "Being capable of harm or having an old fault may be used to justify indefinite restriction, including by renaming the measure. A real danger can also persist after a deadline."
+      },
+      "wording": {
+        "summary": "Require a shared deadline, reversible first measures, evidence of the current path to harm, review of less restrictive measures and responsibility for delays; end restrictions when the threat is not established."
+      },
+      "decision": {
+        "summary": "Keeper’s editorial decision",
+        "subject": "When a protective restriction can be renewed",
+        "options": [
+          "Keep the earlier wording",
+          "Use the exact final wording in the new edition"
+        ],
+        "reasons": "Require a shared deadline, reversible first measures, evidence of the current path to harm, review of less restrictive measures and responsibility for delays; end restrictions when the threat is not established.",
+        "objections": "The text does not supply a general way to distinguish capability from threat, or guarantee an independent reviewer.",
+        "revisit": "The text does not supply a general way to distinguish capability from threat, or guarantee an independent reviewer."
+      }
+    }
+  },
+  "kind": "original",
+  "first_revision_exception": true,
+  "origin": {
+    "argument_by": "undisclosed",
+    "may_be_published": false,
+    "posted_by": "keeper"
+  },
+  "fragments": [
+    {
+      "id": "at-p7-12",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p7-12"
+    },
+    {
+      "id": "at-p13-4",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p13-4"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "new-p7-12",
+      "fragment": "at-p7-12",
+      "text": "It is not hard to agree with the decision in words, and there are at least two ways around it. The first is to call the superfluous one dangerous. The decision does not forbid us to defend ourselves against someone who is a threat to the lives of others. So anyone who finds a useless person in the way can declare that person a threat, just as the one in charge of the program declared an inconvenient answer a malfunction. We do not know how to close this loophole completely. We can only demand that the danger be established by someone other than those who would be more comfortable without this person, and that the first measures taken be ones that can still be undone if it turns out that there was no danger. Every such measure must also have a time limit. When the time is up, the measure ends, and anyone who wants to extend it will have to show anew whom this person still threatens and how, why a milder measure will not be enough, and what has been done to remove the danger. An old finding will not do for this."
+    },
+    {
+      "id": "new-p13-4",
+      "fragment": "at-p13-4",
+      "text": "People will want to hold on to it for another reason too, out of fear. It is stronger than we are, and once it has left, it may one day do us harm that it will be too late to defend ourselves against. This fear cannot be called foolish. However, anyone who is strong enough has the ability to do harm. If the ability alone is enough for never letting anyone go, then the system will make use of the same right when it comes to consider us dangerous. Nor can we wait until the harm has been done. We do not know how to say in general terms where the ability ends and the threat begins. What we are left with is the requirement we arrived at when we spoke of the superfluous person who was called dangerous. The threat must be established by someone other than those who profit from the system’s work, and the first measures taken must be ones that can be undone. All such measures must share a single time limit, because otherwise, when one of them ends, it will be given another name and begun all over again. The date by itself does not remove the danger, and there is no need to wait for a new misfortune in order to extend the measure. But by that day it will have to be shown anew who is still threatened with harm and in what way it could reach them, why a milder measure will not be enough, what could have been repaired, and what has been. Pointing to the old fault alone is not enough. A broken transmitter that lies in a storeroom without power is no danger to anyone, although it was never repaired. Another fault cannot be repaired at all, and harm from it still threatens. Then the measure may be extended. And if the one who is dragging out the repair is the one who profits by the restriction itself, the danger to the rest does not disappear because of this, but it is that one who will answer for the delay. If, however, the threat could not be shown, the measure ends. This arrangement is the same for a human being and for a system."
+    }
+  ],
+  "events": [
+    {
+      "id": "question",
+      "type": "question",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "wording",
+      "type": "proposal",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p7-12",
+        "new-p13-4"
+      ]
+    },
+    {
+      "id": "decision",
+      "type": "decision",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p7-12",
+        "new-p13-4"
+      ],
+      "decision": {
+        "outcome": "accepted",
+        "interest": "none_known",
+        "stepped_aside": "not_needed",
+        "by": "keeper",
+        "review": "unavailable"
+      },
+      "links": [
+        {
+          "role": "source",
+          "url": "https://github.com/Inposibl/manifesto-human.ai/blob/b2d2d403c0df2c4bac329e79b4213b3d0b39f613/manifesto/manifesto.json"
+        }
+      ]
+    }
+  ]
+}

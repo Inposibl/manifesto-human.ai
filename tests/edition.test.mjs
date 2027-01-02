@@ -10,14 +10,17 @@ const ids = (html) => [...html.matchAll(/\sid="([^"]+)"/g)].map((x) => x[1]);
 before(() => { const r = runReal('build.mjs', ['--out', dist]); assert.equal(r.code, 0, r.text); });
 
 test('the edition is the approved file: 4 parts, 21 chapters, 245 paragraphs, a signature and two questions', () => {
-  assert.equal(m.source_sha256, 'a1755281fce2c16d7ece74638a9d706e1e1d3784fea2b463fbdde79736d09a08');
+  const archived = JSON.parse(read(`${root}/docs/evolution/snapshots/beta-1.0.json`));
+  assert.equal(archived.source_sha256, 'a1755281fce2c16d7ece74638a9d706e1e1d3784fea2b463fbdde79736d09a08');
+  assert.equal(sha256(units({ ...archived, notes: [], signature: [] }).map(u => `${u.id}\t${same(plain(u.inline))}\n`).join('')), 'f45917a2ea2c73ac498ae6e5cb5fc7ebb1218e4d4ad7e859410b77afc226a769');
+  assert.equal(m.source_sha256, '853d8789b318ca8d0cd4796fd337125863efc9c5b0c0438698c4f07881239902');
   assert.equal(m.title, 'On the Possibility of Human Beings and Artificial Intelligence Developing Together');
-  assert.equal(m.edition_date, '2027-01-01'); assert.equal(plain(m.signature[0].inline), 'Someone, Nowhere');
+  assert.equal(m.edition_date, '2027-01-02'); assert.equal(plain(m.signature[0].inline), 'Someone, Nowhere');
   const body = units({ ...m, notes: [], signature: [] }), count = (p) => units({ chapters: m.chapters.filter((c) => p.chapters.includes(c.id)), notes: [], signature: [] }).length;
   assert.deepEqual(m.parts.map(count), [73, 61, 47, 64]); assert.equal(m.chapters.length, 21); assert.equal(body.length, 245); assert.equal(body.at(-1).id, 'p17-13');
   assert.deepEqual(m.after.units.map((u) => u.id), ['need-to-develop', 'limits-of-care']);
   // One fingerprint of every paragraph, in order, with its id. It was made from the source file by a separate program.
-  assert.equal(sha256(body.map((u) => `${u.id}\t${same(plain(u.inline))}\n`).join('')), 'f45917a2ea2c73ac498ae6e5cb5fc7ebb1218e4d4ad7e859410b77afc226a769');
+  assert.equal(sha256(body.map((u) => `${u.id}\t${same(plain(u.inline))}\n`) .join('')), 'f8147c6c3f2ee15b792b211386414dd41144b8a2e100947e2c35ca0e9d6145a4');
 });
 
 test('every address of the source still leads somewhere, online and offline', () => {
@@ -61,7 +64,7 @@ test('nothing on the site or in its documents still speaks of the sample or of a
 test('the metadata tells what is known and leaves open what is not', () => {
   const p = JSON.parse(file('project.json'));
   const cfg = JSON.parse(read(`${root}/site.config.json`));
-  assert.deepEqual([p.status, p.sample_text, p.edition, p.edition_id_status, p.edition_date, p.released_at, p.canonical_url, p.repository], ['preview', false, 'beta-1.0', 'assigned', '2027-01-01', m.released_at, null, cfg.github.repository]);
+  assert.deepEqual([p.status, p.sample_text, p.edition, p.edition_id_status, p.edition_date, p.released_at, p.canonical_url, p.repository], ['preview', false, 'beta-1.1', 'assigned', '2027-01-02', m.released_at, null, cfg.github.repository]);
   assert.deepEqual([p.complete_text.chapters, p.complete_text.body.count, p.complete_text.body.last, p.parts.length, p.documents[0].paragraphs], [21, 245, 'p17-13', 4, 245]);
   assert.deepEqual(p.chapters.map((c) => c.number).slice(8, 11), ['IX', 'X', 'XI']); assert.equal(p.licensing.this_document.status, 'confirmed');
   for (const d of p.documents) assert.equal(d.sha256, sha256(file(d.url.slice(1))));

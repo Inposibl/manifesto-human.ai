@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "scope-and-evidence",
+  "text": {
+    "title": "Alcance del experimento y evidencia independiente",
+    "origin": "El responsable autorizó la primera revisión editorial de la beta-1.0 inglesa publicada antes de una discusión pública. Este registro describe el cambio, no una discusión ni una votación pública.",
+    "objection": "Sustituir el sistema futuro por un grupo humano ocultaba diferencias de duración y autonomía; algunas palabras limitaban al otro a los humanos. La selección de entrenamiento no agota su memoria.",
+    "answer": "Separar el poder del futuro propio del sistema, incluir ambos tipos de participante y reconocer el sesgo si quienes enseñaron eligen los ejemplos de prueba.",
+    "still_open": "El interlocutor independiente no garantiza descubrimientos ni permite identificar por sí solo un sistema autónomo.",
+    "events": {
+      "question": {
+        "summary": "Sustituir el sistema futuro por un grupo humano ocultaba diferencias de duración y autonomía; algunas palabras limitaban al otro a los humanos. La selección de entrenamiento no agota su memoria."
+      },
+      "wording": {
+        "summary": "Separar el poder del futuro propio del sistema, incluir ambos tipos de participante y reconocer el sesgo si quienes enseñaron eligen los ejemplos de prueba."
+      },
+      "decision": {
+        "summary": "Decisión editorial del responsable",
+        "subject": "Alcance del experimento y evidencia independiente",
+        "options": [
+          "Mantener la formulación anterior",
+          "Adoptar la formulación final exacta"
+        ],
+        "reasons": "Separar el poder del futuro propio del sistema, incluir ambos tipos de participante y reconocer el sesgo si quienes enseñaron eligen los ejemplos de prueba.",
+        "objections": "El interlocutor independiente no garantiza descubrimientos ni permite identificar por sí solo un sistema autónomo.",
+        "revisit": "El interlocutor independiente no garantiza descubrimientos ni permite identificar por sí solo un sistema autónomo."
+      }
+    }
+  }
+}

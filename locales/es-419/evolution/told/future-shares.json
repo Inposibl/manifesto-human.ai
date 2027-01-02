@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "future-shares",
+  "text": {
+    "title": "Promesas y personas futuras",
+    "origin": "El responsable autorizó la primera revisión editorial de la beta-1.0 inglesa publicada antes de una discusión pública. Este registro describe el cambio, no una discusión ni una votación pública.",
+    "objection": "No quedaba claro que una parte ya prometida pudiera corresponder a otros, incluso no nacidos.",
+    "answer": "Comprobar compromisos previos antes de prometer una parte, dejando abiertas las elecciones de futuras personas.",
+    "still_open": "No se resuelve la distribución entre pretensiones presentes y futuras.",
+    "events": {
+      "question": {
+        "summary": "No quedaba claro que una parte ya prometida pudiera corresponder a otros, incluso no nacidos."
+      },
+      "wording": {
+        "summary": "Comprobar compromisos previos antes de prometer una parte, dejando abiertas las elecciones de futuras personas."
+      },
+      "decision": {
+        "summary": "Decisión editorial del responsable",
+        "subject": "Promesas y personas futuras",
+        "options": [
+          "Mantener la formulación anterior",
+          "Adoptar la formulación final exacta"
+        ],
+        "reasons": "Comprobar compromisos previos antes de prometer una parte, dejando abiertas las elecciones de futuras personas.",
+        "objections": "No se resuelve la distribución entre pretensiones presentes y futuras.",
+        "revisit": "No se resuelve la distribución entre pretensiones presentes y futuras."
+      }
+    }
+  }
+}

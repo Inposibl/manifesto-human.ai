@@ -1,0 +1,45 @@
+/* Loaded only where the site has more than one language, or is read from right to left. */
+/* With enlarged text the room around a label shrinks with the screen, the label itself never does. A word longer than the line goes on below. */
+.btn{padding-inline:max(.35rem,min(1.25rem,5.6vw,28vw - 5rem));gap:max(.3em,min(.9em,4.2vw,28vw - 5rem));hyphens:auto;max-width:100%;min-width:0;overflow-wrap:anywhere}.foot>*,.facts li{min-width:0;overflow-wrap:anywhere}
+.top .langs{display:flex;align-items:center;flex-wrap:nowrap;gap:.3rem;position:relative;color:var(--soft)}
+.top .langs>a,.langs>span[aria-current]{display:inline-block;padding:.6rem .2rem;text-decoration:none}
+.langs>a{color:var(--fg)}.langs>a:hover{text-decoration:underline;text-decoration-color:var(--accent)}
+.top .langs>[aria-current]{text-decoration:none;color:var(--accent);font-weight:600}
+.langs summary{padding:.6rem 0;color:var(--fg)}
+.langs ul{position:absolute;z-index:9;inset-inline-end:0;top:100%;margin:0;padding:.35rem 0;list-style:none;min-width:13rem;max-width:calc(100vw - 2.5rem);max-height:min(70vh,30rem);overflow:auto;background:var(--panel);border:1px solid var(--accent)}
+.top .langs li>*{display:block;padding:.6rem 1.1rem;text-decoration:none;color:var(--fg)}.langs li>[aria-current]{color:var(--accent);font-weight:600}.langs li>a:hover{text-decoration:underline;text-decoration-color:var(--accent)}
+/* A chapter page has no strip of its own, so the languages stay in view as one row. Many of them scroll sideways. */
+.chapter-page{scroll-padding-top:4rem}.chapter-page .chapter-languages{position:sticky;top:0;z-index:5;flex-wrap:nowrap;gap:0 1rem;align-items:center;overflow-x:auto;white-space:nowrap;padding-block:.15rem;background:var(--bg);border-bottom:1px solid var(--rule)}.chapter-page .chapter-languages>*{flex:none;padding:.5rem .2rem;text-decoration:none}.chapter-languages>[aria-current]{color:var(--accent);font-weight:600}
+.lang-note{flex-basis:100%;margin:.25rem 0 .5rem;color:var(--warn)}
+.acts .pair{display:none}
+.js .para.on .pair,html:not(.js) :is(.para:target,.para:hover,.para:focus-within) .pair{display:inline-block}
+.elsewhere{margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--rule)}
+.hero>*{min-width:0}.hero h1.long .big{overflow-wrap:break-word}
+@media(any-pointer:coarse){.top .langs>a,.langs>span[aria-current],.langs summary{padding:.75rem .5rem}}
+/* On a narrow screen the languages stand beside the name of the site, so nothing moves down. */
+@media(max-width:700px){.top .logo{order:1}.top .langs{order:2;margin-inline-start:auto}.top nav:not(.langs){order:3;flex-basis:100%}.top .tools{order:4}.top .lang-note{order:5}}
+@media print{.langs,.pair{display:none!important}}
+/* From right to left */
+[dir=rtl] .btn{text-align:right}
+[dir=rtl] .box{border-left:0;border-right:2px solid var(--accent);padding:.25rem 1.25rem .25rem 0}
+[dir=rtl] .book blockquote,[dir=rtl] dialog blockquote{padding-left:0;border-left:0;border-right:2px solid var(--accent)}[dir=rtl] .book blockquote{padding-right:1.2em}[dir=rtl] dialog blockquote{padding-right:1rem}
+[dir=rtl] .say,[dir=rtl] .doc .sample{border-left:0;border-right:2px solid var(--accent)}[dir=rtl] .doc .sample{padding:.25rem 1.25rem .25rem 0}
+[dir=rtl] :is(th,td){text-align:right;padding:.6rem 0 .6rem 1rem}
+[dir=rtl] :is(.toc-home ol,.doc ol,.doc ul,.book ol,.book ul){padding-left:0;padding-right:1.5em}[dir=rtl] .toc-home :is(.parts,.parts ol){padding-right:0}
+[dir=rtl] .kinds legend{float:right}[dir=rtl] .place .link{margin:0 0 0 1rem}[dir=rtl] .toc summary .now{margin:0 .6em 0 0}[dir=rtl] .check{margin:0 0 0 1.25rem}
+[dir=rtl] [aria-hidden=true]{display:inline-block}[dir=rtl] :is(.btn,.next) [aria-hidden=true]{transform:scaleX(-1)}[dir=rtl] .field{display:block}
+[dir=rtl] .pid,[dir=rtl] code{unicode-bidi:isolate;direction:ltr}
+[dir=rtl] .skip{left:auto;right:-99rem}[dir=rtl] .skip:focus{left:auto;right:1rem}
+@media(min-width:1100px){[dir=rtl] .book{margin:0 clamp(0rem,6vw,8rem) 0 auto}}
+@media(min-width:1300px){[dir=rtl] .acts{left:auto;right:100%;padding:0 1.5rem 0 0}}
+/* Chinese, Simplified and Traditional. Latin letters keep coming from the project's fonts; the characters come from the device. No font file is loaded. */
+:lang(zh-Hans) body{font-family:Figtree,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif}
+:lang(zh-Hant-TW) body{font-family:Figtree,"PingFang TC","Heiti TC","Microsoft JhengHei","Noto Sans CJK TC",system-ui,sans-serif}
+:lang(zh-Hans) :is(.book,dialog blockquote){font-family:"Source Serif 4","Songti SC","STSong","SimSun","Noto Serif CJK SC",Georgia,serif}
+:lang(zh-Hant-TW) :is(.book,dialog blockquote){font-family:"Source Serif 4","Songti TC","PMingLiU","Noto Serif CJK TC",Georgia,serif}
+/* No tracking between characters, room for every stroke above and below a heading, and the usual rules for where a Chinese line may break. */
+:lang(zh) :is(h1,h2,h3,h4,.hero h1 span,.hero h1.long .big,.book h1,.page h1,.qs h3){letter-spacing:0}
+:lang(zh) :is(h1,h2,h3,h4){line-height:1.3}
+:lang(zh) :is(.book h1.long,.hero h1.long .big){line-height:1.2}
+:lang(zh) :is(.hero .big,.hero .sub){line-height:1.15}
+:lang(zh) :is(.book,dialog blockquote){line-height:1.8;line-break:strict;text-spacing-trim:trim-start}

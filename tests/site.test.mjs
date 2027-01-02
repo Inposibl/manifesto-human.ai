@@ -15,7 +15,7 @@ after(() => server.close());
 
 const get = async (p) => { const r = await fetch(base + p); return { status: r.status, type: r.headers.get('content-type'), headers: r.headers, body: Buffer.from(await r.arrayBuffer()) }; };
 const attrsOf = (html, name) => { const o = []; (function w(n) { for (const a of n.attrs || []) if (a.name === name) o.push(a.value); (n.childNodes || []).forEach(w); })(parse(html)); return o; };
-const files = (d, p = '') => readdirSync(d).flatMap((f) => (['node_modules', 'dist', 'dist.next', '.git', '.vercel'].includes(f) ? [] : statSync(`${d}/${f}`).isDirectory() ? files(`${d}/${f}`, `${p}${f}/`) : [p + f]));
+const files = (d, p = '') => readdirSync(d).flatMap((f) => (['node_modules', 'dist', 'dist.next', 'dist-local', 'dist-local.next', '.git', '.vercel'].includes(f) || `${d}/${f}` === `${root}/training` ? [] : statSync(`${d}/${f}`).isDirectory() ? files(`${d}/${f}`, `${p}${f}/`) : [p + f]));
 
 test('an agent without JavaScript gets from the home page to a paragraph', async () => {
   const home = await get('/');
@@ -94,27 +94,28 @@ test('every link and anchor works, and nothing leads outside', async () => {
 });
 
 test('markdown links between documents work', () => {
-  for (const f of files(root).filter((x) => x.endsWith('.md'))) for (const [, u] of read(`${root}/${f}`).matchAll(/\]\((?!#|https:)([^)\s]+)\)/g)) assert.ok(statSync(new URL(u, `file://${root}/${f}`)), `${f} → ${u}`);
+  for (const f of files(root).filter((x) => x.endsWith('.md'))) for (const [, u] of read(`${root}/${f}`).matchAll(/\]\((?!#|https:)([^)\s]+)\)/g)) assert.ok(statSync(new URL(u, `file://${root}/${f.replace(/^locales\/[\w-]+\/documents\//, '')}`)), `${f} → ${u}`);
   assert.equal(runReal('docs.mjs', ['--check']).code, 0);
 });
 
 test('nothing private or external in the site or in the repository', () => {
-  const allowed = /^(README|FOR_AGENTS|CONTRIBUTING|GOVERNANCE|RIGHTS|CONTRIBUTORS|SECURITY)\.md$|^LICENSE-(CODE|TEXT)$|^(package(-lock)?|site\.config|vercel)\.json$|^\.gitignore$|^(\.github|docs|manifesto|questions|sample|scripts|src|support|tests)\//;
-  for (const f of files(root)) assert.match(f, allowed);
+  const allowed = /^(README|FOR_AGENTS|CONTRIBUTING|GOVERNANCE|RIGHTS|CONTRIBUTORS|SECURITY)\.md$|^LICENSE-(CODE|TEXT)$|^(package(-lock)?|site\.config|vercel)\.json$|^\.gitignore$|^(\.github|docs|locales|manifesto|questions|sample|scripts|src|support|tests)\//;
+  for (const f of files(root)) assert.match(f, allowed); assert.match(read(`${root}/.gitignore`), /^training\/$/m); // a local kit, never part of the repository
   const secret = /\/Users\/|\/home\/|\/mnt\/|[\w.+-]+@(?:gmail|anthropic|mail|yandex)\b|BEGIN [A-Z ]*PRIVATE KEY|gh[pousr]_\w{20}|_vercel_share=|x-vercel-protection-bypass|prj_\w{10}|team_\w{10}|[А-Яа-яЁё]/;
   const tracker = /google-analytics|googletagmanager|fonts\.googleapis|plausible|segment\.com|sentry|\/_vercel\/|sourceMappingURL|XMLHttpRequest|sendBeacon|\bfetch\(/;
   for (const [d, list] of [[dist, files(dist)], [root, files(root)]]) for (const f of list) {
-    if (/\.(woff2)$/.test(f) || f === 'src/social-card.png' || f === 'assets/social-card.png' || f.startsWith('tests/')) continue;
-    const t = readFileSync(`${d}/${f}`, 'utf8');
-    assert.doesNotMatch(t, secret, f); const checked = d === root && f === 'scripts/pages.mjs'
-      ? t.replace('<script defer src="/_vercel/insights/script.js"></script>', '') : t;
-    assert.doesNotMatch(checked, tracker, f);
+    if (/\.(woff2)$/.test(f) || /^locales\/[\w-]+\/social-card\.png$/.test(f) || f === 'src/social-card.png' || f === 'assets/social-card.png' || f.startsWith('tests/')) continue;
+    // Another alphabet may stand only in the folder of a further language, never in shared or English files.
+    const t = readFileSync(`${d}/${f}`, 'utf8'), further = d === root && /^locales\/(?!en\/)[\w-]+\//.test(f);
+    assert.doesNotMatch(further ? t.replace(/[А-Яа-яЁё]/g, '') : t, secret, f);
+      const checked = d === root && f === 'scripts/pages.mjs' ? t.replace('<script defer src="/_vercel/insights/script.js"></script>', '') : t;
+      assert.doesNotMatch(checked, tracker, f);
   }
   assert.deepEqual(files(dist).filter(f => f.endsWith('.png')), ['assets/social-card.png']);
   const png = readFileSync(`${dist}/assets/social-card.png`); assert.equal(png.readUInt32BE(16),1200); assert.equal(png.readUInt32BE(20),630);
   assert.ok(files(dist).every((f) => /\.(html|md|txt|json|css|js|svg|woff2|png|xml)$/.test(f)));
   const publicRepo = JSON.parse(read(`${root}/site.config.json`)).github.repository;
-  for (const f of files(root)) for (const m of (f.startsWith('tests/') || f === 'src/social-card.png' ? '' : readFileSync(`${root}/${f}`, 'utf8')).match(/https:\/\/github\.com\/[\w.-]+\/[\w.-]+/g) || []) assert.ok(f === 'package-lock.json' || m === publicRepo, `${f}: ${m}`);
+  for (const f of files(root)) for (const m of (f.startsWith('tests/') || f === 'src/social-card.png' || /^locales\/[\w-]+\/fonts\/OFL-/.test(f) ? '' : readFileSync(`${root}/${f}`, 'utf8')).match(/https:\/\/github\.com\/[\w.-]+\/[\w.-]+/g) || []) assert.ok(f === 'package-lock.json' || m === publicRepo, `${f}: ${m}`);
 });
 
 // Field name → required, in the order of the form. Enough YAML for these files.
@@ -144,7 +145,7 @@ test('a draft leaves out every optional line that is empty', () => {
 test('the licences are the official texts, and every file has known terms or is listed as open', async () => {
   assert.equal(sha256(readFileSync(`${root}/LICENSE-CODE`)), 'cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30');
   assert.equal(sha256(readFileSync(`${root}/LICENSE-TEXT`)), '28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5');
-  const cfg = JSON.parse(read(`${root}/site.config.json`)), groups = [...cfg.licences, ...cfg.no_licence_yet].map((g) => g.files);
+  const cfg = JSON.parse(read(`${root}/site.config.json`)), groups = [...cfg.licences, ...cfg.no_licence_yet, ...readdirSync(`${root}/locales`).filter((x) => !x.endsWith('.json')).flatMap((x) => JSON.parse(read(`${root}/locales/${x}/language.json`)).licences)].map((g) => g.files);
   for (const f of files(root).filter((x) => !x.startsWith('LICENSE-'))) assert.equal(groups.filter((g) => g.some((p) => (p.endsWith('/') ? f.startsWith(p) : f === p))).length, 1, f);
   for (const l of cfg.licences) { const r = await get(`/licences/${l.file}.txt`); assert.equal(r.type, 'text/plain; charset=utf-8'); assert.deepEqual(r.body, readFileSync(`${root}/${l.file}`)); }
   for (const f of ['figtree', 'source-serif-4']) assert.match((await get(`/assets/OFL-${f}.txt`)).body.toString(), /SIL OPEN FONT LICENSE Version 1\.1/i);

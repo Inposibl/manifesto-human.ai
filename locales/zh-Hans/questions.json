@@ -1,0 +1,7 @@
+[
+  { "id": "independence", "text": "老师在什么时候会因学生的独立而受益？", "context": null },
+  { "id": "power", "text": "如果证据和申诉程序都由一个人掌控，谁能质疑其决定？", "context": "设想最困难的情形：此人掌控着质疑其所需的一切资源。" },
+  { "id": "judgment", "text": "我们如何分辨一个人是学会了自行判断，还是只学会了说我们想听的话？", "context": null },
+  { "id": "scarcity", "text": "当资源太少、无法兑现每一个承诺时，我们可以彼此承诺什么？", "context": null },
+  { "id": "third", "text": "对于在协议中没有发言权的人，协议双方对其负有什么义务？", "context": null }
+]

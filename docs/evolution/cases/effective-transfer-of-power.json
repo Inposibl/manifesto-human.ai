@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "effective-transfer-of-power",
+  "text": {
+    "title": "A real transfer of power",
+    "origin": "The keeper authorized the first editorial revision of the published English beta-1.0 before public discussion. This record describes the change, not a public discussion or a vote.",
+    "objection": "Additional signatures or a declared transfer may leave the supplier’s ability to retrieve resources untouched, and people may still undertake risky work.",
+    "answer": "State that the ability to retrieve without consent remains decisive, including dependent signatories and a hidden key; avoid claiming that nobody will take the risk.",
+    "still_open": "The precise means of securing an enforceable transfer depend on the arrangement.",
+    "events": {
+      "question": {
+        "summary": "Additional signatures or a declared transfer may leave the supplier’s ability to retrieve resources untouched, and people may still undertake risky work."
+      },
+      "wording": {
+        "summary": "State that the ability to retrieve without consent remains decisive, including dependent signatories and a hidden key; avoid claiming that nobody will take the risk."
+      },
+      "decision": {
+        "summary": "Keeper’s editorial decision",
+        "subject": "A real transfer of power",
+        "options": [
+          "Keep the earlier wording",
+          "Use the exact final wording in the new edition"
+        ],
+        "reasons": "State that the ability to retrieve without consent remains decisive, including dependent signatories and a hidden key; avoid claiming that nobody will take the risk.",
+        "objections": "The precise means of securing an enforceable transfer depend on the arrangement.",
+        "revisit": "The precise means of securing an enforceable transfer depend on the arrangement."
+      }
+    }
+  },
+  "kind": "original",
+  "first_revision_exception": true,
+  "origin": {
+    "argument_by": "undisclosed",
+    "may_be_published": false,
+    "posted_by": "keeper"
+  },
+  "fragments": [
+    {
+      "id": "at-p9-5",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p9-5"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "new-p9-5",
+      "fragment": "at-p9-5",
+      "text": "The second argument is stronger. There are times when the supplier needs people who will put several years of their lives into a common undertaking. Few will take this on if tomorrow the supplier can cancel everything and take it back with impunity. So it is to his own advantage to tie his hands in advance, for example by transferring part of his means to those who will be able to object to him, and by giving up the right to take them away again. But once people have put in their labor, the advantage shifts, and he would like to untie his hands. That is when it becomes clear whether he gave power away or only announced that he had. If he can get it back with a single order, he never gave it away. Nor did he give it away if the order needs three more signatures but the people who sign are in his pay. It may also turn out that he still has a key that no one knew about. As long as he can take back what he gave without the consent of those who have both the right and the power to refuse him, the last word remains his."
+    }
+  ],
+  "events": [
+    {
+      "id": "question",
+      "type": "question",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "wording",
+      "type": "proposal",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p9-5"
+      ]
+    },
+    {
+      "id": "decision",
+      "type": "decision",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p9-5"
+      ],
+      "decision": {
+        "outcome": "accepted",
+        "interest": "none_known",
+        "stepped_aside": "not_needed",
+        "by": "keeper",
+        "review": "unavailable"
+      },
+      "links": [
+        {
+          "role": "source",
+          "url": "https://github.com/Inposibl/manifesto-human.ai/blob/b2d2d403c0df2c4bac329e79b4213b3d0b39f613/manifesto/manifesto.json"
+        }
+      ]
+    }
+  ]
+}

@@ -1,9 +1,12 @@
 node_modules/
 dist/
 dist.next/
+dist-local/
+dist-local.next/
 .vercel/
 .env*
 .DS_Store
 *.log
 tests/output/
 .vercel
+training/

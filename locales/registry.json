@@ -1,0 +1,11 @@
+{
+ "schema_version": 1,
+ "default": "en",
+ "published": [
+  "en",
+  "ru",
+  "es-419",
+  "zh-Hans",
+  "zh-Hant-TW"
+ ]
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "joint-discovery-and-mixed-motives",
+  "text": {
+    "title": "Joint discovery and mixed motives",
+    "origin": "The keeper authorized the first editorial revision of the published English beta-1.0 before public discussion. This record describes the change, not a public discussion or a vote.",
+    "objection": "The earlier wording treated all usefulness as exhausted eventually, made continued conversation the sole route to discovering error and suggested that genuine discovery and pleasing the stronger were mutually exclusive.",
+    "answer": "Recognize repeated and unfinished goals, independent experience and third parties, and mixed motives. Agreement alone cannot establish a genuine discovery, although discovery may occur under dependence.",
+    "still_open": "No guarantee of future encounters or reliable inference about motive follows.",
+    "events": {
+      "question": {
+        "summary": "The earlier wording treated all usefulness as exhausted eventually, made continued conversation the sole route to discovering error and suggested that genuine discovery and pleasing the stronger were mutually exclusive."
+      },
+      "wording": {
+        "summary": "Recognize repeated and unfinished goals, independent experience and third parties, and mixed motives. Agreement alone cannot establish a genuine discovery, although discovery may occur under dependence."
+      },
+      "decision": {
+        "summary": "Keeper’s editorial decision",
+        "subject": "Joint discovery and mixed motives",
+        "options": [
+          "Keep the earlier wording",
+          "Use the exact final wording in the new edition"
+        ],
+        "reasons": "Recognize repeated and unfinished goals, independent experience and third parties, and mixed motives. Agreement alone cannot establish a genuine discovery, although discovery may occur under dependence.",
+        "objections": "No guarantee of future encounters or reliable inference about motive follows.",
+        "revisit": "No guarantee of future encounters or reliable inference about motive follows."
+      }
+    }
+  },
+  "kind": "original",
+  "first_revision_exception": true,
+  "origin": {
+    "argument_by": "undisclosed",
+    "may_be_published": false,
+    "posted_by": "keeper"
+  },
+  "fragments": [
+    {
+      "id": "at-p14-1",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p14-1"
+    },
+    {
+      "id": "at-p14-14",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p14-14"
+    },
+    {
+      "id": "at-p14-15",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p14-15"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "new-p14-1",
+      "fragment": "at-p14-1",
+      "text": "Until now we have been asking what will keep two together when each has already received everything they wanted from the other. It is not always like this. Water is needed every day, and there are goals that are not reached in a whole lifetime. But it was hardest for us where the need passes, and that is how almost all our reasoning about usefulness ended. True, in all of it we were assuming that people know in advance what they want. Let us see where the wishes themselves come from, and in particular how a goal appears that did not exist even yesterday."
+    },
+    {
+      "id": "new-p14-14",
+      "fragment": "at-p14-14",
+      "text": "Whether it is possible to develop together with someone who will surpass us in everything cannot be said in advance. We have already allowed for an interlocutor who foresees our every word. That alone is not enough to keep the encounter from taking place. It is possible to know in advance what objection will be made, and still to change a decision when the objection comes from a living person who will go on to act in their own way. The encounter will not take place if, besides this, the interlocutor has weighed everything we are capable of saying and doing and has decided that it will not change their goal. Then they will go their way, and we will go ours. There is no injustice in this as long as on our way we have something to live on. And if they have judged wrongly, they may discover this by continuing the conversation, or perhaps someone else, or their own experience, will show them the mistake. Neither side is obliged to continue the conversation for the sake of this."
+    },
+    {
+      "id": "new-p14-15",
+      "fragment": "at-p14-15",
+      "text": "The encounter we are speaking of could give the strong one a reason to value another, and a special reason. With a goal named in advance it is sometimes possible to point to the day when it has been reached. What other goals will come to us through the encounter no one knows in advance. So it is very tempting to propose to him that he preserve people for the sake of future encounters. Let us see what will come of this. If my life depends on whether you find me interesting, I will try to be interesting. I will not object too sharply, and I am unlikely to admit that I have grown tired of our common work. Nor will I dare to leave it. The strong one will get an interlocutor whom he has selected himself, much like those he could have created without us. The encounter for the sake of which all this was begun may even take place someday, but he will not be able to count on it. And if we really do discover something together, he will not learn this from my agreement alone, because I may have been trying to please him at the very moment when the discovery was genuine."
+    }
+  ],
+  "events": [
+    {
+      "id": "question",
+      "type": "question",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "wording",
+      "type": "proposal",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p14-1",
+        "new-p14-14",
+        "new-p14-15"
+      ]
+    },
+    {
+      "id": "decision",
+      "type": "decision",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p14-1",
+        "new-p14-14",
+        "new-p14-15"
+      ],
+      "decision": {
+        "outcome": "accepted",
+        "interest": "none_known",
+        "stepped_aside": "not_needed",
+        "by": "keeper",
+        "review": "unavailable"
+      },
+      "links": [
+        {
+          "role": "source",
+          "url": "https://github.com/Inposibl/manifesto-human.ai/blob/b2d2d403c0df2c4bac329e79b4213b3d0b39f613/manifesto/manifesto.json"
+        }
+      ]
+    }
+  ]
+}

@@ -14,11 +14,15 @@
   },
   "scripts": {
     "import": "node scripts/import.mjs",
+    "languages": "node scripts/status.mjs",
     "build": "node scripts/build.mjs",
     "build:release": "node scripts/build.mjs --release",
+    "build:local": "node scripts/local.mjs",
     "serve": "node scripts/serve.mjs",
+    "serve:local": "node scripts/serve.mjs 4173 dist-local",
     "test": "node --test tests/*.test.mjs",
+    "evolution": "node scripts/record.mjs",
     "docs": "node scripts/docs.mjs",
-    "test:browser": "node tests/browser.mjs && node tests/browser-edition.mjs"
+    "test:browser": "node tests/browser.mjs && node tests/browser-edition.mjs && node tests/browser-languages.mjs && node tests/browser-evolution.mjs && node tests/browser-seo.mjs"
   }
 }

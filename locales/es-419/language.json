@@ -1,0 +1,86 @@
+{
+  "tag": "es-419",
+  "name": "Español (Latinoamérica)",
+  "short": "ES",
+  "prefix": "/es",
+  "hreflang": "es",
+  "dir": "ltr",
+  "numbers": "es-419",
+  "word_count": "spaces",
+  "availability": "approved",
+  "dictionary": [
+    "interface.json",
+    "prompts.json",
+    "messages.json",
+    "documents.json",
+    "book.json",
+    "evolution.json"
+  ],
+  "extends": null,
+  "book": "manifesto.json",
+  "questions": "questions.json",
+  "documents": {
+    "RIGHTS.md": "documents/RIGHTS.md",
+    "CONTRIBUTING.md": "documents/CONTRIBUTING.md",
+    "GOVERNANCE.md": "documents/GOVERNANCE.md",
+    "CONTRIBUTORS.md": "documents/CONTRIBUTORS.md",
+    "docs/CREATION.md": "documents/docs/CREATION.md",
+    "docs/DECISION_TEMPLATE.md": "documents/docs/DECISION_TEMPLATE.md",
+    "docs/DEPENDENCIES.md": "documents/docs/DEPENDENCIES.md"
+  },
+  "signature": "Alguien, en ninguna parte",
+  "social_card": "social-card.png",
+  "fonts": [],
+  "downloads": {
+    "html": "manifesto-es-419.html",
+    "markdown": "manifesto-es-419.md"
+  },
+  "import": {
+    "contents": "Índice",
+    "back": "Volver al índice",
+    "part_separator": ". ",
+    "months": [
+      "enero",
+      "febrero",
+      "marzo",
+      "abril",
+      "mayo",
+      "junio",
+      "julio",
+      "agosto",
+      "septiembre",
+      "octubre",
+      "noviembre",
+      "diciembre"
+    ],
+    "date": "{day} de {month} de {year}"
+  },
+  "licences": [
+    {
+      "scope": "code",
+      "files": [
+        "locales/es-419/language.json",
+        "locales/es-419/release.json",
+        "locales/es-419/interface.json",
+        "locales/es-419/prompts.json",
+        "locales/es-419/messages.json",
+        "locales/es-419/documents.json",
+        "locales/es-419/book.json",
+        "locales/es-419/evolution.json",
+        "locales/es-419/social-card.png"
+      ]
+    },
+    {
+      "scope": "text",
+      "files": [
+        "locales/es-419/manifesto.json",
+        "locales/es-419/questions.json",
+        "locales/es-419/documents/",
+        "locales/es-419/evolution/",
+        "locales/es-419/search-copy.json",
+        "locales/es-419/README.md"
+      ]
+    }
+  ],
+  "release": "release.json"
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "records-privacy-and-consent",
+  "text": {
+    "title": "Registros, privacidad y consentimiento específico",
+    "origin": "El responsable autorizó la primera revisión editorial de la beta-1.0 inglesa publicada antes de una discusión pública. Este registro describe el cambio, no una discusión ni una votación pública.",
+    "objection": "Contar el tiempo de ayuda podía entenderse como un diario detallado obligatorio. Preguntar por los datos no equivale al consentimiento informado.",
+    "answer": "Hacer el cálculo opcional y bajo control de la persona, separar pruebas de disputa y exigir consentimiento específico, informado y vigente.",
+    "still_open": "El equilibrio entre pruebas y privacidad depende del caso.",
+    "events": {
+      "question": {
+        "summary": "Contar el tiempo de ayuda podía entenderse como un diario detallado obligatorio. Preguntar por los datos no equivale al consentimiento informado."
+      },
+      "wording": {
+        "summary": "Hacer el cálculo opcional y bajo control de la persona, separar pruebas de disputa y exigir consentimiento específico, informado y vigente."
+      },
+      "decision": {
+        "summary": "Decisión editorial del responsable",
+        "subject": "Registros, privacidad y consentimiento específico",
+        "options": [
+          "Mantener la formulación anterior",
+          "Adoptar la formulación final exacta"
+        ],
+        "reasons": "Hacer el cálculo opcional y bajo control de la persona, separar pruebas de disputa y exigir consentimiento específico, informado y vigente.",
+        "objections": "El equilibrio entre pruebas y privacidad depende del caso.",
+        "revisit": "El equilibrio entre pruebas y privacidad depende del caso."
+      }
+    }
+  }
+}

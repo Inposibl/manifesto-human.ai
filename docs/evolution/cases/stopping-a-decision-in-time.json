@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "stopping-a-decision-in-time",
+  "text": {
+    "title": "Stopping a harmful decision in time",
+    "origin": "The keeper authorized the first editorial revision of the published English beta-1.0 before public discussion. This record describes the change, not a public discussion or a vote.",
+    "objection": "A second key without timely access cannot stop distribution. A stop of everything can unjustifiably withhold the undisputed shares.",
+    "answer": "Specify access, independent review, protection and replacement of the reviewer, limited scope, and time for both deciding and executing the correction. Test whether a stop works against the owner’s will.",
+    "still_open": "If the remaining food cannot cover two lives, the procedure does not choose who gets it.",
+    "events": {
+      "question": {
+        "summary": "A second key without timely access cannot stop distribution. A stop of everything can unjustifiably withhold the undisputed shares."
+      },
+      "wording": {
+        "summary": "Specify access, independent review, protection and replacement of the reviewer, limited scope, and time for both deciding and executing the correction. Test whether a stop works against the owner’s will."
+      },
+      "decision": {
+        "summary": "Keeper’s editorial decision",
+        "subject": "Stopping a harmful decision in time",
+        "options": [
+          "Keep the earlier wording",
+          "Use the exact final wording in the new edition"
+        ],
+        "reasons": "Specify access, independent review, protection and replacement of the reviewer, limited scope, and time for both deciding and executing the correction. Test whether a stop works against the owner’s will.",
+        "objections": "If the remaining food cannot cover two lives, the procedure does not choose who gets it.",
+        "revisit": "If the remaining food cannot cover two lives, the procedure does not choose who gets it."
+      }
+    }
+  },
+  "kind": "original",
+  "first_revision_exception": true,
+  "origin": {
+    "argument_by": "undisclosed",
+    "may_be_published": false,
+    "posted_by": "keeper"
+  },
+  "fragments": [
+    {
+      "id": "at-p10-11",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p10-11"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "new-p10-11",
+      "fragment": "at-p10-11",
+      "text": "There also has to be someone able to stop what is being done before it has been carried through to the end. When all the bread has been handed out, the fairest judge is already too late. The simplest thing would be to rely on the owner of the storehouse, who is always on the spot and has the key. But once he has been granted the right to decide for everyone, even on a single occasion, it will be hard to get that right back by the time of the next dispute. So someone else must also be able to stop the distribution, even against the owner’s will. A second key is not enough for this, because whoever holds it must also reach the storehouse in time and be let in. Such a right is dangerous too. It can be used to hold up a rival again and again until he is ruined, or to leave everyone else without bread because of a single disputed share. For this reason only what is in dispute is stopped, if it can be separated from the rest, and it is agreed in advance who has the right to stop things and for how long, who will take that person’s place, who will check the reasons, who will protect the one who complained, and who will pay if things were stopped for nothing. Sometimes everything has to be stopped at once, because otherwise the bread will be handed out before anyone has looked into the matter. Then the one who checks the reasons also checks whether the others can be given their share without waiting for the dispute to end, and does not have to take the owner’s word for it that their share cannot be separated. The time allowed must be enough both for reaching a decision and for carrying it out while the bread can still help. But if there is bread left for only one and two people need it, such an arrangement will not tell us whom to give it to. A trial refusal will show whether it works in the other cases. We have to see whether things really do stop when the owner is against it."
+    }
+  ],
+  "events": [
+    {
+      "id": "question",
+      "type": "question",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "wording",
+      "type": "proposal",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p10-11"
+      ]
+    },
+    {
+      "id": "decision",
+      "type": "decision",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p10-11"
+      ],
+      "decision": {
+        "outcome": "accepted",
+        "interest": "none_known",
+        "stepped_aside": "not_needed",
+        "by": "keeper",
+        "review": "unavailable"
+      },
+      "links": [
+        {
+          "role": "source",
+          "url": "https://github.com/Inposibl/manifesto-human.ai/blob/b2d2d403c0df2c4bac329e79b4213b3d0b39f613/manifesto/manifesto.json"
+        }
+      ]
+    }
+  ]
+}

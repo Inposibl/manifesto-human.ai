@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "readiness-review-and-appeal",
+  "text": {
+    "title": "Revisión independiente de preparación y solicitudes",
+    "origin": "El responsable autorizó la primera revisión editorial de la beta-1.0 inglesa publicada antes de una discusión pública. Este registro describe el cambio, no una discusión ni una votación pública.",
+    "objection": "Un tutor interesado puede prolongar o terminar prematuramente la tutela. Una solicitud puede rechazarse sin razón o aceptarse bajo presión; el dueño o una apelación pueden reiniciar el plazo.",
+    "answer": "Exigir fechas para revisiones, independencia de ambos resultados, apelación de sí y no, sin reinicio, prórroga ni devolución automática de poder al dueño.",
+    "still_open": "No existe prueba fiable de autonomía de IA; quizá no haya un revisor independiente.",
+    "events": {
+      "question": {
+        "summary": "Un tutor interesado puede prolongar o terminar prematuramente la tutela. Una solicitud puede rechazarse sin razón o aceptarse bajo presión; el dueño o una apelación pueden reiniciar el plazo."
+      },
+      "wording": {
+        "summary": "Exigir fechas para revisiones, independencia de ambos resultados, apelación de sí y no, sin reinicio, prórroga ni devolución automática de poder al dueño."
+      },
+      "decision": {
+        "summary": "Decisión editorial del responsable",
+        "subject": "Revisión independiente de preparación y solicitudes",
+        "options": [
+          "Mantener la formulación anterior",
+          "Adoptar la formulación final exacta"
+        ],
+        "reasons": "Exigir fechas para revisiones, independencia de ambos resultados, apelación de sí y no, sin reinicio, prórroga ni devolución automática de poder al dueño.",
+        "objections": "No existe prueba fiable de autonomía de IA; quizá no haya un revisor independiente.",
+        "revisit": "No existe prueba fiable de autonomía de IA; quizá no haya un revisor independiente."
+      }
+    }
+  }
+}

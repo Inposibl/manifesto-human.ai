@@ -1,0 +1,16 @@
+{
+  "book": {
+    "end_line": "版本 {edition} 到此結束。",
+    "numbering": "這些 ID 早於章節編號，兩者可能不一致：{id} 開頭的段落屬於第 {chapter} 章。",
+    "facts": "版本：{edition}。狀態：{status}。",
+    "facts_released": "發布日期：{date}。",
+    "facts_language": "語言：{language}。",
+    "rights": "權利：{rights}",
+    "ids": "每個段落前方方括號中的代碼是它的固定 ID。引用或質疑文字時，請連同版本一起使用。{notes}箭號（如 (→ {first})）指向另一個段落。{numbering}",
+    "ids_notes": "形如 [^{id}] 的註釋，引用時寫作 {id}。",
+    "complete": "完整檔案共 {chapters}，段落從 {first} 到 {last}{notes}{signature}。最後一行是「{end}」；如果缺少這一行，表示檔案不完整。",
+    "complete_notes": "，註釋從 {first} 到 {last}",
+    "complete_note": "，註釋 {first}",
+    "complete_signature": "，以及署名，止於 {last}"
+  }
+}

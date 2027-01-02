@@ -1,0 +1,119 @@
+{
+  "tag": "ru",
+  "name": "Русский",
+  "short": "RU",
+  "prefix": "/ru",
+  "dir": "ltr",
+  "numbers": "ru",
+  "word_count": "spaces",
+  "availability": "approved",
+  "dictionary": [
+    "interface.json",
+    "prompts.json",
+    "messages.json",
+    "documents.json",
+    "book.json",
+    "evolution.json"
+  ],
+  "extends": null,
+  "book": "manifesto.json",
+  "questions": "questions.json",
+  "release": "release.json",
+  "documents": {
+    "RIGHTS.md": "documents/RIGHTS.md",
+    "CONTRIBUTING.md": "documents/CONTRIBUTING.md",
+    "GOVERNANCE.md": "documents/GOVERNANCE.md",
+    "CONTRIBUTORS.md": "documents/CONTRIBUTORS.md",
+    "docs/CREATION.md": "documents/docs/CREATION.md",
+    "docs/DECISION_TEMPLATE.md": "documents/docs/DECISION_TEMPLATE.md",
+    "docs/DEPENDENCIES.md": "documents/docs/DEPENDENCIES.md"
+  },
+  "signature": "Некто, Негде",
+  "social_card": "social-card.png",
+  "fonts": [
+    {
+      "family": "Figtree",
+      "file": "fonts/onest-cyrillic-wght-normal.woff2",
+      "as": "ui-cyrillic.woff2",
+      "weight": "300 900",
+      "style": "normal",
+      "range": "U+0301,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0491,U+04B0-04B1,U+2116",
+      "preload": true,
+      "licence": "fonts/OFL-onest.txt"
+    },
+    {
+      "family": "Source Serif 4",
+      "package": "source-serif-4",
+      "file": "source-serif-4-cyrillic-wght-normal.woff2",
+      "as": "serif-cyrillic.woff2",
+      "weight": "200 900",
+      "style": "normal",
+      "range": "U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116"
+    },
+    {
+      "family": "Source Serif 4",
+      "package": "source-serif-4",
+      "file": "source-serif-4-cyrillic-wght-italic.woff2",
+      "as": "serif-cyrillic-italic.woff2",
+      "weight": "200 900",
+      "style": "italic",
+      "range": "U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116"
+    }
+  ],
+  "downloads": {
+    "html": "manifesto-ru.html",
+    "markdown": "manifesto-ru.md"
+  },
+  "import": {
+    "contents": "Оглавление",
+    "back": "К оглавлению",
+    "months": [
+      "января",
+      "февраля",
+      "марта",
+      "апреля",
+      "мая",
+      "июня",
+      "июля",
+      "августа",
+      "сентября",
+      "октября",
+      "ноября",
+      "декабря"
+    ],
+    "date": "{day} {month} {year}",
+    "after_title": "Два вопроса после чтения"
+  },
+  "licences": [
+    {
+      "scope": "code",
+      "files": [
+        "locales/ru/language.json",
+        "locales/ru/release.json",
+        "locales/ru/interface.json",
+        "locales/ru/prompts.json",
+        "locales/ru/messages.json",
+        "locales/ru/documents.json",
+        "locales/ru/book.json",
+        "locales/ru/evolution.json",
+        "locales/ru/social-card.png"
+      ]
+    },
+    {
+      "scope": "text",
+      "files": [
+        "locales/ru/manifesto.json",
+        "locales/ru/questions.json",
+        "locales/ru/evolution/",
+        "locales/ru/documents/",
+        "locales/ru/search-copy.json"
+      ]
+    },
+    {
+      "scope": "others",
+      "files": [
+        "locales/ru/fonts/"
+      ]
+    }
+  ]
+}

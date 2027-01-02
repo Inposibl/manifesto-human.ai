@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "promises-and-scope-of-decisions",
+  "text": {
+    "title": "Promesas, responsabilidad y alcance de las cuatro decisiones",
+    "origin": "El responsable autorizó la primera revisión editorial de la beta-1.0 inglesa publicada antes de una discusión pública. Este registro describe el cambio, no una discusión ni una votación pública.",
+    "objection": "La promesa paterna podía vincular el trabajo de la hija o garantizar un servicio de por vida esperado. El resumen podía extender la segunda decisión sin una condición para IA.",
+    "answer": "Responde quien prometió sin adquirir derecho al trabajo ajeno; separar gastos, expectativas y cuidado sin contacto peligroso. Para IA, la segunda decisión requiere una solicitud iniciada por el propio sistema a un humano para defender judicialmente el derecho a la vida propio o de un grupo, no un encargo o experimento humano.",
+    "still_open": "No se establece autonomía ni personalidad jurídica de IA. Siguen abiertos el alcance no humano de la primera decisión, la extinción del cuidado parental y la indemnización.",
+    "events": {
+      "question": {
+        "summary": "La promesa paterna podía vincular el trabajo de la hija o garantizar un servicio de por vida esperado. El resumen podía extender la segunda decisión sin una condición para IA."
+      },
+      "wording": {
+        "summary": "Responde quien prometió sin adquirir derecho al trabajo ajeno; separar gastos, expectativas y cuidado sin contacto peligroso. Para IA, la segunda decisión requiere una solicitud iniciada por el propio sistema a un humano para defender judicialmente el derecho a la vida propio o de un grupo, no un encargo o experimento humano."
+      },
+      "decision": {
+        "summary": "Decisión editorial del responsable",
+        "subject": "Promesas, responsabilidad y alcance de las cuatro decisiones",
+        "options": [
+          "Mantener la formulación anterior",
+          "Adoptar la formulación final exacta"
+        ],
+        "reasons": "Responde quien prometió sin adquirir derecho al trabajo ajeno; separar gastos, expectativas y cuidado sin contacto peligroso. Para IA, la segunda decisión requiere una solicitud iniciada por el propio sistema a un humano para defender judicialmente el derecho a la vida propio o de un grupo, no un encargo o experimento humano.",
+        "objections": "No se establece autonomía ni personalidad jurídica de IA. Siguen abiertos el alcance no humano de la primera decisión, la extinción del cuidado parental y la indemnización.",
+        "revisit": "No se establece autonomía ni personalidad jurídica de IA. Siguen abiertos el alcance no humano de la primera decisión, la extinción del cuidado parental y la indemnización."
+      }
+    }
+  }
+}

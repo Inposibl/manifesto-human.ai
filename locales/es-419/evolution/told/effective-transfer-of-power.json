@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "effective-transfer-of-power",
+  "text": {
+    "title": "Transferencia efectiva del poder",
+    "origin": "El responsable autorizó la primera revisión editorial de la beta-1.0 inglesa publicada antes de una discusión pública. Este registro describe el cambio, no una discusión ni una votación pública.",
+    "objection": "Una transferencia declarada y firmas adicionales pueden dejar intacta la capacidad de recuperar recursos; algunas personas aceptarán el riesgo.",
+    "answer": "Identificar la capacidad real de recuperar sin consentimiento, incluidas firmas dependientes y una llave oculta; evitar el absoluto de que nadie arriesgará.",
+    "still_open": "Los mecanismos dependen del orden concreto.",
+    "events": {
+      "question": {
+        "summary": "Una transferencia declarada y firmas adicionales pueden dejar intacta la capacidad de recuperar recursos; algunas personas aceptarán el riesgo."
+      },
+      "wording": {
+        "summary": "Identificar la capacidad real de recuperar sin consentimiento, incluidas firmas dependientes y una llave oculta; evitar el absoluto de que nadie arriesgará."
+      },
+      "decision": {
+        "summary": "Decisión editorial del responsable",
+        "subject": "Transferencia efectiva del poder",
+        "options": [
+          "Mantener la formulación anterior",
+          "Adoptar la formulación final exacta"
+        ],
+        "reasons": "Identificar la capacidad real de recuperar sin consentimiento, incluidas firmas dependientes y una llave oculta; evitar el absoluto de que nadie arriesgará.",
+        "objections": "Los mecanismos dependen del orden concreto.",
+        "revisit": "Los mecanismos dependen del orden concreto."
+      }
+    }
+  }
+}

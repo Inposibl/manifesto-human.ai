@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "founder-after-leaving",
+  "text": {
+    "title": "Founder’s protection without immunity",
+    "origin": "The keeper authorized the first editorial revision of the published English beta-1.0 before public discussion. This record describes the change, not a public discussion or a vote.",
+    "objection": "The second decision seemed to promise both a livelihood and an audience, and protection after leaving could be read as exemption from responsibility or guaranteed salary. Fixed review pay did not secure the next assignment.",
+    "answer": "Separate the necessary means from a voice; protect against retaliation without cancelling liability, keep actual promises and use reviewers whose future appointments do not depend on the outcome.",
+    "still_open": "No guarantee of recognition, former salary without a promise, or entirely independent reviewers.",
+    "events": {
+      "question": {
+        "summary": "The second decision seemed to promise both a livelihood and an audience, and protection after leaving could be read as exemption from responsibility or guaranteed salary. Fixed review pay did not secure the next assignment."
+      },
+      "wording": {
+        "summary": "Separate the necessary means from a voice; protect against retaliation without cancelling liability, keep actual promises and use reviewers whose future appointments do not depend on the outcome."
+      },
+      "decision": {
+        "summary": "Keeper’s editorial decision",
+        "subject": "Founder’s protection without immunity",
+        "options": [
+          "Keep the earlier wording",
+          "Use the exact final wording in the new edition"
+        ],
+        "reasons": "Separate the necessary means from a voice; protect against retaliation without cancelling liability, keep actual promises and use reviewers whose future appointments do not depend on the outcome.",
+        "objections": "No guarantee of recognition, former salary without a promise, or entirely independent reviewers.",
+        "revisit": "No guarantee of recognition, former salary without a promise, or entirely independent reviewers."
+      }
+    }
+  },
+  "kind": "original",
+  "first_revision_exception": true,
+  "origin": {
+    "argument_by": "undisclosed",
+    "may_be_published": false,
+    "posted_by": "keeper"
+  },
+  "fragments": [
+    {
+      "id": "at-p16-5",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p16-5"
+    },
+    {
+      "id": "at-p16-6c",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p16-6c"
+    },
+    {
+      "id": "at-p16-7",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p16-7"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "new-p16-5",
+      "fragment": "at-p16-5",
+      "text": "The trouble here is that three different events have run together. A person can finish their work. They can lose power over it. And they can cease to exist. If along with power the founder is also deprived of the means of living and of the possibility of being heard, then for him the second event differs little from the third. In that case he will hold on to power to the last, and it is hard to reproach him. Our second decision relieves him of one fear. If he has nowhere else to live and nothing else to live on, he will not pay with his home for giving up his post. Whether he will be heard out even after he has handed over the keys depends also on how objections are dealt with here, and no one promises to agree with him. Where both of these have been secured, he has far less reason to hold on to his post, and this is also to the advantage of those who are waiting for him to give up his place. It remains to understand what begins for the founder himself once the place has been given up."
+    },
+    {
+      "id": "new-p16-6c",
+      "fragment": "at-p16-6c",
+      "text": "Along with the keys the teacher gave up a great deal. He lived on the salary of the person in charge, and his position protected him. Every evening there were people around him, and the pupil’s successes proved that his life had not been lived in vain. The arrangement must go on protecting him even now, so that no one settles scores with him once he no longer has the keys. This protection does not relieve him of having to answer for his earlier decisions. If, for example, he sold off instruments that belonged to everyone, compensation can be demanded of him even after he has left. Neither he himself nor the one who demands payment has the right to decide alone how much he owes. But if there is nowhere else for him to get what is necessary for life, that remains his even then, as we have just been saying. We did not promise him his former salary, but if someone else promised it, that promise has to be kept. Company and recognition cannot be returned to him as a matter of duty. The pupil may refute him and found a school of his own, and after some time no one there will remember whose pupil he was. He has the right to move away, and he is not obliged to remind anyone. The loss is real, and we cannot promise the teacher anything of equal value to replace it. But now, if someone comes to him to talk, he knows that this person came of their own accord."
+    },
+    {
+      "id": "new-p16-7",
+      "fragment": "at-p16-7",
+      "text": "If the teacher decides after all to test his guess, everything will depend on what was arranged long before that morning. Some of the nights must be kept for those who cannot yet show successful results. The readings must be checked by people who will be paid the same whatever the check shows, and whether they are called on again must not depend on its outcome. This does not yet make them independent, but without it they are certainly dependent. And a complaint against the person in charge must be decided by someone else. While the teacher himself was in charge, such rules would have been to his disadvantage. Now he will make use of them on an equal footing with the man he once refused."
+    }
+  ],
+  "events": [
+    {
+      "id": "question",
+      "type": "question",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "wording",
+      "type": "proposal",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p16-5",
+        "new-p16-6c",
+        "new-p16-7"
+      ]
+    },
+    {
+      "id": "decision",
+      "type": "decision",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p16-5",
+        "new-p16-6c",
+        "new-p16-7"
+      ],
+      "decision": {
+        "outcome": "accepted",
+        "interest": "none_known",
+        "stepped_aside": "not_needed",
+        "by": "keeper",
+        "review": "unavailable"
+      },
+      "links": [
+        {
+          "role": "source",
+          "url": "https://github.com/Inposibl/manifesto-human.ai/blob/b2d2d403c0df2c4bac329e79b4213b3d0b39f613/manifesto/manifesto.json"
+        }
+      ]
+    }
+  ]
+}

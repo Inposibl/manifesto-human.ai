@@ -16,6 +16,8 @@ Leave out `--approved` while the text is under review. A preview can show it, an
 
 The import never changes wording. It folds technical spaces and line breaks, and keeps no-break spaces. If it finds a problem, it prints the line and the reason, and keeps the previous edition.
 
+For a book in another language add `--lang <tag>`. The result goes into the folder of that language, and the approvals are kept in its `release.json`. See [docs/LANGUAGES.md](../docs/LANGUAGES.md).
+
 ## The HTML it accepts
 
 There are two layouts. The import tells them apart by itself.

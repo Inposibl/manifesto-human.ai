@@ -3,18 +3,22 @@
 // reads translation files, changes author text, or promotes a locale.
 import { parse, parseFragment, serializeOuter } from 'parse5';
 import { esc, plain, same, units, outline, readHtml, assertSame } from './model.mjs';
+import { publicWorkData } from './search-copy.mjs';
 
 export const EN_LABELS = Object.freeze({
   chapterPage: 'Chapter page', fullChapter: 'Read this chapter in the full book',
   fullParagraph: 'Read in full book', contents: 'Contents', previous: 'Previous chapter',
   next: 'Next chapter', edition: 'Edition', rights: 'Rights and licence',
-  languages: 'Read in another language', skip: 'Skip to content', book: 'Full Manifesto'
+  languages: 'Read in another language', skip: 'Skip to content', book: 'Full Manifesto',
+  evolution: 'How the text has changed', history: 'History'
 });
 export const CONTENT_ROUTES = Object.freeze([
   '/', '/manifesto', '/agents', '/how-it-was-created', '/participate',
   '/contributing', '/governance', '/decision-template', '/rights',
-  '/dependencies', '/support'
+  '/dependencies', '/support', '/evolution'
 ]);
+// One page for each recorded case. A language has only the cases that are told in it, so only real pairs are linked.
+export const isCaseRoute = r => /^\/evolution\/[a-z][a-z0-9]*(-[a-z0-9]+)*$/.test(r) && r !== '/evolution/editions';
 export const EN_DESCRIPTIONS = Object.freeze({
   ch1: 'An astronomer hands over his telescope. What happens when his successor controls the means of testing his ideas? A thought experiment about human and AI futures.',
   ch2: 'Who is accountable when a machine refuses a request? The chapter examines human oversight, the limits of obedience, and the claim to control a future AI.',
@@ -75,7 +79,9 @@ const publicOrigin = origin => {
 // The #05 language registry supplies lang, hreflang separately, prefix, dir,
 // native name, publication status, the approved model and localized labels.
 // publishedChapterIds may be a subset, e.g. while a translation is incomplete.
-export function seoRegistry(locales) {
+// A locale marked local is a draft for a private build on one computer. It is shown only when
+// draft is true, which addSearchPages sets for builds that are not a release.
+export function seoRegistry(locales, draft = false) {
   const languages = new Set(), search = new Set(), prefixes = new Set();
   const reserved = new Set(CONTENT_ROUTES.filter(x=>x!=='/').map(x=>x.slice(1)).concat(['assets','downloads','licences','manifesto','404','api','_vercel','sitemap','robots','project','llms','index']));
   for (const l of locales) {
@@ -87,19 +93,25 @@ export function seoRegistry(locales) {
     if (languages.has(lang) || search.has(hreflang) || prefixes.has(l.prefix)) throw Error('Duplicate locale, prefix or hreflang: ' + lang);
     languages.add(lang); search.add(hreflang); prefixes.add(l.prefix);
   }
-  return locales.filter(l=>l.published).map(l => {
-    if (!l.doc || l.doc.sample || !l.doc.approved || !l.doc.released_at || !l.doc.edition || l.doc.language !== l.lang) throw Error('Unapproved or mismatched published locale: ' + l.lang);
+  return locales.filter(l=>l.published || (draft && l.local)).map(l => {
+    if (!l.doc || l.doc.sample || (l.published && (!l.doc.approved || !l.doc.released_at)) || !l.doc.edition || l.doc.language !== l.lang) throw Error('Unapproved or mismatched published locale: ' + l.lang);
     if (!l.labels || Object.keys(EN_LABELS).some(k=>typeof l.labels[k]!=='string' || !l.labels[k].trim())) throw Error('Missing chapter UI labels: ' + l.lang);
     const list = l.doc.chapters.map(x=>x.id);
     if (new Set(list).size !== list.length || list.some(id=>!validId(id))) throw Error('Invalid or duplicate chapter ID: ' + l.lang);
     const selected = l.publishedChapterIds ?? list;
     if (new Set(selected).size !== selected.length || selected.some(id=>!list.includes(id))) throw Error('Unknown or duplicate published chapter: ' + l.lang);
     const routes = l.routes;
-    if (!Array.isArray(routes) || new Set(routes).size !== routes.length || !['/','/manifesto','/rights'].every(r=>routes.includes(r)) || routes.some(r=>!validRoute(r) || !CONTENT_ROUTES.includes(r))) throw Error('Invalid content routes: ' + l.lang);
+    if (!Array.isArray(routes) || new Set(routes).size !== routes.length || !['/','/manifesto','/rights'].every(r=>routes.includes(r)) || routes.some(r=>!validRoute(r) || !(CONTENT_ROUTES.includes(r) || isCaseRoute(r)))) throw Error('Invalid content routes: ' + l.lang);
     return {...l, selected:new Set(selected), routes:[...routes, ...selected.map(chapterRoute)]};
   });
 }
 
+// At most 157 characters, cut between words where the writing system has spaces.
+const shorten=(s)=>{
+  const all=Array.from(s); if(all.length<=157) return s.trim();
+  const cut=all.slice(0,157).join(''), space=cut.lastIndexOf(' ');
+  return (space>100?cut.slice(0,space):cut).trim().replace(/[\s,;:.]+$/,'')+'…';
+};
 export function chapterMap(locale) {
   return outline(locale.doc).chapters.filter(c=>!locale.selected || locale.selected.has(c.id)).map(c=>({
     id:c.id, title:c.title, number:c.number ?? null, first:c.first, last:c.last, count:c.count,
@@ -133,6 +145,16 @@ function seoMeta(html, locale, route, all, origin, release) {
   if (!head?.sourceCodeLocation?.endTag || !root?.sourceCodeLocation?.startTag) throw Error('Missing HTML head for '+localePath(locale,route));
   if (get(root,'lang')!==locale.lang) throw Error('Rendered language differs from registry: '+locale.lang);
   const edits=[];
+  const editorial = route==='/' ? locale.searchCopy?.home : route==='/manifesto' ? locale.searchCopy?.reader : null;
+  if (editorial) for(const n of head.childNodes) {
+    const at=n.sourceCodeLocation; if(!at)continue;
+    if(n.tagName==='title')edits.push([at.startOffset,at.endOffset,'<title>'+esc(editorial.title)+'</title>']);
+    if(n.tagName==='meta') {
+      const key=get(n,'name') || get(n,'property');
+      const v=key==='description'||key==='og:description'||key==='twitter:description'?editorial.description:key==='og:title'||key==='twitter:title'?editorial.title:null;
+      if(v!==null) {const attr=get(n,'name')?'name':'property';edits.push([at.startOffset,at.endOffset,'<meta '+attr+'="'+esc(key)+'" content="'+esc(v)+'">']);}
+    }
+  }
   if (get(root,'dir') && get(root,'dir')!==locale.dir) throw Error('Rendered direction differs from registry: '+locale.lang);
   if (!get(root,'dir')) edits.push([root.sourceCodeLocation.startTag.endOffset-1,root.sourceCodeLocation.startTag.endOffset-1,' dir="'+locale.dir+'"']);
   for (const n of head.childNodes) {
@@ -142,7 +164,9 @@ function seoMeta(html, locale, route, all, origin, release) {
   if (release && noindex) throw Error('Published indexable page says noindex: '+localePath(locale,route));
   const end=head.childNodes.find(n=>n.tagName==='script'&&get(n,'defer')!==undefined)?.sourceCodeLocation.startOffset ?? head.sourceCodeLocation.endTag.startOffset;
   const tags = release ? '<link rel="canonical" href="'+esc(origin+localePath(locale,route))+'">\n'+headLinks(all,route,origin) : (noindex?'':'<meta name="robots" content="noindex, nofollow">');
-  edits.push([end,end,tags+'\n']);
+  const work = release ? publicWorkData(locale.doc,locale.searchCopy,origin,locale.prefix,route) : null;
+  const structured = work ? '<script type="application/ld+json">'+JSON.stringify(work).replaceAll('<','\\u003c')+'</script>\n' : '';
+  edits.push([end,end,tags+'\n'+structured]);
   return patch(html,edits);
 }
 function chapterToc(reader, locale) {
@@ -172,7 +196,7 @@ function standaloneChapter({reader,locale,record,registry,origin,release,brand})
   const doc=locale.doc, c=doc.chapters.find(x=>x.id===record.id), label=locale.labels;
   const tree=parse(reader), section=one(tree,n=>n.tagName==='section' && get(n,'id')===c.id);
   if (!section) throw Error('Chapter missing in validated reader: '+c.id);
-  for (const n of [...walk(section)]) if(n!==section && get(n,'data-ui')!==undefined && n.parentNode) remove(n);
+  for (const n of [...walk(section)]) if(n!==section && get(n,'data-ui')!==undefined && get(n,'data-retired')===undefined && n.parentNode) remove(n);
   const heading=one(section,n=>get(n,'data-unit')===c.id);
   if(!heading || !/^h[1-6]$/.test(heading.tagName)) throw Error('No author heading for '+c.id);
   heading.tagName=heading.nodeName='h1';
@@ -182,18 +206,19 @@ function standaloneChapter({reader,locale,record,registry,origin,release,brand})
   for(const n of [...walk(section)]) {
     const href=get(n,'href');
     if (n.tagName==='a' && href?.startsWith('#') && !ids.has(href.slice(1))) set(n,'href',base+href);
-    if (get(n,'data-para') && get(n,'id')) append(n,'<div class="chapter-paragraph-link" data-ui><a href="'+esc(base+'#'+get(n,'id'))+'" aria-label="'+esc(label.fullParagraph+' '+get(n,'id'))+'">'+esc(label.fullParagraph)+' · '+esc(get(n,'id'))+' ↗</a></div>');
+    if (get(n,'data-para') && get(n,'id')) append(n,'<div class="chapter-paragraph-link" data-ui><a href="'+esc(base+'#'+get(n,'id'))+'" aria-label="'+esc(label.fullParagraph+' '+get(n,'id'))+'">'+esc(label.fullParagraph)+' · '+esc(get(n,'id'))+' ↗</a>'+(locale.history?.has(get(n,'id'))?' · <a href="'+esc(localePath(locale,locale.history.get(get(n,'id')).path))+'" data-history aria-label="'+esc(locale.history.get(get(n,'id')).label)+'">'+esc(label.history)+'</a>':'')+'</div>');
   }
   const chapterTitle=(c.label?c.label+' ':'')+plain(c.title);
-  const title=chapterTitle+' | '+brand;
+  const title=locale.searchCopy?.chapters[c.id]?.title || chapterTitle+' | '+brand;
   const excerpt=units({chapters:[c],notes:[],signature:[]}).map(u=>same(plain(u.inline))).find(t=>t.length>50)||chapterTitle;
-  const description=locale.descriptions?.[c.id] || Array.from((chapterTitle+': '+excerpt).replace(/\{[\w-]+\}/g,'')).slice(0,157).join('').trim()+(Array.from(chapterTitle+': '+excerpt).length>157?'…':'');
+  const description=locale.descriptions?.[c.id] || shorten((chapterTitle+': '+excerpt).replace(/\{[\w-]+\}/g,''));
   const route=chapterRoute(c.id), url=localePath(locale,route);
   const list=chapterMap(locale), i=list.findIndex(x=>x.id===c.id);
   const chapterLink=(x,t)=>x?'<a href="'+esc(x.path)+'">'+(t?esc(t)+': ':'')+esc((x.number?x.number+'. ':'')+x.title)+'</a>':'';
   const back='<a href="'+esc(base+'#'+c.id)+'">'+esc(label.fullChapter)+' ↗</a>';
   const equivalents=alternateLinks(registry,route,origin||'').filter(a=>a.hreflang!=='x-default');
-  const translations=release && equivalents.length>1 ? '<nav class="chapter-languages" aria-label="'+esc(label.languages)+'">'+equivalents.map(a=>a.locale.lang===locale.lang?'<span aria-current="true" lang="'+esc(a.locale.lang)+'">'+esc(a.locale.nativeName)+'</span>':'<a href="'+esc(localePath(a.locale,route))+'" lang="'+esc(a.locale.lang)+'" hreflang="'+esc(a.hreflang)+'">'+esc(a.locale.nativeName)+'</a>').join(' ')+'</nav>':'';
+  // The hreflang attribute of a link names the language of its page (the tag, es-419), as the menu of the header does; the search tag (es) is for <link rel=alternate> only.
+  const translations=(release || registry.some(l=>l.local)) && equivalents.length>1 ? '<nav class="chapter-languages langs wrap" aria-label="'+esc(label.languages)+'">'+equivalents.map(a=>a.locale.lang===locale.lang?'<span aria-current="true" lang="'+esc(a.locale.lang)+'">'+esc(a.locale.nativeName)+'</span>':'<a href="'+esc(localePath(a.locale,route))+'" lang="'+esc(a.locale.lang)+'" hreflang="'+esc(a.locale.lang)+'">'+esc(a.locale.nativeName)+'</a>').join(' ')+'</nav>':'';
   const toc=list.map(x=>'<li>'+(x.id===c.id?'<span aria-current="page">'+esc((x.number?x.number+'. ':'')+x.title)+'</span>':chapterLink(x,''))+'</li>').join('');
   const foot='<nav class="chapter-neighbours" aria-label="'+esc(label.contents)+'">'+chapterLink(list[i-1],label.previous)+chapterLink(list[i+1],label.next)+back+'</nav>';
   const signature=doc.signature.map(s=>plain(s.inline)).join(' ');
@@ -202,12 +227,14 @@ function standaloneChapter({reader,locale,record,registry,origin,release,brand})
   const scripts=[...walk(one(tree,n=>n.tagName==='head'))].filter(n=>n.tagName==='script'&&get(n,'defer')!==undefined&&get(n,'src'));
   if (release && scripts.length!==1) throw Error('Expected one release analytics tag: '+locale.lang);
   const analytics=release?scripts.map(n=>serializeOuter(n)).join('')+'\n':'';
+  // Where the book has more than one language, its small script keeps the paragraph when the language changes.
+  const keeper=translations?[...walk(one(tree,n=>n.tagName==='head'))].filter(n=>n.tagName==='script'&&get(n,'type')==='module'&&get(n,'src')==='/assets/languages.js').map(n=>serializeOuter(n)).join(''):'';
   const readerStyles=[...walk(one(tree,n=>n.tagName==='head'))].filter(n=>n.tagName==='link' && (get(n,'rel')==='stylesheet' || (get(n,'rel')==='preload' && get(n,'as')==='font')) && /^\/assets\/[A-Za-z0-9_.\/-]+$/.test(get(n,'href')||'')).map(n=>serializeOuter(n)).join('');
   const styles=readerStyles || '<link rel="stylesheet" href="/assets/style.css">';
   const wordmark=brand.endsWith('.ai')?esc(brand.slice(0,-3))+'<b>.ai</b>':esc(brand);
   const card=release?[...walk(one(tree,n=>n.tagName==='head'))].filter(n=>n.tagName==='meta' && (/^og:image(?::|$)/.test(get(n,'property')||'') || get(n,'property')==='og:site_name' || ['twitter:card','twitter:image'].includes(get(n,'name')))).map(n=>serializeOuter(n)).join(''):'';
   const rights=localePath(locale,'/rights');
-  const html='<!doctype html>\n<html lang="'+esc(locale.lang)+'" dir="'+locale.dir+'" data-themed class="chapter-page"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+esc(title)+'</title><meta name="description" content="'+esc(description)+'">\n'+(release?'<meta property="og:type" content="article"><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(description)+'"><meta property="og:url" content="'+esc(origin+url)+'"><meta name="twitter:title" content="'+esc(title)+'"><meta name="twitter:description" content="'+esc(description)+'">'+card:'')+'<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">'+styles+'<link rel="stylesheet" href="/assets/chapter-index.css"><script src="/assets/boot.js"></script>'+analytics+'</head><body><a class="skip" href="#ui-main">'+esc(label.skip)+'</a><header class="wrap"><div class="top"><a class="logo" href="'+esc(localePath(locale,'/'))+'">'+wordmark+'</a><nav><a href="'+esc(base)+'">'+esc(label.book)+'</a><a href="'+esc(base+'#'+esc(doc.contents_id||'toc'))+'">'+esc(label.contents)+'</a></nav></div>'+translations+'</header><main id="ui-main" class="wrap chapter-reading"><div class="book chapter-book"><p class="meta" data-ui>'+esc(doc.title)+'</p><p class="meta" data-ui>'+esc(label.edition)+' '+esc(doc.edition)+' · '+esc(signature)+' · <a href="'+esc(rights)+'">'+esc(label.rights)+'</a></p><p class="meta" data-ui>'+back+'</p>'+serializeOuter(section)+foot+'<details class="chapter-toc"><summary>'+esc(label.contents)+'</summary><ol>'+toc+'</ol></details></div></main></body></html>\n';
+  const html='<!doctype html>\n<html lang="'+esc(locale.lang)+'" dir="'+locale.dir+'" data-themed class="chapter-page"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+esc(title)+'</title><meta name="description" content="'+esc(description)+'">\n'+(release?'<meta property="og:type" content="article"><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(description)+'"><meta property="og:url" content="'+esc(origin+url)+'"><meta name="twitter:title" content="'+esc(title)+'"><meta name="twitter:description" content="'+esc(description)+'">'+card:'')+'<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">'+styles+'<link rel="stylesheet" href="/assets/chapter-index.css"><script src="/assets/boot.js"></script>'+keeper+analytics+'</head><body><a class="skip" href="#ui-main">'+esc(label.skip)+'</a><header class="wrap"><div class="top"><a class="logo" href="'+esc(localePath(locale,'/'))+'">'+wordmark+'</a><nav><a href="'+esc(base)+'">'+esc(label.book)+'</a><a href="'+esc(base+'#'+esc(doc.contents_id||'toc'))+'">'+esc(label.contents)+'</a></nav></div>'+'</header>'+translations+'<main id="ui-main" class="wrap chapter-reading"><div class="book chapter-book"><p class="meta" data-ui>'+esc(doc.title)+'</p><p class="meta" data-ui>'+esc(label.edition)+' '+esc(doc.edition)+' · '+esc(signature)+' · <a href="'+esc(rights)+'">'+esc(label.rights)+'</a>'+(locale.routes.includes('/evolution')?' · <a href="'+esc(localePath(locale,'/evolution'))+'">'+esc(label.evolution)+'</a>':'')+(locale.notice?' · '+esc(locale.notice):'')+'</p><p class="meta" data-ui>'+back+'</p>'+serializeOuter(section)+foot+'<details class="chapter-toc"><summary>'+esc(label.contents)+'</summary><ol>'+toc+'</ol></details></div></main></body></html>\n';
   const want=[[c.id,same(chapterTitle)],...units({chapters:[c],notes:[],signature:[]}).map(u=>[u.id,same(plain(u.inline))])];
   assertSame('chapter '+locale.lang+'/'+c.id,want,readHtml(html));
   return seoMeta(html,locale,route,registry,origin,release);
@@ -216,7 +243,8 @@ function standaloneChapter({reader,locale,record,registry,origin,release,brand})
 const CSS = '.chapter-page .skip:not(:focus){left:auto;inset-inline-start:0;inline-size:1px;block-size:1px;overflow:hidden;clip-path:inset(50%)}.chapter-page header nav,.chapter-page header nav>*{min-width:0;max-width:100%;overflow-wrap:anywhere}.toc .parts ol a.chapter-page-link,.toc a.chapter-page-link{display:block;padding:.15rem 0 .5rem;padding-inline-start:3.3rem;font-size:.82rem;color:var(--accent);text-decoration:underline;text-underline-offset:.18em}.chapter-reading{padding-block:1rem 4rem}.chapter-reading .chapter-book{margin:0 auto;width:100%;max-width:37em;padding-block:1rem;overflow-wrap:anywhere}.chapter-book .meta{margin:.35rem 0 1rem}.chapter-book h1.ch{font-size:clamp(1.6rem,4vw,2.25rem);margin:1.25rem 0 1.15rem;line-height:1.25}.chapter-paragraph-link{font:400 .85rem/1.4 Figtree,system-ui,sans-serif;margin-top:.3rem}.chapter-paragraph-link a{display:inline-block;padding:.3rem 0}.chapter-neighbours,.chapter-languages{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;font:500 1rem/1.5 Figtree,system-ui,sans-serif}.chapter-neighbours{padding-top:1.5rem;border-top:1px solid var(--rule)}.chapter-toc{margin-top:2rem;font:400 1rem/1.6 Figtree,system-ui,sans-serif}.chapter-toc li{margin:.3rem 0}.chapter-toc summary{cursor:pointer}.chapter-languages{padding-block:.6rem}[dir=rtl] .chapter-book{text-align:start}@media print{.chapter-paragraph-link,.chapter-neighbours,.chapter-toc,.chapter-languages,.chapter-book .meta a{display:none!important}}\n';
 
 export function addSearchPages({files,locales,origin,release,brand}) {
-  const registry=seoRegistry(locales);
+  if (release && locales.some(l=>l.local)) throw Error('A release cannot hold a local draft: '+locales.find(l=>l.local).lang);
+  const registry=seoRegistry(locales,!release);
   if (release) for(const l of locales.filter(l=>!l.published && l.prefix)) {
     if([...files.keys()].some(f=>f.startsWith(l.prefix.slice(1)+'/'))) throw Error('Unpublished locale files in release: '+l.lang);
   }
@@ -246,7 +274,7 @@ export function addSearchPages({files,locales,origin,release,brand}) {
     const metadata=localePath(locale,'/project.json').slice(1);
     if(release && files.has(metadata)) {
       const p=JSON.parse(read(files,metadata));
-      for(const ch of p.chapters||[]) if(locale.selected.has(ch.id)) ch.chapter_url=origin+localePath(locale,chapterRoute(ch.id));
+      for(const ch of p.chapters||[]) if(locale.selected.has(ch.id)) {ch.chapter_url=origin+localePath(locale,chapterRoute(ch.id));if(locale.searchCopy?.chapters[ch.id])ch.description=locale.searchCopy.chapters[ch.id].description;}
       put(files,metadata,JSON.stringify(p,null,2)+'\n');
     }
   }

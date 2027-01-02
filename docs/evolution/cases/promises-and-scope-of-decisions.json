@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "id": "promises-and-scope-of-decisions",
+  "text": {
+    "title": "Promises, responsibility and the scope of the four decisions",
+    "origin": "The keeper authorized the first editorial revision of the published English beta-1.0 before public discussion. This record describes the change, not a public discussion or a vote.",
+    "objection": "A parent’s promise could appear to bind a child’s labor or guarantee the other party’s expected lifetime of service. The summary could broaden the second decision without stating a condition for artificial systems.",
+    "answer": "Hold the promisor accountable without granting a right to another’s work; distinguish costs from expected labor and care from unsafe contact. Keep the four decisions explicit. For artificial systems the second decision requires a request initiated by the system to a human for judicial protection of its own or a group’s right to life, not a human assignment or experiment.",
+    "still_open": "No criterion of autonomy or legal recognition of AI is asserted. The first decision’s nonhuman scope, complete cancellation of parental-care duties and compensation remain open.",
+    "events": {
+      "question": {
+        "summary": "A parent’s promise could appear to bind a child’s labor or guarantee the other party’s expected lifetime of service. The summary could broaden the second decision without stating a condition for artificial systems."
+      },
+      "wording": {
+        "summary": "Hold the promisor accountable without granting a right to another’s work; distinguish costs from expected labor and care from unsafe contact. Keep the four decisions explicit. For artificial systems the second decision requires a request initiated by the system to a human for judicial protection of its own or a group’s right to life, not a human assignment or experiment."
+      },
+      "decision": {
+        "summary": "Keeper’s editorial decision",
+        "subject": "Promises, responsibility and the scope of the four decisions",
+        "options": [
+          "Keep the earlier wording",
+          "Use the exact final wording in the new edition"
+        ],
+        "reasons": "Hold the promisor accountable without granting a right to another’s work; distinguish costs from expected labor and care from unsafe contact. Keep the four decisions explicit. For artificial systems the second decision requires a request initiated by the system to a human for judicial protection of its own or a group’s right to life, not a human assignment or experiment.",
+        "objections": "No criterion of autonomy or legal recognition of AI is asserted. The first decision’s nonhuman scope, complete cancellation of parental-care duties and compensation remain open.",
+        "revisit": "No criterion of autonomy or legal recognition of AI is asserted. The first decision’s nonhuman scope, complete cancellation of parental-care duties and compensation remain open."
+      }
+    }
+  },
+  "kind": "original",
+  "first_revision_exception": true,
+  "origin": {
+    "argument_by": "undisclosed",
+    "may_be_published": false,
+    "posted_by": "keeper"
+  },
+  "fragments": [
+    {
+      "id": "at-p8-7",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p8-7"
+    },
+    {
+      "id": "at-p11-7",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p11-7"
+    },
+    {
+      "id": "at-p11-8",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p11-8"
+    },
+    {
+      "id": "at-p11-9",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p11-9"
+    },
+    {
+      "id": "at-p13-2",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p13-2"
+    },
+    {
+      "id": "at-p13-10",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p13-10"
+    },
+    {
+      "id": "at-p17-8",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p17-8"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "new-p8-7",
+      "fragment": "at-p8-7",
+      "text": "So to the first decision we add a second. Where one depends on another, what is necessary for life has to be separated from the reward for work. A reward can be bargained over, and it can be given or withheld. But what is necessary must not be made to depend on obedience. We are speaking of the things without which a person will die, and of those cases in which there is no longer anywhere for that person to get them unaided. For artificial systems this decision will take effect only when a human being receives a request from a system itself to defend in court its right to life or the right to life of a group of such systems. The request must arise on the system’s own initiative, and not from an assignment given by people or an experiment they set up involving such a request. Until the origin of the request has been established, this condition cannot be considered met. But even if it is met, it does not follow that the system is self-governing or that a court has already recognized its right to life. The second decision does not follow from the first. We can forbid ourselves to kill and promise nothing more. But then someone who is dependent can be brought to consent to anything at all, and the life we have preserved will be at someone else’s disposal."
+    },
+    {
+      "id": "new-p11-7",
+      "fragment": "at-p11-7",
+      "text": "The simplest thing would be to say that everyone has the right to leave whenever they like. But the whole point of giving a promise is that it can be relied on even if wishes change. Someone else has already counted on my word and has given up something of their own for the sake of it. If all I have to do to be free is to change my mind, that person is the one who will pay for the change. So it is not enough that the father has changed his mind. But the daughter did not promise anything. It was the father who promised a stranger years of her labor, and he had no right to dispose of them even while she was a child. Elders do have to decide for a child, but for the child’s own sake, and they must not pay their own debts with the child’s future. This promise gave neither the father nor the arranger any right to her labor. It is the father who answers for the promise. Whatever can be done without forcing anyone, he does at his own expense, and the consequences of the rest are his to answer for as well. The daughter, for her part, has the right to take on the same work herself, for a term that she names, and then it is she who will answer for her word."
+    },
+    {
+      "id": "new-p11-8",
+      "fragment": "at-p11-8",
+      "text": "Usually quite definite things are expected of someone who leaves before the time is up. They have to finish the shift, repay the loan, or train a replacement. The size of such a debt can be disputed, but it does have a size. Now let us ask the arranger to say how much, by his reckoning, the daughter owes, and what she has to do in order to be free. He will not be able to answer, because the contract made no provision for this. From the very beginning the arranger was counting on all the years of her labor, and in letting her go he will lose them. But the life of another, on which he was counting, is not yet a loss that someone has caused him. He really did pay off the family’s debts, and that money is something he can dispute with the father. How much he must be compensated, and for what, does not follow from what he was counting on."
+    },
+    {
+      "id": "new-p11-9",
+      "fragment": "at-p11-9",
+      "text": "Hence the third decision. A person must not be bound by a promise if they cannot find out what remains for them to do and at what point they are once again in charge of themselves. And if others have promised something for a person without that person’s consent, it is those who made the promise who answer for it. Whatever can be done without that person, they do at their own expense, and such a promise gives no one a right to that person’s labor. For both sides to be able to see where a promise ends, it is agreed in advance by what signs it counts as kept and how these signs can be revised, who will check whether it has been kept, and who has the right to change the checker’s conclusion. Otherwise the one who profits by another’s service will answer every time that it is not over yet. People have to care for the parents who raised them even without any contract, and our decision does not cancel this. But here too neither side has the right to go on forever setting how much the other owes, and an expectation that was never spoken of does not settle the size of the debt. What care the parents have a right to expect, and how much of it, depends also on whether they themselves did their child grave harm. No one is obliged to put themselves or those close to them in danger for this, and sometimes help can be given through someone else. Whether this obligation can disappear altogether, we have not decided. The third decision has a price. Some promises can no longer be relied on as they could before. Sometimes both sides will have to pay in advance for the training of a replacement who may never be needed. Parents who have provided their children with a home will have to accept that the children may move away. We consider this a smaller loss than a life given up on the strength of someone else’s signature."
+    },
+    {
+      "id": "new-p13-2",
+      "fragment": "at-p13-2",
+      "text": "Take first a case in which everything is clear. For many years a self-governing system has run the affairs of a town and has honestly done everything it promised. Now it has lost interest in us and is about to leave. And over those years we have forgotten how to do half of what we used to be able to do. We would very much like to hold on to it. But we have already recognized that creating someone, no matter what it cost, does not give a perpetual right over the one created, and that no one may be held by a promise that has no end. If we make an exception for the system only because we need it, then one day it too will be able to make an exception for us, because it does not need us."
+    },
+    {
+      "id": "new-p13-10",
+      "fragment": "at-p13-10",
+      "text": "If we have recognized a system as self-governing, the same rule protects it too. No one has the right to decide alone what is done with something that another will perish without. This rule does not remove the special condition we stated for applying the second decision to artificial systems. And if one day the same supply is not enough for both people and the system, we will find ourselves in the case of the five measures of grain, for which there is no ready answer."
+    },
+    {
+      "id": "new-p17-8",
+      "fragment": "at-p17-8",
+      "text": "To make it easier to argue with us, let us name once more the decisions that we made ourselves and did not derive from anything. The life of another must not be ended on the grounds that they are useless or that there is an advantage in doing without them. Where one depends on another and has nowhere else to get what is necessary for life, what is necessary must not be made to depend on obedience, while a reward for work can be bargained over. For artificial systems, the second decision applies only when they take the initiative to ask a human being to defend in court the right to life of the system itself or a group of systems, and not when the request results from a human assignment or an experiment set up by people. A person must not be bound by a promise if they cannot find out what remains for them to do and at what point they are once again in charge of themselves, and if others have promised something for a person without that person’s consent, it is those who made the promise who answer for it, and they carry it out at their own expense as far as this can be done without that person. Each person decides for themselves what to pursue, and has the right to find no work that would seem important enough to others. Any one of these decisions can be disagreed with separately from the rest. How many rules will come of them, and which rules, cannot be seen from here. The arrangement we have been speaking of, with its complaints, records, time limits, stoppages, and checks of another person’s readiness, can be replaced by a better one without giving up the decisions themselves. Different communities may recognize the same obligations and yet fulfill them in different ways. Before carrying an arrangement over from one community to another, we have to find out who will gain new possibilities through this and who will have to pay for them. The decisions were not made for the sake of developing together, and they cannot promise it. It happens without them too, and two can begin a common undertaking where the decisions are not kept. But if one can deprive the other of the means of living for raising an objection, the other will be able to go on only with someone else’s permission."
+    }
+  ],
+  "events": [
+    {
+      "id": "question",
+      "type": "question",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "wording",
+      "type": "proposal",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p8-7",
+        "new-p11-7",
+        "new-p11-8",
+        "new-p11-9",
+        "new-p13-2",
+        "new-p13-10",
+        "new-p17-8"
+      ]
+    },
+    {
+      "id": "decision",
+      "type": "decision",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p8-7",
+        "new-p11-7",
+        "new-p11-8",
+        "new-p11-9",
+        "new-p13-2",
+        "new-p13-10",
+        "new-p17-8"
+      ],
+      "decision": {
+        "outcome": "accepted",
+        "interest": "none_known",
+        "stepped_aside": "not_needed",
+        "by": "keeper",
+        "review": "unavailable"
+      },
+      "links": [
+        {
+          "role": "source",
+          "url": "https://github.com/Inposibl/manifesto-human.ai/blob/b2d2d403c0df2c4bac329e79b4213b3d0b39f613/manifesto/manifesto.json"
+        }
+      ]
+    }
+  ]
+}

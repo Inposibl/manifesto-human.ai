@@ -1,12 +1,14 @@
 import test, {before} from 'node:test';
 import assert from 'node:assert/strict';
-import {existsSync} from 'node:fs';
+import {existsSync,readdirSync} from 'node:fs';
 import {parse} from 'parse5';
 import {root,temp,read,runReal} from './helpers.mjs';
 import {expected,readHtml,units,plain,same} from '../scripts/model.mjs';
 import {addSearchPages,seoRegistry,chapterMap,localePath,routeFile,chapterRoute,canonicalDownloadHeaders,EN_LABELS,CONTENT_ROUTES} from '../scripts/seo.mjs';
 
 import {examples,fixture,build} from './seo-fixture.mjs';
+import {locales,build as buildSet} from './fixtures.mjs';
+import {checkRelease} from './release-checks.mjs';
 const origin='https://manifesto-human.ai',dist=temp()+'/dist',m=JSON.parse(read(root+'/manifesto/manifesto.json'));
 const cfg=JSON.parse(read(root+'/site.config.json'));
 const get=(f)=>read(dist+'/'+f);
@@ -15,7 +17,13 @@ const canonical=html=>[...html.matchAll(/<link rel="canonical" href="([^"]+)">/g
 const sitemap=xml=>[...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(x=>x[1]);
 const track=html=>(html.match(/\/_vercel\/insights\/script\.js/g)||[]).length;
 const en={lang:'en',hreflang:'en',prefix:'',dir:'ltr',nativeName:'English',published:true,doc:m,labels:EN_LABELS,routes:CONTENT_ROUTES};
-before(()=>{const r=runReal('build.mjs',['--release','--out',dist]);assert.equal(r.code,0,r.text);});
+// English alone, whatever else the project has published. The release as it stands is checked further down.
+before(()=>{const r=buildSet(locales([]),['--release'],dist);assert.equal(r.code,0,r.text);});
+
+test('the release as it stands: 33 pages for each published language, paired, counted once and complete',()=>{
+ const out=temp()+'/dist',r=runReal('build.mjs',['--release','--out',out]);assert.equal(r.code,0,r.text);
+ checkRelease(out,JSON.parse(read(root+'/locales/registry.json')).published);checkRelease(dist,['en']);
+});
 
 test('all 21 chapter pages preserve exact authoritative content and stable IDs',()=>{
  const map=chapterMap(en), reader=get('manifesto/index.html');
@@ -44,8 +52,8 @@ test('all 21 chapter pages preserve exact authoritative content and stable IDs',
 });
 
 test('sitemap contains only the canonical, existing and indexable pages; no download or fabricated lastmod',()=>{
- const xml=get('sitemap.xml'),urls=sitemap(xml),want=[...CONTENT_ROUTES,...m.chapters.map(c=>chapterRoute(c.id))].map(r=>origin+r);
- assert.deepEqual(urls,want);assert.equal(new Set(urls).size,32);assert.doesNotMatch(xml,/<lastmod>/);for(const u of urls)assert.doesNotMatch(u,/[?#]|downloads|404|project\.json|llms\.txt|manifesto\.md/);
+ const xml=get('sitemap.xml'),urls=sitemap(xml),cases=readdirSync(`${root}/docs/evolution/cases`).filter(f=>f.endsWith('.json')).map(f=>`/evolution/${f.slice(0,-5)}`),want=[...CONTENT_ROUTES,...m.chapters.map(c=>chapterRoute(c.id)),...cases].map(r=>origin+r);
+ assert.deepEqual([...urls].sort(),[...want].sort());assert.equal(new Set(urls).size,33+cases.length);assert.doesNotMatch(xml,/<lastmod>/);for(const u of urls)assert.doesNotMatch(u,/[?#]|downloads|404|project\.json|llms\.txt|manifesto\.md/);
  assert.equal(get('robots.txt'),'User-agent: *\nAllow: /\nSitemap: '+origin+'/sitemap.xml\n');
  for(const u of urls){const html=get(routeFile(u.slice(origin.length)));assert.deepEqual(canonical(html),[u]);assert.doesNotMatch(html,/<meta name="robots" content="noindex/);assert.equal(track(html),1);}
  for(const rule of canonicalDownloadHeaders([en],origin)){

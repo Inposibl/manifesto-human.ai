@@ -169,18 +169,21 @@ export function parseManuscript(html) {
 const flat = (blocks) => blocks.flatMap((b) => b.items || (b.type === 'hr' ? [] : [b]));
 // Every citable block, in reading order.
 export const units = (m) => [...m.chapters.flatMap((c) => flat(c.blocks)), ...m.notes, ...m.signature];
+// Questions after the book are authorial text, but never part of the 245 numbered paragraphs.
+export const historyUnits = (m) => [...units(m), ...(m.after?.units || [])];
 
 // Plain text used for counting and for comparing the published versions.
 export function plain(list) {
   return list.map((x) => typeof x === 'string' ? x : x.t === 'br' ? ' ' : x.t === 'note' ? `{${x.ref}}` : x.t === 'q' ? `“${plain(x.c)}”` : plain(x.c)).join('');
 }
-export const plural = (n, word) => `${n.toLocaleString('en')} ${word}${n === 1 ? '' : 's'}`;
 export const same = (s) => fold(s).trim();
 
-export function stats(m) {
+// Most scripts put spaces between words. For the others the record of the language says "segments".
+const wordsIn = (s, lang) => (lang?.word_count === 'segments' ? [...new Intl.Segmenter(lang.numbers, { granularity: 'word' }).segment(s)].filter((x) => x.isWordLike).length : s.split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length);
+export function stats(m, lang) {
   const all = [m.title, m.subtitle || '', ...(m.parts || []).map((p) => p.title), ...m.chapters.map((c) => plain(c.title)), ...units(m).map((u) => plain(u.inline))];
   return {
-    words: all.join(' ').replace(/\{[\w-]+\}/g, ' ').split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length,
+    words: wordsIn(all.join(' ').replace(/\{[\w-]+\}/g, ' '), lang),
     paragraphs: m.chapters.flatMap((c) => flat(c.blocks)).filter((u) => u.type !== 'h3').length,
     chapters: m.chapters.length,
     ...(m.parts ? { parts: m.parts.length } : {}),
@@ -188,7 +191,10 @@ export function stats(m) {
 }
 
 // A book can have parts and numbered chapters. Its numbers and the ids of its paragraphs are separate things.
-export const partName = (p) => `${p.label}. ${p.title}`;
+// The label of a part and its title are joined as the language writes them: ". " in English, an ideographic space (U+3000) in Chinese.
+// The language says so in language.json under "import.part_separator"; without it, the English form holds.
+export const partSeparator = (lang) => lang?.import?.part_separator ?? '. ';
+export const partName = (p, lang) => `${p.label}${partSeparator(lang)}${p.title}`;
 export const partStarting = (m, id) => (m.parts || []).find((p) => p.chapters[0] === id);
 
 // Where the text begins and ends, so that a reader can tell whether all of it arrived.
@@ -199,12 +205,14 @@ export function outline(m) {
   return { chapters: body.map(({ list, ...c }) => ({ ...c, ...paras(list) })), body: paras(body.flatMap((c) => c.list)), notes: ends(m.notes), signature: ends(m.signature), final: units(m).at(-1).id };
 }
 // Said wherever an id is explained. The example is the first chapter whose number and ids differ.
-export function numbering(m) {
+export function numbering(m, lang) {
   const roman = ['', ...'I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX XXI XXII XXIII XXIV XXV XXVI XXVII XXVIII XXIX XXX'.split(' ')];
-  for (const c of m.chapters) { const id = flat(c.blocks)[0]?.id, n = /^p(\d+)-/.exec(id)?.[1]; if (c.label && n && roman[n] && `${roman[n]}.` !== c.label) return ` IDs are older than the chapter numbers and can differ from them: ${id} opens chapter ${c.label.replace(/\.$/, '')}.`; }
+  for (const c of m.chapters) { const id = flat(c.blocks)[0]?.id, n = /^p(\d+)-/.exec(id)?.[1]; if (c.label && n && roman[n] && `${roman[n]}.` !== c.label) return lang.t('book.numbering', { id, chapter: c.label.replace(/\.$/, '') }); }
   return '';
 }
-export const endLine = (edition) => `End of edition ${edition}.`;
+export const endLine = (edition, lang) => lang.t('book.end_line', { edition });
+// One fingerprint of everything the author wrote, with its order, ids and emphasis. An approval names it, so new content needs a new check.
+export const contentHash = (m) => sha256(JSON.stringify([m.language, m.title, m.subtitle, m.edition_line ?? null, m.parts ?? null, m.chapters, m.notes, m.signature, m.after ?? null]));
 
 // --- Markdown
 const mdEsc = (s) => s.replace(/[\\*_`[\]~|]|<(?=[a-zA-Z/!?])|&(?=#?\w+;)/g, '\\$&');
@@ -224,20 +232,21 @@ const inlineMd = (list, link) => list.map((x) => {
   return `<${x.t}>${inlineMd(x.c, link)}</${x.t}>`;
 }).join('');
 
-export function toMarkdown(m, { edition, released_at, status, rights, link = () => null }) {
-  const o = outline(m), md = (list) => inlineMd(list, link);
+export function toMarkdown(m, { edition, released_at, status, rights, lang, note, link = () => null }) {
+  const { t, count } = lang, o = outline(m), md = (list) => inlineMd(list, link);
   const out = [];
-  if (m.sample) out.push('> **Sample text only.** This file tests the reader. It is not the Manifesto and has not been approved by its authors.');
+  if (m.sample) out.push(t('book.sample'));
+  if (note) out.push(`> **${mdEsc(note)}**`);
   out.push(`# ${mdEsc(m.title)}`);
   if (m.subtitle) out.push(`*${mdEsc(m.subtitle)}*`);
   if (m.edition_line) out.push(mdEsc(m.edition_line));
-  out.push(`Edition: ${mdEsc(edition)}. Status: ${status}.${released_at ? ` Released: ${released_at}.` : ''} Language: ${m.language}.`);
-  if (rights) out.push(`Rights: ${rights}`);
-  out.push(`The code in square brackets before each paragraph is its stable ID. Use it with the edition when you quote or challenge the text.${o.notes ? ` A note such as [^${o.notes.first}] is cited as ${o.notes.first}.` : ''} An arrow, as in (→ ${o.body.first}), points to another paragraph.${numbering(m)}`.replaceAll('[^', '\\[^'));
-  out.push(`The complete file has ${plural(m.chapters.length, 'chapter')}, paragraphs ${o.body.first} to ${o.body.last}${o.notes ? `, ${o.notes.count > 1 ? `notes ${o.notes.first} to ${o.notes.last}` : `note ${o.notes.first}`}` : ''}${o.signature ? `, and a signature ending at ${o.signature.last}` : ''}. Its last line is "${endLine(edition)}" If that line is missing, you don't have all of it.`);
+  out.push(`${t('book.facts', { edition: mdEsc(edition), status })}${released_at ? t('book.facts_released', { date: released_at }) : ''}${t('book.facts_language', { language: m.language })}`);
+  if (rights) out.push(t('book.rights', { rights }));
+  out.push(t('book.ids', { notes: o.notes ? t('book.ids_notes', { id: o.notes.first }) : '', first: o.body.first, numbering: numbering(m, lang) }).replaceAll('[^', '\\[^'));
+  out.push(t('book.complete', { chapters: count('chapter', m.chapters.length), first: o.body.first, last: o.body.last, notes: o.notes ? t(o.notes.count > 1 ? 'book.complete_notes' : 'book.complete_note', o.notes) : '', signature: o.signature ? t('book.complete_signature', o.signature) : '', end: endLine(edition, lang) }));
   const deep = m.parts ? '#' : '';
   for (const c of m.chapters) {
-    const part = partStarting(m, c.id); if (part) out.push(`## [${part.id}] ${mdEsc(partName(part))}`);
+    const part = partStarting(m, c.id); if (part) out.push(`## [${part.id}] ${mdEsc(partName(part, lang))}`);
     out.push(`##${deep} [${c.id}] ${c.label ? `${c.label} ` : ''}${md(c.title)}`);
     for (const b of c.blocks) {
       if (b.type === 'hr') out.push('---');
@@ -247,11 +256,11 @@ export function toMarkdown(m, { edition, released_at, status, rights, link = () 
       else out.push(`[${b.id}] ${md(b.inline)}`);
     }
   }
-  if (m.notes.length) { out.push('## Notes'); for (const n of m.notes) out.push(`[^${n.id}]: ${md(n.inline).replace(/\n/g, '\n    ')}`); }
+  if (m.notes.length) { out.push(`## ${t('common.notes')}`); for (const n of m.notes) out.push(`[^${n.id}]: ${md(n.inline).replace(/\n/g, '\n    ')}`); }
   if (m.signature.length) { out.push('---'); for (const s of m.signature) out.push(`[${s.id}] ${md(s.inline)}`); }
   // Kept apart from the book: it stands below the signature, under its own rule and heading.
   if (m.after) { out.push('---', `## [${m.after.id}] ${mdEsc(m.after.title)}`); for (const u of m.after.units) out.push(`[${u.id}] ${md(u.inline)}`); }
-  out.push('---', endLine(edition));
+  out.push('---', endLine(edition, lang));
   return out.join('\n\n') + '\n';
 }
 
@@ -297,8 +306,8 @@ export function readHtml(html) {
   return found;
 }
 
-export const expected = (m) => [
-  ...m.chapters.flatMap((c) => [...[partStarting(m, c.id)].filter(Boolean).map((p) => [p.id, same(partName(p))]), [c.id, same(`${c.label || ''} ${plain(c.title)}`)], ...flat(c.blocks).map((u) => [u.id, same(plain(u.inline))])]),
+export const expected = (m, lang) => [
+  ...m.chapters.flatMap((c) => [...[partStarting(m, c.id)].filter(Boolean).map((p) => [p.id, same(partName(p, lang))]), [c.id, same(`${c.label || ''} ${plain(c.title)}`)], ...flat(c.blocks).map((u) => [u.id, same(plain(u.inline))])]),
   ...[...m.notes, ...m.signature].map((u) => [u.id, same(plain(u.inline))]),
   ...(m.after ? [[m.after.id, m.after.title], ...m.after.units.map((u) => [u.id, same(plain(u.inline))])] : []),
 ];

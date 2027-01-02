@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "stopping-a-decision-in-time",
+  "text": {
+    "title": "Detener a tiempo una decisión dañina",
+    "origin": "El responsable autorizó la primera revisión editorial de la beta-1.0 inglesa publicada antes de una discusión pública. Este registro describe el cambio, no una discusión ni una votación pública.",
+    "objection": "Una segunda llave sin acceso oportuno no detiene el reparto. Pararlo todo puede quitar a otros sus partes no disputadas.",
+    "answer": "Exigir acceso, revisión y sustitución independiente, protección, alcance limitado y tiempo para decidir y ejecutar; comprobar una parada contra la voluntad del dueño.",
+    "still_open": "Si el pan no alcanza para dos vidas, el procedimiento no elige al destinatario.",
+    "events": {
+      "question": {
+        "summary": "Una segunda llave sin acceso oportuno no detiene el reparto. Pararlo todo puede quitar a otros sus partes no disputadas."
+      },
+      "wording": {
+        "summary": "Exigir acceso, revisión y sustitución independiente, protección, alcance limitado y tiempo para decidir y ejecutar; comprobar una parada contra la voluntad del dueño."
+      },
+      "decision": {
+        "summary": "Decisión editorial del responsable",
+        "subject": "Detener a tiempo una decisión dañina",
+        "options": [
+          "Mantener la formulación anterior",
+          "Adoptar la formulación final exacta"
+        ],
+        "reasons": "Exigir acceso, revisión y sustitución independiente, protección, alcance limitado y tiempo para decidir y ejecutar; comprobar una parada contra la voluntad del dueño.",
+        "objections": "Si el pan no alcanza para dos vidas, el procedimiento no elige al destinatario.",
+        "revisit": "Si el pan no alcanza para dos vidas, el procedimiento no elige al destinatario."
+      }
+    }
+  }
+}

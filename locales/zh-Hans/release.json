@@ -1,0 +1,24 @@
+{
+ "edition": "beta-1.1",
+ "corresponds_to": {
+  "language": "en",
+  "edition": "beta-1.1"
+ },
+ "kind": "translation",
+ "released_at": "2027-01-02",
+ "text": {
+  "approved": true,
+  "edition": "beta-1.1",
+  "sha256": "63381211f4ba210370101623e06b72c056b90aa96328376224f616736d14f62c"
+ },
+ "rights": {
+  "confirmed": true,
+  "edition": "beta-1.1",
+  "sha256": "63381211f4ba210370101623e06b72c056b90aa96328376224f616736d14f62c"
+ },
+ "questions": {
+  "edition": "beta-1.1",
+  "sha256": "d266675eef54fd26cc98d5947f13035b97dec68ed1b32cfec721fd8adf5e2ef1"
+ },
+ "note": "First publication of beta-1.1, approved for the exact text, questions, rights and date."
+}

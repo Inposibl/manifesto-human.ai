@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "id": "dependency-handover-and-exit",
+  "text": {
+    "title": "Dependency, actual independence and safe handover",
+    "origin": "The keeper authorized the first editorial revision of the published English beta-1.0 before public discussion. This record describes the change, not a public discussion or a vote.",
+    "objection": "A written prohibition or one stock of bread does not eliminate control of future replenishment. Need alone and an indefinite guarantee of safety are inadequate accounts of a helper’s duty. Ending a conversation can be confused with leaving promised work.",
+    "answer": "Require replenishment the supplier cannot unilaterally stop, real access and independent distribution, identify who created dependence and what was promised, and distinguish safe handover from immunity to later misfortune. Set review dates jointly, protect uninvolved residents, and distinguish stopping the search from fulfilling work.",
+    "still_open": "No general deadline for the irreplaceable helper, no automatic extension for sabotage, and no settled allocation of costs for rescuing the uninvolved.",
+    "events": {
+      "question": {
+        "summary": "A written prohibition or one stock of bread does not eliminate control of future replenishment. Need alone and an indefinite guarantee of safety are inadequate accounts of a helper’s duty. Ending a conversation can be confused with leaving promised work."
+      },
+      "wording": {
+        "summary": "Require replenishment the supplier cannot unilaterally stop, real access and independent distribution, identify who created dependence and what was promised, and distinguish safe handover from immunity to later misfortune. Set review dates jointly, protect uninvolved residents, and distinguish stopping the search from fulfilling work."
+      },
+      "decision": {
+        "summary": "Keeper’s editorial decision",
+        "subject": "Dependency, actual independence and safe handover",
+        "options": [
+          "Keep the earlier wording",
+          "Use the exact final wording in the new edition"
+        ],
+        "reasons": "Require replenishment the supplier cannot unilaterally stop, real access and independent distribution, identify who created dependence and what was promised, and distinguish safe handover from immunity to later misfortune. Set review dates jointly, protect uninvolved residents, and distinguish stopping the search from fulfilling work.",
+        "objections": "No general deadline for the irreplaceable helper, no automatic extension for sabotage, and no settled allocation of costs for rescuing the uninvolved.",
+        "revisit": "No general deadline for the irreplaceable helper, no automatic extension for sabotage, and no settled allocation of costs for rescuing the uninvolved."
+      }
+    }
+  },
+  "kind": "original",
+  "first_revision_exception": true,
+  "origin": {
+    "argument_by": "undisclosed",
+    "may_be_published": false,
+    "posted_by": "keeper"
+  },
+  "fragments": [
+    {
+      "id": "at-p8-1",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p8-1"
+    },
+    {
+      "id": "at-p8-8",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p8-8"
+    },
+    {
+      "id": "at-p8-9",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p8-9"
+    },
+    {
+      "id": "at-p9-11a",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p9-11a"
+    },
+    {
+      "id": "at-p13-3",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p13-3"
+    },
+    {
+      "id": "at-p17-9",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p17-9"
+    },
+    {
+      "id": "at-p12-3",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p12-3"
+    },
+    {
+      "id": "at-p14-16",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p14-16"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "new-p8-1",
+      "fragment": "at-p8-1",
+      "text": "People can be deprived on purpose of the possibility of feeding themselves, and then at least it is known who did it. The harder case is the one in which that possibility disappears little by little and every step along the way is reasonable. Imagine a town where I have a workshop and my neighbor has a workshop too. A supplier appears who does the same work better and more cheaply. It may be a firm, or it may be a self-governing artificial system. For our case it makes no difference. I close my workshop, order everything from the supplier, and use the money I have saved to expand my trade. My neighbor thinks this is dangerous and holds on to his workshop, but the customers compare our prices, and a year later he has to do the same."
+    },
+    {
+      "id": "new-p8-8",
+      "fragment": "at-p8-8",
+      "text": "The cost of this should be borne first of all by those who had it in their power to decide whether other ways of making a living would remain, and who decided to get rid of them. If the supplier himself insisted that the drawings be kept only by him, or bought up machine tools so that we would not have them, then it is not true that he is merely ceasing to support us. First he took away what we had been supporting ourselves with. But if we sold everything ourselves and he did not even ask us to, then less can be demanded of him, and more of us. Nor can the same be demanded of each of us, because I was the first to close my workshop, and after that my neighbor had almost no choice left. The customers compared prices, but they did not ask anyone to close a workshop, and it occurred to no one to ask them, although they too will be left without bread. And if the workshops were carried away by a flood and no one is to blame, it will have to be settled separately who is to pay."
+    },
+    {
+      "id": "new-p8-9",
+      "fragment": "at-p8-9",
+      "text": "The same applies to any assistant, whether a human being or an artificial system. An assistant has the right to stop helping, because no one is obliged to go on helping another for life. However, the assistant must do what was promised or reach an agreement on who will do it instead. And if, over the years in which the assistant decided everything alone, the assistant’s decisions deprived others of the possibility of managing without that help, the assistant is obliged to help them get it back. Signing a paper about the handover is not enough for this. Warning has to be given ahead of time if at all possible, the promised means, knowledge, and keys have to be handed over, and then it has to be seen whether things go on working when the assistant is not there. The assistant cannot vouch that no misfortune will ever befall anyone afterward, and this must not be demanded. But if a safe handover was expressly promised, the right to leave does not cancel that promise. We have not decided how long the assistant has to wait if no replacement can be found. The entire loss can be laid on the one who relied on the help, or the assistant’s obligation can be extended year after year until the assistant dies. Both solutions are bad, and we know of no general rule that would lie between them."
+    },
+    {
+      "id": "new-p9-11a",
+      "fragment": "at-p9-11a",
+      "text": "There is another connection between the arguments and the decision, and it is easy to miss. Suppose that the supplier has himself accepted the second decision, by which what is necessary must not be made to depend on obedience, or that an arrangement has made it binding on him. This alone takes no power away from him as long as he is the one who hands out the bread. So let us also suppose that the town already keeps a supply for several months and that it is replenished on time, that the supplier cannot stop it from being replenished on his own, that the bread is handed out by people whom the supplier neither appoints nor supports, and that someone who objected to him yesterday has received a share today along with everyone else. Now our dependence brings him no power, and when he stops needing our work as well, only the expense will be left. He has the right to leave. But suppose that it was at his insistence that we once closed the workshops, and that the machine tools and the drawings have stayed with him. Then, before he leaves, he has to help us learn again how to live on our own. He himself promised to feed the town while this preparation is going on. If teaching us and returning the machine tools costs less than feeding us for many years more, and if he really will be let go afterward, it is not to his advantage to delay. So the decision, which we were unable to derive from his advantage, has itself changed that advantage, now that it is being carried out. Whether to accept it or not, calculation will not tell us even now. But the argument about freedom, which used to lose out to the simple wish to abandon us, has begun to work. The two sides name the terms of the preparation together and in advance, because otherwise the supplier will allow a week for it, and the town will ask for another year after every failure. First they find out whether the apprentices will be allowed to use the machine tools, what they will live on, and whether anyone is willing to learn. Then they decide what the apprentices will be taught, when it will be checked whether they can manage without the supplier, and for what reasons the time limit may be revised. If it is impossible to say on what day all this will end, they set the day of the next check. Neither side has the right to extend the time or to start it over by its own will alone. It may also be one of us who stands in the way. The man in charge of the town’s distribution is needed only as long as bread keeps being brought in, and he can send the apprentices home when there are already machine tools, time, means, and people willing to learn. The supplier does not owe any new years of service for this. He is still obliged to do what he promised, but it is first of all those who brought the disruption about who answer for its consequences. Whether it was deliberate is established by someone who does not depend on either side and will gain nothing whatever the answer may be, and this conclusion can be disputed before someone else, who has the right and the time to change it. There is no need to keep a permanent court for this, since people can be called in from a neighboring town. That someone could not manage, was not allowed near the machine tools, or refused to learn is not enough for an accusation. And if there is no one to do the checking, we must not treat the intent as proved or the supplier’s service as endless. The residents, whom no one asked about anything, do not lose their right to protection through someone else’s fault. None of this will help where it costs the supplier nothing to support us, where our dependence brings him more than it costs him, or where he will not be let go whatever he does. Then he has no reason to hurry, and all we have left to count on is the decision itself."
+    },
+    {
+      "id": "new-p13-3",
+      "fragment": "at-p13-3",
+      "text": "We can demand of it the same things that we would demand of a human being. If the ways of managing without it disappeared by its decision, it must help to restore them, hand over knowledge and access, and check together with us whether we can manage on our own. But if they were given up for the sake of convenience by those who were in charge of the town, it is first of all those people who have to pay for this. They can ask it for more time, but their grounds for demanding it are far weaker. The trial refusal that would have shown us our dependence was also for them to arrange. There are, however, residents who decided nothing and were unable to prevent this. They have the right to demand protection, and the first who must answer them are those who decided. If those people do not have the strength for it, we will have to find out how the dependence came about and who else is able to help. How much the system itself owes these residents beyond what it promised, we do not know. We know only that its debt does not grow because someone among us deliberately disrupts the training of a replacement."
+    },
+    {
+      "id": "new-p17-9",
+      "fragment": "at-p17-9",
+      "text": "Next to the decisions it is also worth naming what we were not able to decide. We do not know how long an assistant is obliged to wait when there is no one to take its place, or who is to die if there really is not enough in the storehouse for everyone. It happens that one can go on living only if another gives up a future of their own. We value such a sacrifice when it is made of one’s own free will. But another’s need alone, however great it may be, is so far not enough for us to single out one who could help and to demand this of them. What they have already promised, and whether it was not through their own decisions that the other came to depend on them, has to be established separately. It does not follow from this that a person may be abandoned, and it does not follow that an assistant need not be let go. What remains is to look for ways of reducing the dependence itself, without merely putting one assistant whose service has no end in the place of another. We also have no reliable sign that would distinguish the request of someone who is in charge of themselves from words repeated after an owner, or someone dangerous from someone who has only been called dangerous. Nor do we know how to notice that it is time for guardianship over an artificial system to end. It remains unknown to whom, apart from human beings, the first decision extends. One day someone will answer these questions, and it would be good if that were not someone who profits from the answer."
+    },
+    {
+      "id": "new-p12-3",
+      "fragment": "at-p12-3",
+      "text": "There was not much that had to be said. The assistant could have reported that there was already enough information for a decision, named the one doubt that was still capable of changing it, and added that the circumstance discovered along the way could wait. Whether enough has been done is for the person to decide, and in order to decide she needs an evening on which no one offers her anything new. After that the assistant should have saved the work in such a way that it would not have to be started from the very beginning after a break, and it should not have held her back once she decided to stop. There is one exception. If the work has already been taken on and stopping it will put someone else in danger, it first has to be handed over to someone who will accept it, or stopped in such a way that no one is hurt. There is no need to prolong the conversation for this, and an interesting next question does not count as such an exception."
+    },
+    {
+      "id": "new-p14-16",
+      "fragment": "at-p14-16",
+      "text": "The title of these pages contains the word “possibility,” and it can now be seen that the word means two different things. We call possible whatever sometimes happens. In this sense developing together is possible anywhere, even between a master and someone who is wholly in his power, and at the observatory it happened before the keys were handed over. But we also say that a person has the possibility of doing something, and then we mean something that is at the person’s disposal, because no one else can take it away simply by deciding to. The other, of course, always has the right to refuse any further search in common. Such a refusal does not in itself release the other from work already taken on. The supplier who promised to feed the town while it is learning need not say another word to us, but he has to go on bringing the bread until he has done what he promised or handed the work over to someone else. What is to be done when it can be neither handed over nor safely stopped, we have not decided, and at the end we will say so plainly. What matters to us here is what I will have left after the other’s refusal. If I still have my life, my place, and my means, I will be able to object both today and tomorrow, I will be able to leave, and after a quarrel I will be able to come back or to look for someone else to talk to. If I have nothing left, the first objection that goes badly will be the last. So in the second sense developing together becomes possible only after the life and the place of each of the two have stopped depending on whether they are useful or interesting to the other. That is why life and place have to be secured without waiting for the encounter, and not as a reward for it."
+    }
+  ],
+  "events": [
+    {
+      "id": "question",
+      "type": "question",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "wording",
+      "type": "proposal",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p8-1",
+        "new-p8-8",
+        "new-p8-9",
+        "new-p9-11a",
+        "new-p13-3",
+        "new-p17-9",
+        "new-p12-3",
+        "new-p14-16"
+      ]
+    },
+    {
+      "id": "decision",
+      "type": "decision",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p8-1",
+        "new-p8-8",
+        "new-p8-9",
+        "new-p9-11a",
+        "new-p13-3",
+        "new-p17-9",
+        "new-p12-3",
+        "new-p14-16"
+      ],
+      "decision": {
+        "outcome": "accepted",
+        "interest": "none_known",
+        "stepped_aside": "not_needed",
+        "by": "keeper",
+        "review": "unavailable"
+      },
+      "links": [
+        {
+          "role": "source",
+          "url": "https://github.com/Inposibl/manifesto-human.ai/blob/b2d2d403c0df2c4bac329e79b4213b3d0b39f613/manifesto/manifesto.json"
+        }
+      ]
+    }
+  ]
+}

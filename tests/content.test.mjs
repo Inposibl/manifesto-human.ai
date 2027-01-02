@@ -86,7 +86,7 @@ test('release mode fills in every address from the configuration (local stand-in
   cfg.github = { repository: gh, source: `${gh}/tree/main/manifesto`, contributors: `${gh}/blob/main/CONTRIBUTORS.md`, discussions: `${gh}/discussions`, ...Object.fromEntries(['open_questions', 'objections', 'counterexamples', 'research_requests', 'alternative_approaches'].map((k) => [k, `${gh}/discussions/new?category=${k.replace('_', '-')}`])) };
   const pay = JSON.parse(read(`${root}/support/support.json`)); pay.owner_confirmed = false;
   qs.forEach((q, i) => Object.assign(q, { passage_id: 'p1-1', verified_for_edition: '1.0', discussion_url: `${gh}/discussions/${i + 1}` }));
-  const go = (c, q) => run('build.mjs', ['--release', '--manuscript', approved, '--config', write(`${dir}/c.json`, JSON.stringify(c)), '--questions', write(`${dir}/q.json`, JSON.stringify(q)), '--support', write(`${dir}/s.json`, JSON.stringify(pay)), '--docs', `${dir}/docs`, '--out', `${dir}/rel`]);
+  const go = (c, q) => run('build.mjs', ['--release', '--manuscript', approved, '--config', write(`${dir}/c.json`, JSON.stringify(c)), '--questions', write(`${dir}/q.json`, JSON.stringify(q)), '--support', write(`${dir}/s.json`, JSON.stringify(pay)), '--docs', `${dir}/docs`, '--vercel', write(`${dir}/v.json`, read(`${root}/vercel.json`).replaceAll('https://manifesto-human.ai/', 'https://example.org/')), '--out', `${dir}/rel`]);
   const open = go(cfg, qs).text;
   for (const w of [/rights to edition 1\.0 are not confirmed/, /signature in the edition is not "Someone, Nowhere"/, /has not confirmed the addresses for support/]) assert.match(open, w);
   cfg.rights_confirmed_for_edition = '1.0'; assert.match(go(cfg, qs).text, /signature in the edition/);

@@ -20,7 +20,7 @@ if (box && button) {
     ctx.lineWidth = 2.1;
     paths.forEach((path, i) => { ctx.strokeStyle = COLORS[i]; ctx.stroke(path); });
   };
-  const label = () => { button.textContent = frame ? 'Pause motion' : p >= 1 ? 'Replay motion' : 'Resume motion'; };
+  const label = () => { button.textContent = frame ? t('motion.pause') : p >= 1 ? t('motion.replay') : t('motion.resume'); };
   const tick = (t) => {
     if (last) p = Math.min(1, p + Math.min(t - last, 100) / LENGTH);
     last = t;

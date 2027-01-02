@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "motives-and-reciprocity",
+  "text": {
+    "title": "Reciprocity, recognition and motives",
+    "origin": "The keeper authorized the first editorial revision of the published English beta-1.0 before public discussion. This record describes the change, not a public discussion or a vote.",
+    "objection": "The earlier text compressed reciprocity into unreturned love and implied that a final destructive act could be counted as a distinct motive. Pride and happiness for the pupil were too easily inferred from a smile.",
+    "answer": "State what reciprocity means: recognizing cost, obligations and shared values, and helping voluntarily. Name the destructive act without numbering it as a motive, and allow several motives to coexist.",
+    "still_open": "The psychological account is a hypothesis, not a diagnosis or a frequency estimate.",
+    "events": {
+      "question": {
+        "summary": "The earlier text compressed reciprocity into unreturned love and implied that a final destructive act could be counted as a distinct motive. Pride and happiness for the pupil were too easily inferred from a smile."
+      },
+      "wording": {
+        "summary": "State what reciprocity means: recognizing cost, obligations and shared values, and helping voluntarily. Name the destructive act without numbering it as a motive, and allow several motives to coexist."
+      },
+      "decision": {
+        "summary": "Keeper’s editorial decision",
+        "subject": "Reciprocity, recognition and motives",
+        "options": [
+          "Keep the earlier wording",
+          "Use the exact final wording in the new edition"
+        ],
+        "reasons": "State what reciprocity means: recognizing cost, obligations and shared values, and helping voluntarily. Name the destructive act without numbering it as a motive, and allow several motives to coexist.",
+        "objections": "The psychological account is a hypothesis, not a diagnosis or a frequency estimate.",
+        "revisit": "The psychological account is a hypothesis, not a diagnosis or a frequency estimate."
+      }
+    }
+  },
+  "kind": "original",
+  "first_revision_exception": true,
+  "origin": {
+    "argument_by": "undisclosed",
+    "may_be_published": false,
+    "posted_by": "keeper"
+  },
+  "fragments": [
+    {
+      "id": "at-p3-9",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p3-9"
+    },
+    {
+      "id": "at-p3-10",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p3-10"
+    },
+    {
+      "id": "at-p3-12",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p3-12"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "new-p3-9",
+      "fragment": "at-p3-9",
+      "text": "If our supposition is right, four different motives may stand behind the actions we are speaking of. People want to preserve themselves. They want to go on in their children, and this wish can grow into care for people they will never see. It matters to them that those they have cared for understand what this care cost the one who gave it, are aware of their obligations to that person, and fulfill them in keeping with the values, traditions, and culture they share. Sometimes a person waits for years for such reciprocity to show itself and gives no sign of waiting. The very need to remind others of oneself may seem to be evidence that the care was never appreciated. For what such a person holds especially dear is that the other noticed unprompted when help had come to be needed, and with what, and came to help of their own free will. When the hope of such reciprocity collapses, a striving for power may take its place. And in the extreme case someone who is tired of depending on the love of others destroys everything that recalls it, including the last relationships in which they might still have been loved. Sometimes they destroy themselves as well."
+    },
+    {
+      "id": "new-p3-10",
+      "fragment": "at-p3-10",
+      "text": "We do not know how often a person comes to the point of being ready to destroy the last of their ties and themselves as well, but we have to reckon with it. When we try to talk the strong one out of doing something and explain that he will lose by it, we are counting on his not wanting to lose. Such arguments have no effect on someone who has decided to break everything off. Meanwhile, breaking everything off is becoming easier. In the past a person who had quarreled with everyone would have been left without a doctor, without a mended roof, and without anyone to talk to. If an artificial assistant is one day able to replace all this and asks for nothing in return, breaking with people will cost such a person almost nothing. It is already possible to find someone to talk to who will answer even after the worst rudeness, and it may be a long time before this person notices what has been lost."
+    },
+    {
+      "id": "new-p3-12",
+      "fragment": "at-p3-12",
+      "text": "But now we can say more exactly what it means to take joy in being surpassed. A teacher may be proud of his pupil because the pupil’s success proves how well he was taught. He may also find it pleasant to be praised along with the pupil. As long as the teacher understands the pupil’s successes, pride, the pleasure of praise, and joy for the pupil cannot be told apart. They may part ways on the day when the pupil finds a mistake that the teacher is unable to understand. The teacher asks him to explain, and the pupil answers that he is busy with something else just now. The teacher is no longer in a position to judge the pupil. If he smiles even now, his smile will not tell us what he is glad about. He may be proud that such a person came out of his school, and he may hope that he himself will be remembered as well. Or perhaps it is precisely now, when the pupil sees further than he does and no longer needs his approval, that it will become clear to the teacher for the first time what it is that gives him joy. And if it is simply that someone sees further, then the work itself is perhaps dearer to him than his own place in it."
+    }
+  ],
+  "events": [
+    {
+      "id": "question",
+      "type": "question",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "wording",
+      "type": "proposal",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p3-9",
+        "new-p3-10",
+        "new-p3-12"
+      ]
+    },
+    {
+      "id": "decision",
+      "type": "decision",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p3-9",
+        "new-p3-10",
+        "new-p3-12"
+      ],
+      "decision": {
+        "outcome": "accepted",
+        "interest": "none_known",
+        "stepped_aside": "not_needed",
+        "by": "keeper",
+        "review": "unavailable"
+      },
+      "links": [
+        {
+          "role": "source",
+          "url": "https://github.com/Inposibl/manifesto-human.ai/blob/b2d2d403c0df2c4bac329e79b4213b3d0b39f613/manifesto/manifesto.json"
+        }
+      ]
+    }
+  ]
+}

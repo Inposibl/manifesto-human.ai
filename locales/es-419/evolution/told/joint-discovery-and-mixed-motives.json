@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "joint-discovery-and-mixed-motives",
+  "text": {
+    "title": "Descubrimiento conjunto y motivos mixtos",
+    "origin": "El responsable autorizó la primera revisión editorial de la beta-1.0 inglesa publicada antes de una discusión pública. Este registro describe el cambio, no una discusión ni una votación pública.",
+    "objection": "El texto anterior suponía que toda utilidad se agota, que conversar es la única vía para hallar un error, y que descubrir y complacer son incompatibles.",
+    "answer": "Reconocer metas repetidas o inacabadas, experiencia propia y terceros, y motivos mixtos. El acuerdo solo no prueba un descubrimiento genuino, aunque pueda ocurrir bajo dependencia.",
+    "still_open": "No hay garantía de nuevos encuentros ni inferencia fiable del motivo.",
+    "events": {
+      "question": {
+        "summary": "El texto anterior suponía que toda utilidad se agota, que conversar es la única vía para hallar un error, y que descubrir y complacer son incompatibles."
+      },
+      "wording": {
+        "summary": "Reconocer metas repetidas o inacabadas, experiencia propia y terceros, y motivos mixtos. El acuerdo solo no prueba un descubrimiento genuino, aunque pueda ocurrir bajo dependencia."
+      },
+      "decision": {
+        "summary": "Decisión editorial del responsable",
+        "subject": "Descubrimiento conjunto y motivos mixtos",
+        "options": [
+          "Mantener la formulación anterior",
+          "Adoptar la formulación final exacta"
+        ],
+        "reasons": "Reconocer metas repetidas o inacabadas, experiencia propia y terceros, y motivos mixtos. El acuerdo solo no prueba un descubrimiento genuino, aunque pueda ocurrir bajo dependencia.",
+        "objections": "No hay garantía de nuevos encuentros ni inferencia fiable del motivo.",
+        "revisit": "No hay garantía de nuevos encuentros ni inferencia fiable del motivo."
+      }
+    }
+  }
+}

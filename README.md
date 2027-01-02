@@ -7,7 +7,7 @@ This repository holds the site, the reading formats and the open questions for a
 ## Status and rights
 
 <!-- generated -->
-Edition beta-1.0 of “On the Possibility of Human Beings and Artificial Intelligence Developing Together” was released on 2027-01-01: https://manifesto-human.ai/manifesto
+Edition beta-1.1 of “On the Possibility of Human Beings and Artificial Intelligence Developing Together” was released on 2027-01-02: https://manifesto-human.ai/manifesto
 
 Discussions are open: https://github.com/Inposibl/manifesto-human.ai/discussions. Everything you post there is public.
 
@@ -18,10 +18,10 @@ Discussions are open: https://github.com/Inposibl/manifesto-human.ai/discussions
 | Fonts and packages made by others | Their own licences | [Dependencies](docs/DEPENDENCIES.md) |
 | Support files | No separate licence | [List of files](RIGHTS.md#files-without-a-separate-licence) |
 
-“On the Possibility of Human Beings and Artificial Intelligence Developing Together”, edition beta-1.0, is available under CC BY-SA 4.0 International. Use this credit line, and say what you changed:
+“On the Possibility of Human Beings and Artificial Intelligence Developing Together”, edition beta-1.1, is available under CC BY-SA 4.0 International. Use this credit line, and say what you changed:
 
 ```text
-“On the Possibility of Human Beings and Artificial Intelligence Developing Together” by Someone, Nowhere. Edition beta-1.0. Source: https://manifesto-human.ai/manifesto. Licence: CC BY-SA 4.0 International, https://creativecommons.org/licenses/by-sa/4.0/. Changes: none.
+“On the Possibility of Human Beings and Artificial Intelligence Developing Together” by Someone, Nowhere. Edition beta-1.1. Source: https://manifesto-human.ai/manifesto. Licence: CC BY-SA 4.0 International, https://creativecommons.org/licenses/by-sa/4.0/. Changes: none.
 ```
 
 There is no single licence for this whole repository. Details, an example credit line and the files without a separate licence are in [RIGHTS.md](RIGHTS.md).

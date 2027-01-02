@@ -8,13 +8,15 @@ const attr = (n, k) => n.attrs?.find((a) => a.name === k)?.value;
 const els = (n) => (n.childNodes || []).filter((c) => c.tagName);
 const squeeze = (s) => s.replace(/[ \t\n\r\f]+/g, '');
 const words = (n) => fold(rawText(n)).trim();
-const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const SIGN = 'sig-1';
 
 export const isBeta = (html) => /<section\s+class="ch"/.test(html) && !/<article[^>]*\sdata-manifesto/.test(html);
 
-export function adaptBeta(html) {
-  const problems = [], doc = parse(html, { sourceCodeLocationInfo: true });
+// words: how this language calls the contents and writes a date ("import" in its language.json).
+// part_separator: how the contents join the label of a part and its title, ". " in English or an ideographic space in Chinese.
+// strict stops at every error of the HTML itself. added: questions after reading that the source file does not have.
+export function adaptBeta(html, words_, { strict = false, added = null } = {}) {
+  const { contents, back, months: MONTHS, date: pattern, part_separator: SEPARATOR = '. ' } = words_, problems = [], doc = parse(html, { sourceCodeLocationInfo: true, onParseError: (e) => { if (strict) problems.push(`line ${e.startLine}: the HTML is broken: ${e.code}`); } });
   const bad = (n, why) => { problems.push(`line ${n.sourceCodeLocation?.startLine ?? '?'}: <${n.tagName}> ${why}`); };
   const known = (n, tag, want = {}) => {
     if (n.tagName !== tag) return false;
@@ -43,13 +45,15 @@ export function adaptBeta(html) {
   for (const n of outer.slice(1)) if (n.tagName !== 'script' || attr(n, 'src') !== undefined) bad(n, 'is not expected after the text');
   if (!outer[0] || !known(outer[0], 'div', { class: 'page' })) { bad(body, 'does not start with <div class="page">'); give(); }
   const [header, nav, main] = exactly(outer[0], 'header nav main'); give();
-  known(header, 'header'); known(nav, 'nav', { id: 'toc', 'aria-label': 'Contents' }); known(main, 'main');
+  known(header, 'header'); known(nav, 'nav', { id: 'toc', 'aria-label': contents }); known(main, 'main');
   const [line, h1] = exactly(header, 'p h1'); give();
   known(line, 'p', { class: 'edition' }); known(h1, 'h1');
   const title = els(head).find((n) => n.tagName === 'title');
-  if (!title || words(title) !== words(h1)) bad(h1, 'differs from the <title> of the page');
+  // A no-break space in the heading is fine: the title of a page is plain text.
+  const loose = (n) => words(n).replace(/\u00a0/g, ' ');
+  if (!title || loose(title) !== loose(h1)) bad(h1, 'differs from the <title> of the page');
 
-  const up = (n) => { known(n, 'div', { class: 'up' }); const [a] = els(n); if (words(n) !== 'Back to contents' || els(n).length !== 1 || !known(a, 'a', { href: '#toc' })) bad(n, 'is not the usual link back to the contents'); };
+  const up = (n) => { known(n, 'div', { class: 'up' }); const [a] = els(n); if (words(n) !== back || els(n).length !== 1 || !known(a, 'a', { href: '#toc' })) bad(n, 'is not the usual link back to the contents'); };
   const parts = [], labels = new Map(), chapters = [];
   let sign = null, after = null, left = 0;
   const sections = inside(main);
@@ -92,30 +96,46 @@ export function adaptBeta(html) {
   const inToc = [], entry = (li) => { const [a] = els(li); if (a && known(a, 'a', { href: null })) inToc.push([attr(a, 'href').slice(1), words(a)]); else bad(li, 'has no link'); };
   for (const li of inside(list)) { entry(li); const [, ol] = exactly(li, 'a ol'); if (ol && known(ol, 'ol', { class: 'chs' })) for (const x of inside(ol)) { entry(x); exactly(x, 'a'); } }
   const titles = new Map(chapters.map((c, i) => [[...labels.keys()][i], i]));
-  const inText = parts.flatMap((p) => [[p.id, `${p.label}. ${p.plain}`], ...p.chapters.map((id) => [id, null])]);
+  const inText = parts.flatMap((p) => [[p.id, `${p.label}${SEPARATOR}${p.plain}`], ...p.chapters.map((id) => [id, null])]);
   if (inToc.map((x) => x[0]).join() !== inText.map((x) => x[0]).join()) bad(nav, 'lists other parts or chapters than the text has');
   give();
 
-  const when = new RegExp(`(\\d{1,2})\\s(${MONTHS.join('|')})\\s(\\d{4})`).exec(words(line));
+  const fields = { day: '(?<day>\\d{1,2})', month: `(?<month>${MONTHS.join('|')})`, year: '(?<year>\\d{4})' };
+  // A date pattern names exactly these three places. A typo such as {Year} would otherwise cost the date in silence.
+  const named = [...pattern.matchAll(/\{(\w+)\}/g)].map((m) => m[1]);
+  for (const k of named) if (!fields[k]) bad(line, `the date pattern of the language names an unknown place {${k}}`);
+  if (named.length !== 3 || new Set(named).size !== 3) bad(line, 'the date pattern of the language has to name {day}, {month} and {year} once each');
+  give();
+  const when = new RegExp(pattern.replace(/[.*+?^$()|[\]\\]/g, '\\$&').replace(/ /g, '\\s').replace(/\{(\w+)\}/g, (_, k) => fields[k])).exec(words(line))?.groups;
   const article = `<!doctype html><html lang="${attr(doc.childNodes.find((c) => c.tagName === 'html'), 'lang')}"><body><article data-manifesto><h1>${serialize(h1)}</h1>${chapters.join('\n')}<footer class="signature"><p id="${SIGN}">${serialize(sign).trim()}</p>${(after?.ps || []).map(serializeOuter).join('')}</footer></article></body></html>`;
 
   // finish() takes the imported model and puts back what the plain layout has no place for.
   const finish = (model) => {
-    const m = { ...model, edition_line: words(line), edition_date: when ? `${when[3]}-${String(MONTHS.indexOf(when[2]) + 1).padStart(2, '0')}-${when[1].padStart(2, '0')}` : null, contents_id: 'toc',
+    const m = { ...model, edition_line: words(line), edition_date: when ? `${when.year}-${String(MONTHS.indexOf(when.month) + 1).padStart(2, '0')}-${when.day.padStart(2, '0')}` : null, contents_id: 'toc',
       parts: parts.map((p) => ({ id: p.id, label: p.label, title: p.plain, chapters: p.chapters })),
       chapters: model.chapters.map((c) => ({ id: c.id, label: labels.get(c.id), title: c.title, blocks: c.blocks })),
       signature: model.signature.slice(0, 1),
-      after: after && { id: after.id, title_id: after.title_id, title: after.title, units: model.signature.slice(1) } };
+      after: after ? { id: after.id, title_id: after.title_id, title: after.title, units: model.signature.slice(1) } : null };
     const late = [];
-    for (const p of m.parts) for (const [id, text] of [[p.id, `${p.label}. ${p.title}`], ...p.chapters.map((i) => { const c = m.chapters[titles.get(i)]; return [i, `${c.label} ${plain(c.title)}`]; })]) {
+    for (const p of m.parts) for (const [id, text] of [[p.id, `${p.label}${SEPARATOR}${p.title}`], ...p.chapters.map((i) => { const c = m.chapters[titles.get(i)]; return [i, `${c.label} ${plain(c.title)}`]; })]) {
       const t = inToc.find((x) => x[0] === id)[1]; if (fold(text).trim() !== t) late.push(`The contents call ${id} "${t}", the text calls it "${text}".`);
     }
     // Last check: letter for letter, nothing of the source is missing and nothing was added.
     const seen = (n) => (n.nodeName === '#text' ? n.value : attr(n, 'class') === 'up' ? '' : (n.childNodes || []).map(seen).join(''));
     const from = squeeze(seen(header) + seen(main)), to = squeeze([m.edition_line, m.title, ...m.parts.flatMap((p) => [p.label, p.title, ...p.chapters.flatMap((i) => { const c = m.chapters[titles.get(i)]; return [c.label, plain(c.title), ...units({ chapters: [c], notes: [], signature: [] }).map((u) => plain(u.inline))]; })]), ...m.signature.map((s) => plain(s.inline)), ...(m.after ? [m.after.title, ...m.after.units.map((u) => plain(u.inline))] : [])].join(''));
     if (from !== to) { let i = 0; while (from[i] === to[i]) i++; late.push(`The imported text differs from the source near "${from.slice(Math.max(0, i - 20), i + 20)}".`); }
+    if (added && after) {
+      // Array contract: the editor can now supply the same two questions in both RU HTML and JSON.
+      // Compare title, order, IDs and wording; never append a second block or silently prefer one source.
+      const exact = added.title === m.after.title && added.questions.length === m.after.units.length &&
+        added.questions.every((q, i) => typeof q.text === 'string' && q.id === m.after.units[i].id && fold(q.text).trim() === plain(m.after.units[i].inline));
+      if (!exact) late.push('The source already has questions after reading. They are not added a second time. The title, ids, their order or the texts differ from the array.');
+    }
+    const ids = new Set([...m.parts.map((p) => p.id), ...m.chapters.map((c) => c.id), ...units(m).map((u) => u.id), 'after-reading', 'after-reading-title', 'toc']);
+    for (const q of added?.questions || []) { if (!/^[a-z][\w-]*$/.test(q.id || '') || ids.has(q.id)) late.push(`The id "${q.id}" of a question after reading is used already or is not allowed.`); ids.add(q.id); if (typeof q.text !== 'string' || !q.text.trim()) late.push(`The question after reading "${q.id}" has no text.`); }
     if (late.length) throw new ImportError(late);
+    if (added && !after) m.after = { id: 'after-reading', title_id: 'after-reading-title', title: added.title, units: added.questions.map((q) => ({ type: 'p', id: q.id, inline: [fold(q.text).trim()] })) };
     return m;
   };
-  return { article, finish, notes: [`The styles and the script of the source file were not imported. ${left} links "Back to contents" were left out, because the reader has its own.`] };
+  return { article, finish, notes: [`The styles and the script of the source file were not imported. ${left} links "${back}" were left out, because the reader has its own.`] };
 }

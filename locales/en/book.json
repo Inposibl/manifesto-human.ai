@@ -1,0 +1,17 @@
+{
+  "book": {
+    "end_line": "End of edition {edition}.",
+    "numbering": " IDs are older than the chapter numbers and can differ from them: {id} opens chapter {chapter}.",
+    "sample": "> **Sample text only.** This file tests the reader. It is not the Manifesto and has not been approved by its authors.",
+    "facts": "Edition: {edition}. Status: {status}.",
+    "facts_released": " Released: {date}.",
+    "facts_language": " Language: {language}.",
+    "rights": "Rights: {rights}",
+    "ids": "The code in square brackets before each paragraph is its stable ID. Use it with the edition when you quote or challenge the text.{notes} An arrow, as in (→ {first}), points to another paragraph.{numbering}",
+    "ids_notes": " A note such as [^{id}] is cited as {id}.",
+    "complete": "The complete file has {chapters}, paragraphs {first} to {last}{notes}{signature}. Its last line is \"{end}\" If that line is missing, you don't have all of it.",
+    "complete_notes": ", notes {first} to {last}",
+    "complete_note": ", note {first}",
+    "complete_signature": ", and a signature ending at {last}"
+  }
+}
