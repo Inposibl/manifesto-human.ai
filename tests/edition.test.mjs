@@ -49,7 +49,12 @@ test('final questions have their own direct discussion links, outside author tex
 test('the two questions stand after the signature and are announced nowhere', () => {
   for (const f of ['manifesto/index.html', 'downloads/manifesto.html', 'manifesto.md']) { const t = file(f), at = (x) => t.lastIndexOf(x); assert.ok(at('Someone, Nowhere', 0) > 0); const sign = t.search(/Someone, Nowhere(?=<\/p><div|\n\n---)/), q = m.after.units.map((u) => t.indexOf(plain(u.inline))); assert.ok(sign > 0 && sign < q[0] && q[0] < q[1] && q[1] < at('End of edition'), f); }
   const told = /Two questions after reading|need-to-develop|limits-of-care|knowing system|perfect conditions/;
-  for (const f of ['index.html', 'agents/index.html', 'llms.txt', 'project.json', '404.html', 'participate/index.html', 'how-it-was-created/index.html']) assert.doesNotMatch(file(f), told, f);
+  for (const f of ['index.html', 'agents/index.html', 'llms.txt', '404.html', 'participate/index.html', 'how-it-was-created/index.html']) assert.doesNotMatch(file(f), told, f);
+  // Reading recovery can list the stable technical IDs of the concluding units, never their wording.
+  const project = JSON.parse(file('project.json')), { reading_fragments, ...originalMetadata } = project;
+  assert.doesNotMatch(JSON.stringify(originalMetadata), told, 'project.json outside reading recovery');
+  assert.doesNotMatch(JSON.stringify(reading_fragments), /Two questions after reading|knowing system|perfect conditions/);
+  assert.deepEqual(reading_fragments.fragments.at(-1).units, ['sig-1', 'after-reading', 'need-to-develop', 'limits-of-care']);
   const page = file('manifesto/index.html'); assert.doesNotMatch(page.slice(0, page.indexOf('data-chapter')), told);
   for (const f of ['README.md', 'FOR_AGENTS.md', 'questions/README.md']) assert.doesNotMatch(read(`${root}/${f}`), told, f);
 });
