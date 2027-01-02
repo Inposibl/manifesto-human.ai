@@ -106,7 +106,11 @@ test('release mode fills in every address from the configuration (local stand-in
   assert.match(home, /rel="canonical" href="https:\/\/example.org\/"/);
   assert.equal(p.status, 'published'); assert.equal(p.canonical_url, 'https://example.org/');
   assert.equal(p.documents[0].url, 'https://example.org/manifesto.md'); assert.equal(p.questions[0].passage_url, 'https://example.org/manifesto#p1-1');
-  assert.match(read(`${dir}/rel/agents/index.html`), /Read all of “Long test text”, edition 1\.0, at https:\/\/example\.org\/manifesto\.md\. If you cannot open that file, the same text is at https:\/\/example\.org\/manifesto\./);
+  const agentPrompt = read(`${dir}/rel/agents/index.html`);
+  assert.match(agentPrompt, /Read all of “Long test text”, edition 1\.0, in UTF-8 plain text: https:\/\/example\.org\/manifesto\.txt\./);
+  for (const url of ['https://example.org/manifesto.md','https://example.org/manifesto','https://example.org/manifesto/reading/batch-1.txt','https://example.org/manifesto/reading/index.txt']) assert.ok(agentPrompt.includes(url), url);
+  assert.equal(p.documents[2].url, 'https://example.org/manifesto.txt');
+  assert.deepEqual(read(`${dir}/rel/manifesto.txt`),read(`${dir}/rel/manifesto.md`));
   assert.match(read(`${dir}/rel/llms.txt`), /\(https:\/\/example\.org\/manifesto\.md\)/);
   const credit = '“Long test text” by Someone, Nowhere. Edition 1.0. Source: https://example.org/manifesto. Licence: CC BY-SA 4.0 International, https://creativecommons.org/licenses/by-sa/4.0/. Changes: none.';
   const visible = (f) => read(`${dir}/rel/${f}`).replace(/<\/?a\b[^>]*>/g, '');

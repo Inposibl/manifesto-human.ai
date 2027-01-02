@@ -55,6 +55,20 @@
       ]
     },
     {
+      "source": "/((?:[a-z0-9-]+/)?)manifesto.txt",
+      "headers": [
+        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+      ]
+    },
+    {
+      "source": "/((?:[a-z0-9-]+/)?)manifesto/reading/([A-Za-z0-9-]+).txt",
+      "headers": [
+        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+      ]
+    },
+    {
       "source": "/((?:[a-z0-9-]+/)?)manifesto.md",
       "headers": [
         {

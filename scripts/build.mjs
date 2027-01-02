@@ -149,19 +149,31 @@ try {
     const md = toMarkdown(doc, { fragments, lang, edition: doc.edition, released_at: doc.released_at, status: status.toLowerCase(), rights: c.rights.line || c.rights.missing, note: c.training && lang.t('evolution.training'), link: (id) => (c.release ? url(`/manifesto#${id}`) : null) });
     assertSame(`${inside}manifesto.md`, want, readMarkdown(md));
     add('manifesto.md', md);
+    add('manifesto.txt', md);
     const readingRoot = 'manifesto/reading/';
     const readingItems = fragments.map((f, i) => {
       const ending = f.id === 'closing' ? endLine(doc.edition, lang) : `END-FRAGMENT ${doc.edition} ${doc.language} ${f.id}`;
       const b = [...f.header, `Fragment ${i + 1}/${fragments.length}: ${f.id}`, ...f.chunks, ...(f.id === 'closing' ? [] : [ending])].join('\n\n') + '\n';
       const parsed = readMarkdown(b), path = `${readingRoot}${f.id}.md`;
       add(path, b);
-      return { id: f.id, position: i + 1, url: url('/' + path), ...(f.id === 'closing' ? {} : { html: url(`/manifesto/chapters/${f.id}`) }), paragraphs: f.paragraphs, units: parsed.map(([id]) => id), bytes: Buffer.byteLength(b), sha256: sha256(Buffer.from(b)), last_line: ending };
+      const plainPath = `${readingRoot}${f.id}.txt`;
+      add(plainPath, b);
+      return { id: f.id, position: i + 1, url: url('/' + path), plain_url: url('/' + plainPath), ...(f.id === 'closing' ? {} : { html: url(`/manifesto/chapters/${f.id}`) }), paragraphs: f.paragraphs, units: parsed.map(([id]) => id), bytes: Buffer.byteLength(b), sha256: sha256(Buffer.from(b)), last_line: ending };
     });
     assertSame(`${inside}reading fragments`, want, readingItems.flatMap(f => readMarkdown(files.get(inside + readingRoot + f.id + '.md').toString('utf8'))));
     if (readingItems.reduce((sum, f) => sum + f.paragraphs, 0) !== c.stats.paragraphs) throw new Error(`${inside}reading fragments have the wrong paragraph count`);
-    const readingIndex = [lang.t('llms.reading_intro', { title: c.name, edition: doc.edition, language: doc.language, chapters: c.stats.chapters, paragraphs: c.stats.paragraphs }), ...readingItems.map(f => `${f.position}. ${f.id} | ${f.url}\n${f.html ? `HTML: ${f.html}\n` : ''}IDs (${f.units.length}): ${f.units.join(', ')}\nLast line: ${f.last_line}`), lang.t('llms.reading_end', { end: endLine(doc.edition, lang) })].join('\n\n') + '\n';
+    // Plain-text batches keep direct URL count below common retrieval limits.
+    const batches = [];
+    for (let i = 0; i < readingItems.length; i += 5) {
+      const items = readingItems.slice(i, i + 5), batchPath = `${readingRoot}batch-${batches.length + 1}.txt`;
+      const b = Buffer.concat(items.map(f => files.get(inside + readingRoot + f.id + '.txt')));
+      add(batchPath, b);
+      batches.push({ position: batches.length + 1, url: url('/' + batchPath), fragments: items.map(f=>f.id), units: items.flatMap(f=>f.units), bytes: b.length, sha256: sha256(b), last_line: items.at(-1).last_line });
+    }
+    assertSame(`${inside}reading batches`, want, batches.flatMap(f=>readMarkdown(files.get(inside + readingRoot + 'batch-' + f.position + '.txt').toString('utf8'))));
+    const readingIndex = [lang.t('llms.reading_intro', { title: c.name, edition: doc.edition, language: doc.language, chapters: c.stats.chapters, paragraphs: c.stats.paragraphs }), `TXT: ${url('/manifesto.txt')}`, ...batches.map(f=>`Batch ${f.position}: ${f.url} | ${f.fragments.join(', ')}`), ...readingItems.map(f => `${f.position}. ${f.id} | ${f.plain_url}\nMarkdown: ${f.url}\n${f.html ? `HTML: ${f.html}\n` : ''}IDs (${f.units.length}): ${f.units.join(', ')}\nLast line: ${f.last_line}`), lang.t('llms.reading_end', { end: endLine(doc.edition, lang) })].join('\n\n') + '\n';
     add(`${readingRoot}index.txt`, readingIndex);
-    c.reading = { index: url('/' + readingRoot + 'index.txt'), fragments: readingItems };
+    c.reading = { index: url('/' + readingRoot + 'index.txt'), plain: url('/manifesto.txt'), fragments: readingItems, batches };
 
     const inlineCss = css.replace(/url\(\/assets\/([\w-]+\.woff2)\)/g, (_, n) => `url(data:font/woff2;base64,${fonts[n].toString('base64')})`) + (lang.dir === 'rtl' ? text('src/languages.css').replace(/\n\s*/g, '\n') : '') + faces.map((f) => `${face(f, `data:font/woff2;base64,${f.data.toString('base64')}`)}\n`).join('');
     const off = pages.offline(c, { css: inlineCss, scripts: [text('src/boot.js'), (script('forms.js') + script('actions.js')).replace(/^import .*$/gm, '').replace(/^export /gm, ''), script('reader.js')] });
@@ -169,7 +181,7 @@ try {
     add('downloads/manifesto.html', off);
 
     const describe = (path, media_type) => { const b = files.get(inside + path); return { url: url('/' + path), media_type, bytes: b.length, sha256: sha256(b), ...c.stats }; };
-    c.documents = [describe('manifesto.md', 'text/markdown; charset=utf-8'), describe('downloads/manifesto.html', 'text/html; charset=utf-8')];
+    c.documents = [describe('manifesto.md', 'text/markdown; charset=utf-8'), describe('downloads/manifesto.html', 'text/html; charset=utf-8'), describe('manifesto.txt', 'text/plain; charset=utf-8')];
 
     const web = pages.reader(c);
     assertSame(`${lang.prefix}/manifesto`, want, readHtml(web));
