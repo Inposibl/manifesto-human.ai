@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "renewing-protective-restrictions",
+  "text": {
+    "title": "Cuándo puede renovarse una restricción protectora",
+    "origin": "El responsable autorizó la primera revisión editorial de la beta-1.0 inglesa publicada antes de una discusión pública. Este registro describe el cambio, no una discusión ni una votación pública.",
+    "objection": "Una falla antigua o la capacidad de causar daño pueden justificar una restricción indefinida, incluso con otro nombre. El peligro real puede persistir tras el plazo.",
+    "answer": "Exigir un plazo común, primeras medidas reversibles, evidencia de la amenaza actual, revisión de alternativas menos restrictivas y responsabilidad por las demoras.",
+    "still_open": "No hay un criterio general de amenaza ni garantía de un revisor independiente.",
+    "events": {
+      "question": {
+        "summary": "Una falla antigua o la capacidad de causar daño pueden justificar una restricción indefinida, incluso con otro nombre. El peligro real puede persistir tras el plazo."
+      },
+      "wording": {
+        "summary": "Exigir un plazo común, primeras medidas reversibles, evidencia de la amenaza actual, revisión de alternativas menos restrictivas y responsabilidad por las demoras."
+      },
+      "decision": {
+        "summary": "Decisión editorial del responsable",
+        "subject": "Cuándo puede renovarse una restricción protectora",
+        "options": [
+          "Mantener la formulación anterior",
+          "Adoptar la formulación final exacta"
+        ],
+        "reasons": "Exigir un plazo común, primeras medidas reversibles, evidencia de la amenaza actual, revisión de alternativas menos restrictivas y responsabilidad por las demoras.",
+        "objections": "No hay un criterio general de amenaza ni garantía de un revisor independiente.",
+        "revisit": "No hay un criterio general de amenaza ni garantía de un revisor independiente."
+      }
+    }
+  }
+}

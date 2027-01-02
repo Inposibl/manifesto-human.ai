@@ -5,24 +5,254 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "trailingSlash": false,
-  "git": { "deploymentEnabled": false },
+  "git": {
+    "deploymentEnabled": false
+  },
+  "redirects": [
+    { "source": "/manifesto", "has": [ { "type": "query", "key": "edition", "value": "^beta-1\\.0$" } ], "destination": "/evolution/editions/beta-1.0", "permanent": false },
+    { "source": "/manifesto", "has": [ { "type": "query", "key": "edition", "value": "^.+$" } ], "missing": [ { "type": "query", "key": "edition", "value": "^beta-1\\.1$" } ], "destination": "/evolution/editions", "permanent": false },
+    { "source": "/es/manifesto", "has": [ { "type": "query", "key": "edition", "value": "^.+$" } ], "missing": [ { "type": "query", "key": "edition", "value": "^beta-1\\.1$" } ], "destination": "/es/evolution/editions", "permanent": false },
+    { "source": "/ru/manifesto", "has": [ { "type": "query", "key": "edition", "value": "^.+$" } ], "missing": [ { "type": "query", "key": "edition", "value": "^beta-1\\.1$" } ], "destination": "/ru/evolution/editions", "permanent": false },
+    { "source": "/zh/manifesto", "has": [ { "type": "query", "key": "edition", "value": "^.+$" } ], "missing": [ { "type": "query", "key": "edition", "value": "^beta-1\\.1$" } ], "destination": "/zh/evolution/editions", "permanent": false },
+    { "source": "/zh-hant-tw/manifesto", "has": [ { "type": "query", "key": "edition", "value": "^.+$" } ], "missing": [ { "type": "query", "key": "edition", "value": "^beta-1\\.1$" } ], "destination": "/zh-hant-tw/evolution/editions", "permanent": false }
+  ],
   "headers": [
-    { "source": "/(.*)", "headers": [
-      { "key": "X-Content-Type-Options", "value": "nosniff" },
-      { "key": "Referrer-Policy", "value": "no-referrer" }
-    ] },
-    { "source": "/((?!downloads/).*)", "headers": [
-      { "key": "Content-Security-Policy", "value": "default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'" }
-    ] },
-    { "source": "/(.*)", "missing": [{ "type": "host", "value": "manifesto-human.ai" }], "headers": [
-      { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
-    ] },
-    { "source": "/manifesto.md", "headers": [{ "key": "Content-Type", "value": "text/markdown; charset=utf-8" }, { "key": "Link", "value": "<https://manifesto-human.ai/manifesto>; rel=\"canonical\"" }] },
-    { "source": "/sitemap.xml", "headers": [{ "key": "Content-Type", "value": "application/xml; charset=utf-8" }] },
-    { "source": "/robots.txt", "headers": [{ "key": "Content-Type", "value": "text/plain; charset=utf-8" }] },
-    { "source": "/licences/(.*)", "headers": [{ "key": "Content-Type", "value": "text/plain; charset=utf-8" }] },
-    { "source": "/llms.txt", "headers": [{ "key": "Content-Type", "value": "text/plain; charset=utf-8" }] },
-    { "source": "/project.json", "headers": [{ "key": "Content-Type", "value": "application/json; charset=utf-8" }] },
-    { "source": "/downloads/manifesto.html", "headers": [{ "key": "Content-Disposition", "value": "attachment; filename=\"manifesto.html\"" }, { "key": "Link", "value": "<https://manifesto-human.ai/manifesto>; rel=\"canonical\"" }] }
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        }
+      ]
+    },
+    {
+      "source": "/((?!(?:[a-z0-9-]+/)?downloads/).*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "missing": [
+        {
+          "type": "host",
+          "value": "manifesto-human.ai"
+        }
+      ],
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/((?:[a-z0-9-]+/)?)manifesto.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/licences/(.*)",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/((?:[a-z0-9-]+/)?)llms.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/((?:[a-z0-9-]+/)?)project.json",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/((?:[a-z0-9-]+/)?)evolution.json",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/((?:[a-z0-9-]+/)?)evolution/([a-z0-9-]+).json",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/((?:[a-z0-9-]+/)?)evolution/editions/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/((?:[a-z0-9-]+/)?)evolution/editions/(.*).md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/downloads/manifesto.html",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"manifesto.html\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://manifesto-human.ai/manifesto>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/manifesto.md",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://manifesto-human.ai/manifesto>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/robots.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/sitemap.xml",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/xml; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/es/downloads/manifesto.html",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"manifesto-es-419.html\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://manifesto-human.ai/es/manifesto>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/manifesto.md",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://manifesto-human.ai/es/manifesto>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/zh/downloads/manifesto.html",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"manifesto-zh-hans.html\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://manifesto-human.ai/zh/manifesto>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/zh/manifesto.md",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://manifesto-human.ai/zh/manifesto>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/zh-hant-tw/downloads/manifesto.html",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"manifesto-zh-hant-tw.html\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://manifesto-human.ai/zh-hant-tw/manifesto>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/zh-hant-tw/manifesto.md",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://manifesto-human.ai/zh-hant-tw/manifesto>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ru/downloads/manifesto.html",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"manifesto-ru.html\""
+        },
+        {
+          "key": "Link",
+          "value": "<https://manifesto-human.ai/ru/manifesto>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/ru/manifesto.md",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://manifesto-human.ai/ru/manifesto>; rel=\"canonical\""
+        }
+      ]
+    }
   ]
 }

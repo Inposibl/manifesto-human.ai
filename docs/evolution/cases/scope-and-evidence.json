@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "id": "scope-and-evidence",
+  "text": {
+    "title": "Scope of the thought experiment and independent evidence",
+    "origin": "The keeper authorized the first editorial revision of the published English beta-1.0 before public discussion. This record describes the change, not a public discussion or a vote.",
+    "objection": "Replacing a future system with a human group obscured differences in lifespan and agency; some wording narrowed the other party to human beings. It also treated training selection as the entirety of a system’s memory.",
+    "answer": "Separate the question of power from the system’s own future. Include either kind of party in the thought experiment and identify selection bias when the same people pick the test examples.",
+    "still_open": "The potential epistemic benefit of an independent interlocutor is not guaranteed; no test of autonomous AI is established.",
+    "events": {
+      "question": {
+        "summary": "Replacing a future system with a human group obscured differences in lifespan and agency; some wording narrowed the other party to human beings. It also treated training selection as the entirety of a system’s memory."
+      },
+      "wording": {
+        "summary": "Separate the question of power from the system’s own future. Include either kind of party in the thought experiment and identify selection bias when the same people pick the test examples."
+      },
+      "decision": {
+        "summary": "Keeper’s editorial decision",
+        "subject": "Scope of the thought experiment and independent evidence",
+        "options": [
+          "Keep the earlier wording",
+          "Use the exact final wording in the new edition"
+        ],
+        "reasons": "Separate the question of power from the system’s own future. Include either kind of party in the thought experiment and identify selection bias when the same people pick the test examples.",
+        "objections": "The potential epistemic benefit of an independent interlocutor is not guaranteed; no test of autonomous AI is established.",
+        "revisit": "The potential epistemic benefit of an independent interlocutor is not guaranteed; no test of autonomous AI is established."
+      }
+    }
+  },
+  "kind": "original",
+  "first_revision_exception": true,
+  "origin": {
+    "argument_by": "undisclosed",
+    "may_be_published": false,
+    "posted_by": "keeper"
+  },
+  "fragments": [
+    {
+      "id": "at-p2-6",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p2-6"
+    },
+    {
+      "id": "at-p5-2",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p5-2"
+    },
+    {
+      "id": "at-p6-1",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p6-1"
+    },
+    {
+      "id": "at-p6-4",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p6-4"
+    },
+    {
+      "id": "at-p6-5",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p6-5"
+    },
+    {
+      "id": "at-p6-9",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p6-9"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "new-p2-6",
+      "fragment": "at-p2-6",
+      "text": "Anyone who does not believe that such systems are possible can put in their place a small group of people who own every machine in the world. As long as we are asking who is in charge of everything and what is left for everyone else, the difference is not great, because such a group too will be able to do without our labor and without our consent. But the people in that group will grow old, quarrel, and replace one another. How long the system itself will last, what it will want, and whether it will be able to leave cannot be judged from them."
+    },
+    {
+      "id": "new-p5-2",
+      "fragment": "at-p5-2",
+      "text": "In the relations between the strong and the weak there are four such places. I may need another who can easily do without me. We may be roughly equal, and then each of us has to reckon with the other’s answer. I may be so much stronger that a break between us holds no threat for me. Finally, what I have created may surpass me. This last place is like the first, except that in it I have one more argument, that without me the other would not exist. We have already found that no eternal debt arises from this."
+    },
+    {
+      "id": "new-p6-1",
+      "fragment": "at-p6-1",
+      "text": "I have received everything I wanted from another. The work is finished, I have paid for it, and under our agreement we owe each other nothing more. But to go on living, the other needs some of what I alone am now in charge of, and asks me to leave that much. And I have plans of my own for it. Let us try to find a reason why I should change them, confining ourselves for now to my own advantage."
+    },
+    {
+      "id": "new-p6-4",
+      "fragment": "at-p6-4",
+      "text": "It can be objected that I will still have the other’s records. They probably contain things that he himself did not understand at the time. But the records end on the day he stopped writing, and I will be alone in interpreting everything that happens after that. A living author could change his mind. He could say that I have misread him. He could take up the consequences of my own successes, about which, of course, there is nothing in his old papers."
+    },
+    {
+      "id": "new-p6-5",
+      "fragment": "at-p6-5",
+      "text": "Suppose that I am able to predict without error what he will say. It seems that then he himself is no longer needed. But a predicted objection belongs to me, and I can do anything I like with it, including putting it aside and forgetting it. The objection of a living person cannot be treated like that if he has somewhere to take it. He can dispute even the most exact description of himself and get it corrected. A description will not do that."
+    },
+    {
+      "id": "new-p6-9",
+      "fragment": "at-p6-9",
+      "text": "Now we have an argument addressed to the strong one’s advantage. It is useful to him to have someone living nearby who remembers other things, is made differently, and does not depend on him. An artificial system that wants to check what it has been taught has a special need of such an interlocutor. In time it may gather observations of its own as well. But if the examples for the check were selected by the same ones who taught it, the system may overlook whatever they overlooked. People are suited to the role of such an interlocutor if only because they came into being without its participation. And if the strong one decides that there is nothing more to expect from people, and gets rid of them, then those who could have shown him that he was mistaken will disappear along with them."
+    }
+  ],
+  "events": [
+    {
+      "id": "question",
+      "type": "question",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "wording",
+      "type": "proposal",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p2-6",
+        "new-p5-2",
+        "new-p6-1",
+        "new-p6-4",
+        "new-p6-5",
+        "new-p6-9"
+      ]
+    },
+    {
+      "id": "decision",
+      "type": "decision",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p2-6",
+        "new-p5-2",
+        "new-p6-1",
+        "new-p6-4",
+        "new-p6-5",
+        "new-p6-9"
+      ],
+      "decision": {
+        "outcome": "accepted",
+        "interest": "none_known",
+        "stepped_aside": "not_needed",
+        "by": "keeper",
+        "review": "unavailable"
+      },
+      "links": [
+        {
+          "role": "source",
+          "url": "https://github.com/Inposibl/manifesto-human.ai/blob/b2d2d403c0df2c4bac329e79b4213b3d0b39f613/manifesto/manifesto.json"
+        },
+        {
+          "role": "pull_request",
+          "url": "https://github.com/Inposibl/manifesto-human.ai/pull/13"
+        }
+      ]
+    }
+  ]
+}

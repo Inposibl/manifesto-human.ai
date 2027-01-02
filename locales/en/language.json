@@ -1,0 +1,58 @@
+{
+  "tag": "en",
+  "name": "English",
+  "short": "EN",
+  "prefix": "",
+  "dir": "ltr",
+  "numbers": "en",
+  "word_count": "spaces",
+  "availability": "approved",
+  "dictionary": [
+    "interface.json",
+    "prompts.json",
+    "messages.json",
+    "documents.json",
+    "book.json",
+    "evolution.json"
+  ],
+  "extends": null,
+  "book": "manifesto/manifesto.json",
+  "questions": "questions/questions.json",
+  "documents": {
+    "RIGHTS.md": "RIGHTS.md",
+    "CONTRIBUTING.md": "CONTRIBUTING.md",
+    "GOVERNANCE.md": "GOVERNANCE.md",
+    "CONTRIBUTORS.md": "CONTRIBUTORS.md",
+    "docs/CREATION.md": "docs/CREATION.md",
+    "docs/DECISION_TEMPLATE.md": "docs/DECISION_TEMPLATE.md",
+    "docs/DEPENDENCIES.md": "docs/DEPENDENCIES.md"
+  },
+  "signature": "Someone, Nowhere",
+  "social_card": "src/social-card.png",
+  "fonts": [],
+  "downloads": {
+    "html": "manifesto.html",
+    "markdown": "manifesto.md"
+  },
+  "import": {
+    "contents": "Contents",
+    "back": "Back to contents",
+    "months": [
+      "January",
+      "February",
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December"
+    ],
+    "date": "{day} {month} {year}"
+  },
+  "licences": [],
+  "release": "locales/en/release.json"
+}

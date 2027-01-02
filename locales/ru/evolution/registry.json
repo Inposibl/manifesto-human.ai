@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "language": "ru",
+  "releases": [
+    {
+      "edition": "beta-1.1",
+      "language": "ru",
+      "date": "2027-01-02",
+      "source": {
+        "url": "https://manifesto-human.ai/ru/manifesto",
+        "confirmed_by": "The approval and the date in the files of the project"
+      },
+      "book": {
+        "file": "snapshots/beta-1.1.json",
+        "bytes": 288531,
+        "sha256": "c41d449ee8ed852519a74e01cfda25e950d66e0ea69b1e280bbfd784a2e345b8"
+      },
+      "content_sha256": "3104e115d1e3a85eeb48b60644f19a6d05f071ff39c1b412f8ed4cac546b7809",
+      "markdown": {
+        "file": "snapshots/beta-1.1.md",
+        "bytes": 269101,
+        "sha256": "9f1b8756532c22b918f4aa40a7347d3fd809534bab1f6813a829cf299e49147e"
+      },
+      "cases": []
+    }
+  ]
+}

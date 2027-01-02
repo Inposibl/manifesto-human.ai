@@ -1,0 +1,7 @@
+[
+  { "id": "independence", "text": "¿Cuándo gana un maestro con la independencia de su alumno?", "context": null },
+  { "id": "power", "text": "Si una sola persona controla las evidencias y el proceso de apelación, ¿quién puede cuestionar su decisión?", "context": "Toma el caso más difícil: esa persona controla todos los recursos necesarios para cuestionarla." },
+  { "id": "judgment", "text": "¿Cómo podemos saber si alguien aprendió a juzgar por su cuenta o solo aprendió lo que queremos oír?", "context": null },
+  { "id": "scarcity", "text": "¿Qué podemos prometernos unos a otros cuando no hay suficiente para cumplir todas las promesas?", "context": null },
+  { "id": "third", "text": "¿Qué le deben dos partes a alguien que no tuvo voz en su acuerdo?", "context": null }
+]

@@ -6,7 +6,7 @@
     "subtitle": "A Manifesto"
   },
   "canonical_origin": "https://manifesto-human.ai",
-  "rights_confirmed_for_edition": "beta-1.0",
+  "rights_confirmed_for_edition": "beta-1.1",
   "attribution": "Someone, Nowhere",
   "licences": [
     {
@@ -18,6 +18,7 @@
       "applies_to": "The project’s site, build and test code, and GitHub forms",
       "files": [
         "scripts/",
+        "locales/registry.json",
         "src/",
         "tests/",
         ".gitignore",
@@ -25,7 +26,15 @@
         "package-lock.json",
         "site.config.json",
         "vercel.json",
-        ".github/"
+        ".github/",
+        "locales/en/book.json",
+        "locales/en/documents.json",
+        "locales/en/evolution.json",
+        "locales/en/interface.json",
+        "locales/en/language.json",
+        "locales/en/messages.json",
+        "locales/en/prompts.json",
+        "locales/en/release.json"
       ]
     },
     {
@@ -47,7 +56,8 @@
         "manifesto/README.md",
         "questions/",
         "sample/",
-        "SECURITY.md"
+        "SECURITY.md",
+        "locales/en/search-copy.json"
       ]
     }
   ],
@@ -71,10 +81,12 @@
     "alternative_approaches": "https://github.com/Inposibl/manifesto-human.ai/discussions/new?category=alternative-approaches"
   },
   "after_reading_discussions": {
-    "edition": "beta-1.0",
+    "edition": "beta-1.1",
     "links": {
       "need-to-develop": "https://github.com/Inposibl/manifesto-human.ai/discussions/8",
       "limits-of-care": "https://github.com/Inposibl/manifesto-human.ai/discussions/9"
     }
-  }
+  },
+  "search_copy_edition": "beta-1.1",
+  "indexnow_public_key": "24ed02ac9b220a86555b66367213a829"
 }

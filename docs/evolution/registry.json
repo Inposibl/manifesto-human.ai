@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "language": "en",
+  "releases": [
+    {
+      "edition": "beta-1.0",
+      "language": "en",
+      "date": "2027-01-01",
+      "source": {
+        "url": "https://manifesto-human.ai/manifesto",
+        "confirmed_by": "manifesto/manifesto.json, locales/en/release.json and the Markdown file on the site, compared on 2027-01-01"
+      },
+      "book": {
+        "file": "snapshots/beta-1.0.json",
+        "bytes": 175667,
+        "sha256": "926e38c880d32d784810ac6fe3a88f9e80ac36c31aac0ca0dd5aeca705895c2a"
+      },
+      "content_sha256": "bd41cb2a45bab7d8631cfa753383d15548406b6fa0bb3ec9a435c9c101cc15cf",
+      "markdown": {
+        "file": "snapshots/beta-1.0.md",
+        "bytes": 155638,
+        "sha256": "c33050258f7a1ca3be8d89942d9c429f773260642b067a0d1c8d4321394d6079"
+      },
+      "cases": []
+    },
+    {
+      "edition": "beta-1.1",
+      "language": "en",
+      "date": "2027-01-02",
+      "source": {
+        "url": "https://manifesto-human.ai/manifesto",
+        "confirmed_by": "The approval and the date in the files of the project"
+      },
+      "book": {
+        "file": "snapshots/beta-1.1.json",
+        "bytes": 193580,
+        "sha256": "646ca95eb59be5806c1bb8ea85145aa115f13abacf8d5aef2c61c826b2adcf62"
+      },
+      "content_sha256": "36333224707822d9bf61d43539be35a38b9e5c7bcc4861c94371c3cfb7876d0e",
+      "markdown": {
+        "file": "snapshots/beta-1.1.md",
+        "bytes": 173551,
+        "sha256": "dd94f9286e0f4bf9b1808b7c7fcc6d4dd645af61cf19379572600a99edbc036d"
+      },
+      "cases": [
+        {
+          "id": "dependency-handover-and-exit",
+          "after": "decision"
+        },
+        {
+          "id": "effective-transfer-of-power",
+          "after": "decision"
+        },
+        {
+          "id": "founder-after-leaving",
+          "after": "decision"
+        },
+        {
+          "id": "future-shares",
+          "after": "decision"
+        },
+        {
+          "id": "irreversibility-and-revising-decisions",
+          "after": "decision"
+        },
+        {
+          "id": "joint-discovery-and-mixed-motives",
+          "after": "decision"
+        },
+        {
+          "id": "limits-of-care-question",
+          "after": "decision"
+        },
+        {
+          "id": "motives-and-reciprocity",
+          "after": "decision"
+        },
+        {
+          "id": "promises-and-scope-of-decisions",
+          "after": "decision"
+        },
+        {
+          "id": "readiness-review-and-appeal",
+          "after": "decision"
+        },
+        {
+          "id": "records-privacy-and-consent",
+          "after": "decision"
+        },
+        {
+          "id": "renewing-protective-restrictions",
+          "after": "decision"
+        },
+        {
+          "id": "scope-and-evidence",
+          "after": "decision"
+        },
+        {
+          "id": "stopping-a-decision-in-time",
+          "after": "decision"
+        }
+      ],
+      "also_changed": []
+    }
+  ]
+}

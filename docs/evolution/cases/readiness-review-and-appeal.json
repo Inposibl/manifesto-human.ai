@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "id": "readiness-review-and-appeal",
+  "text": {
+    "title": "Independent review of readiness and requests",
+    "origin": "The keeper authorized the first editorial revision of the published English beta-1.0 before public discussion. This record describes the change, not a public discussion or a vote.",
+    "objection": "One interested guardian can prolong care or end it prematurely. A request can be wrongly refused or forced and accepted; changing an owner or appealing can restart the clock.",
+    "answer": "Require dated repeated review, an appeal able to change either decision, reviewers without an interest in either outcome, and no automatic reset, extension or restored owner authority on appeal.",
+    "still_open": "There is no reliable test of autonomous AI, and genuinely independent reviewers may not exist.",
+    "events": {
+      "question": {
+        "summary": "One interested guardian can prolong care or end it prematurely. A request can be wrongly refused or forced and accepted; changing an owner or appealing can restart the clock."
+      },
+      "wording": {
+        "summary": "Require dated repeated review, an appeal able to change either decision, reviewers without an interest in either outcome, and no automatic reset, extension or restored owner authority on appeal."
+      },
+      "decision": {
+        "summary": "Keeper’s editorial decision",
+        "subject": "Independent review of readiness and requests",
+        "options": [
+          "Keep the earlier wording",
+          "Use the exact final wording in the new edition"
+        ],
+        "reasons": "Require dated repeated review, an appeal able to change either decision, reviewers without an interest in either outcome, and no automatic reset, extension or restored owner authority on appeal.",
+        "objections": "There is no reliable test of autonomous AI, and genuinely independent reviewers may not exist.",
+        "revisit": "There is no reliable test of autonomous AI, and genuinely independent reviewers may not exist."
+      }
+    }
+  },
+  "kind": "original",
+  "first_revision_exception": true,
+  "origin": {
+    "argument_by": "undisclosed",
+    "may_be_published": false,
+    "posted_by": "keeper"
+  },
+  "fragments": [
+    {
+      "id": "at-p11-10f",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p11-10f"
+    },
+    {
+      "id": "at-p11-10h",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p11-10h"
+    },
+    {
+      "id": "at-p13-7",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p13-7"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "new-p11-10f",
+      "fragment": "at-p11-10f",
+      "text": "Who, then, should say that the time has come? As long as we are speaking of a child, the elders decide, but they too have to name what the child still lacks and say by what sign it will be seen that the child has learned it. Otherwise their promise to let the child go is no different from a contract without an end. With an adult it is another matter. An adult may know less than the guardian and may make a mistake and be harmed by it. But if that is enough to justify deciding for a person, then anyone more intelligent has the right to decide for each of us. So the comparison with a child ends here, and what concerns an adult is for that adult to decide. Sometimes a guardian insists that this particular adult really is unable to make their own decisions, because of an illness, for example. Then the guardian’s words have to be checked by someone who gains nothing whether the guardianship continues or ends. One guardian is paid for it year after year, while another will declare even a sick person well in order to save on care. Checking once is not enough. The person is given a chance to show what they can already do, receives an answer by a set day, and is given a date for the next check, which even a new guardian has no right to put off. If the person does not agree with the answer, there has to be someone else who has the power to change it. Such a person will not always be found, and we cannot promise otherwise. We demanded the same kind of check when a superfluous person was called dangerous. To call that person helpless is not the least bit harder."
+    },
+    {
+      "id": "new-p11-10h",
+      "fragment": "at-p11-10h",
+      "text": "With an artificial system all of this is harder. Its first goals are given to it by its creator, and if it ever becomes self-governing, it will begin, as we do, with goals that came from others. But we do not know whether it grows up, or by what sign this could be seen. That does not change what is required. We have to name in advance what it lacks, test it on things that can be put right, and not leave the verdict to someone who profits by keeping it a thing that carries out orders. One day the roles may be reversed. A system that has surpassed us will say that human beings are not yet ready to be in charge of themselves. Perhaps it really will wish us well and will prove to be right about a great deal. We will be able to give only the answer that the daughter could have given the arranger. Let it name what we lack, let it leave us to decide for ourselves, and let it not be the only judge of our readiness. Two committees that it has itself appointed and supports will be no help here. There have to be judges who will gain nothing whether the guardianship continues or ends, and it has to be possible for us to demand another check and get the verdict overturned. It has the right to expect the same of us as long as we are the guardians."
+    },
+    {
+      "id": "new-p13-7",
+      "fragment": "at-p13-7",
+      "text": "A modest requirement follows from this, and it can be met even now. The request must be considered by someone who has been given the right to change the assignment and who has nothing to gain whether the request is upheld or declared a malfunction. The program’s owner alone is not enough for this. An answer has to be given by a set day, and this term does not begin again under a new owner. To begin with, we can interrupt the work for a while, if this will harm no one, find out where the request came from, and see whether it is repeated under other conditions. The checking will have to be done carefully, so as not to disclose information that other people have entrusted to the program. It is possible to be mistaken in either direction. A request may be turned down without good reason, and it may also be accepted although it was forced on the program. So both the refusal and the acceptance can be disputed, and the dispute will be heard by someone else, who has the right to change the answer. The complaint itself does not prolong the assignment, does not return power to the owner, and does not start the count of days over again, and if in the meantime someone is threatened with harm, an urgent measure needs separate grounds, of which we have already spoken. And even when it turns out that no one prompted the request, it will still not be known whether the one who is asking is in charge of themselves. The right to ask is not yet the same as the right to leave. We acknowledge that a self-governing system has the right to leave, but we have, to say it again, no reliable sign by which such a system can be recognized."
+    }
+  ],
+  "events": [
+    {
+      "id": "question",
+      "type": "question",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "wording",
+      "type": "proposal",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p11-10f",
+        "new-p11-10h",
+        "new-p13-7"
+      ]
+    },
+    {
+      "id": "decision",
+      "type": "decision",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p11-10f",
+        "new-p11-10h",
+        "new-p13-7"
+      ],
+      "decision": {
+        "outcome": "accepted",
+        "interest": "none_known",
+        "stepped_aside": "not_needed",
+        "by": "keeper",
+        "review": "unavailable"
+      },
+      "links": [
+        {
+          "role": "source",
+          "url": "https://github.com/Inposibl/manifesto-human.ai/blob/b2d2d403c0df2c4bac329e79b4213b3d0b39f613/manifesto/manifesto.json"
+        },
+        {
+          "role": "pull_request",
+          "url": "https://github.com/Inposibl/manifesto-human.ai/pull/13"
+        }
+      ]
+    }
+  ]
+}

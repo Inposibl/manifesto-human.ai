@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "irreversibility-and-revising-decisions",
+  "text": {
+    "title": "Diverging wishes and irreversible decisions",
+    "origin": "The keeper authorized the first editorial revision of the published English beta-1.0 before public discussion. This record describes the change, not a public discussion or a vote.",
+    "objection": "A conflict between individual choices and the continuation of humankind was described as a contradiction between decisions. The earlier defense of the first decision relied on a broad claim that nobody would remain to object.",
+    "answer": "Distinguish wishes from logical contradiction, reject compelled reproduction, and explain the specific irreversibility: someone whose life is ended cannot take part in reconsidering it.",
+    "still_open": "The first decision is a stated moral choice; its scope beyond humans remains unresolved.",
+    "events": {
+      "question": {
+        "summary": "A conflict between individual choices and the continuation of humankind was described as a contradiction between decisions. The earlier defense of the first decision relied on a broad claim that nobody would remain to object."
+      },
+      "wording": {
+        "summary": "Distinguish wishes from logical contradiction, reject compelled reproduction, and explain the specific irreversibility: someone whose life is ended cannot take part in reconsidering it."
+      },
+      "decision": {
+        "summary": "Keeper’s editorial decision",
+        "subject": "Diverging wishes and irreversible decisions",
+        "options": [
+          "Keep the earlier wording",
+          "Use the exact final wording in the new edition"
+        ],
+        "reasons": "Distinguish wishes from logical contradiction, reject compelled reproduction, and explain the specific irreversibility: someone whose life is ended cannot take part in reconsidering it.",
+        "objections": "The first decision is a stated moral choice; its scope beyond humans remains unresolved.",
+        "revisit": "The first decision is a stated moral choice; its scope beyond humans remains unresolved."
+      }
+    }
+  },
+  "kind": "original",
+  "first_revision_exception": true,
+  "origin": {
+    "argument_by": "undisclosed",
+    "may_be_published": false,
+    "posted_by": "keeper"
+  },
+  "fragments": [
+    {
+      "id": "at-p17-10",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p17-10"
+    },
+    {
+      "id": "at-p17-11",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p17-11"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "new-p17-10",
+      "fragment": "at-p17-10",
+      "text": "Even if the decisions themselves do not contradict one another, our wishes may diverge. We want humankind to go on, and we want each person to decide for themselves how to live. But people may prefer guardianship for life. It may also happen that each person, for reasons of their own, will not want to have children, and humankind will come to an end although no one was aiming at this. That does not give us the right to force anyone to have children or to live differently. Nor may we keep silent, because this, too, is an outcome that no one chose. We are obliged to show it while it is still possible to act differently, and to see to it that the decision can be changed. Those who agreed yesterday must know how to get out, those who refused can come back tomorrow, and no one has the right to answer in advance for those who will be born later."
+    },
+    {
+      "id": "new-p17-11",
+      "fragment": "at-p17-11",
+      "text": "The arrangement of complaints, time limits, and stoppages can be revised as often as anyone likes, and to begin a revision it is enough to show whom the arrangement keeps from living or working. With the first decision it is more complicated. All people are mortal, but this gives no one the right to decide when another’s life is to end. If the decision is repealed and the strong one is permitted to end the lives of those he does not need, these people will no longer be able to take part in the next revision. Nor will we be able to object by appealing to a decision that has been repealed. So we place it ahead of our very readiness to revise everything. The reader may notice that here we have kept the last word for ourselves after all. That is true. We know of only one justification. When a person has been deprived of life, the others can argue about it as long as they like, but that person’s voice is no longer part of the argument, and what was done cannot be reconsidered together with them."
+    }
+  ],
+  "events": [
+    {
+      "id": "question",
+      "type": "question",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "wording",
+      "type": "proposal",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p17-10",
+        "new-p17-11"
+      ]
+    },
+    {
+      "id": "decision",
+      "type": "decision",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p17-10",
+        "new-p17-11"
+      ],
+      "decision": {
+        "outcome": "accepted",
+        "interest": "none_known",
+        "stepped_aside": "not_needed",
+        "by": "keeper",
+        "review": "unavailable"
+      },
+      "links": [
+        {
+          "role": "source",
+          "url": "https://github.com/Inposibl/manifesto-human.ai/blob/b2d2d403c0df2c4bac329e79b4213b3d0b39f613/manifesto/manifesto.json"
+        },
+        {
+          "role": "pull_request",
+          "url": "https://github.com/Inposibl/manifesto-human.ai/pull/13"
+        }
+      ]
+    }
+  ]
+}

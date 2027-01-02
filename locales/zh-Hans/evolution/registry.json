@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "language": "zh-Hans",
+  "releases": [
+    {
+      "edition": "beta-1.1",
+      "language": "zh-Hans",
+      "date": "2027-01-02",
+      "source": {
+        "url": "https://manifesto-human.ai/zh/manifesto",
+        "confirmed_by": "The approval and the date in the files of the project"
+      },
+      "book": {
+        "file": "snapshots/beta-1.1.json",
+        "bytes": 179478,
+        "sha256": "423221ee18df6e3bd3bfa5162cee0785045247da72aabcb38de18ff1a3b4ea75"
+      },
+      "content_sha256": "63381211f4ba210370101623e06b72c056b90aa96328376224f616736d14f62c",
+      "markdown": {
+        "file": "snapshots/beta-1.1.md",
+        "bytes": 159429,
+        "sha256": "131fe8dbbbafa273ba741ebd7f97b0eb8647097a9a1b2f9707aaccaebdeddb5c"
+      },
+      "cases": []
+    }
+  ]
+}

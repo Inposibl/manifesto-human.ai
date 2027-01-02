@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "dependency-handover-and-exit",
+  "text": {
+    "title": "Dependencia, autonomía efectiva y traspaso seguro",
+    "origin": "El responsable autorizó la primera revisión editorial de la beta-1.0 inglesa publicada antes de una discusión pública. Este registro describe el cambio, no una discusión ni una votación pública.",
+    "objection": "Una prohibición escrita o una reserva no elimina el control del abastecimiento futuro. La necesidad sola y una garantía ilimitada no definen la deuda del asistente; acabar una conversación no es abandonar un trabajo prometido.",
+    "answer": "Exigir reposición que el proveedor no pueda detener solo, reparto independiente y acceso real; identificar quién causó la dependencia y qué prometió. Acordar revisiones, proteger a los no consultados y separar la búsqueda del trabajo asumido.",
+    "still_open": "Quedan abiertos el plazo del ayudante insustituible, el costo de proteger a los no consultados y la ausencia de revisión independiente.",
+    "events": {
+      "question": {
+        "summary": "Una prohibición escrita o una reserva no elimina el control del abastecimiento futuro. La necesidad sola y una garantía ilimitada no definen la deuda del asistente; acabar una conversación no es abandonar un trabajo prometido."
+      },
+      "wording": {
+        "summary": "Exigir reposición que el proveedor no pueda detener solo, reparto independiente y acceso real; identificar quién causó la dependencia y qué prometió. Acordar revisiones, proteger a los no consultados y separar la búsqueda del trabajo asumido."
+      },
+      "decision": {
+        "summary": "Decisión editorial del responsable",
+        "subject": "Dependencia, autonomía efectiva y traspaso seguro",
+        "options": [
+          "Mantener la formulación anterior",
+          "Adoptar la formulación final exacta"
+        ],
+        "reasons": "Exigir reposición que el proveedor no pueda detener solo, reparto independiente y acceso real; identificar quién causó la dependencia y qué prometió. Acordar revisiones, proteger a los no consultados y separar la búsqueda del trabajo asumido.",
+        "objections": "Quedan abiertos el plazo del ayudante insustituible, el costo de proteger a los no consultados y la ausencia de revisión independiente.",
+        "revisit": "Quedan abiertos el plazo del ayudante insustituible, el costo de proteger a los no consultados y la ausencia de revisión independiente."
+      }
+    }
+  }
+}

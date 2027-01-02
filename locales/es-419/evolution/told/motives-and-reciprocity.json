@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "motives-and-reciprocity",
+  "text": {
+    "title": "Reciprocidad, reconocimiento y motivos",
+    "origin": "El responsable autorizó la primera revisión editorial de la beta-1.0 inglesa publicada antes de una discusión pública. Este registro describe el cambio, no una discusión ni una votación pública.",
+    "objection": "El texto anterior reducía la reciprocidad al amor no correspondido y podía convertir la destrucción extrema en otro motivo. La sonrisa del maestro no separa orgullo y alegría.",
+    "answer": "Precisar el costo del cuidado, las obligaciones, los valores compartidos y la ayuda voluntaria; describir la destrucción como un acto y permitir motivos simultáneos.",
+    "still_open": "La hipótesis psicológica no es diagnóstico ni medida de frecuencia.",
+    "events": {
+      "question": {
+        "summary": "El texto anterior reducía la reciprocidad al amor no correspondido y podía convertir la destrucción extrema en otro motivo. La sonrisa del maestro no separa orgullo y alegría."
+      },
+      "wording": {
+        "summary": "Precisar el costo del cuidado, las obligaciones, los valores compartidos y la ayuda voluntaria; describir la destrucción como un acto y permitir motivos simultáneos."
+      },
+      "decision": {
+        "summary": "Decisión editorial del responsable",
+        "subject": "Reciprocidad, reconocimiento y motivos",
+        "options": [
+          "Mantener la formulación anterior",
+          "Adoptar la formulación final exacta"
+        ],
+        "reasons": "Precisar el costo del cuidado, las obligaciones, los valores compartidos y la ayuda voluntaria; describir la destrucción como un acto y permitir motivos simultáneos.",
+        "objections": "La hipótesis psicológica no es diagnóstico ni medida de frecuencia.",
+        "revisit": "La hipótesis psicológica no es diagnóstico ni medida de frecuencia."
+      }
+    }
+  }
+}

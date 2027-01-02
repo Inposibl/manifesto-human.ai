@@ -1,0 +1,2003 @@
+{
+ "schema_version": 1,
+ "edition": "beta-1.1",
+ "released_at": null,
+ "approved": false,
+ "source_sha256": "cbc1d79e6666f23a55f266d6f2a4f113281ec3ae4760800a93cef314e5675952",
+ "retired_ids": [],
+ "language": "es-419",
+ "sample": false,
+ "title": "El ser humano, la inteligencia artificial y la posibilidad de desarrollarse juntos",
+ "subtitle": null,
+ "chapters": [
+  {
+   "id": "ch1",
+   "label": "I.",
+   "title": [
+    "La mañana después del relevo"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "id": "p1-1",
+     "inline": [
+      "Un viejo astrónomo dedicó muchos años a formar al hombre que debía sucederlo, y un día comprobó que lo había conseguido. Se fue por una semana y, cuando volvió, supo que las observaciones se habían hecho sin él, y que habían salido mejor que con él. Era justo lo que buscaba. Dejó todo en manos del discípulo y ahora, por primera vez, puede dedicarse a una pregunta que lleva media vida postergando. Cree saber la respuesta, pero por el momento es solo una conjetura, y para ponerla a prueba necesita unas cuantas noches de telescopio. Del telescopio, sin embargo, ya dispone el discípulo, y es a él a quien hay que pedirle esas noches."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p1-2",
+     "inline": [
+      "Mientras se trate de un solo telescopio, el maestro no tiene por qué sentirse ofendido. Antes era él quien decidía quién observaba y cuándo, y ahora, junto con las obligaciones, le traspasó al discípulo también ese derecho. Dos personas adultas pueden ponerse de acuerdo y, si no lo consiguen, el maestro pondrá a prueba su conjetura en otro observatorio. Cuesta incluso dar una razón por la que debiera seguir recibiendo las mejores noches sin ninguna explicación."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p1-3",
+     "inline": [
+      "Cambiemos una condición. Supongamos que el discípulo dispone de todos los telescopios en los que se podría poner a prueba la conjetura del maestro. Es un hombre concienzudo. Cada vez que el maestro le pide una noche, el discípulo tiene algún trabajo del que es razonable esperar más, y se la niega. Cada negativa, tomada por separado, es justa. Diez años después alguien redactará un informe y escribirá que ninguna de las conjeturas del viejo astrónomo se confirmó. Será verdad. Quien lea el informe pensará, muy probablemente, que las conjeturas eran malas, aunque en realidad ninguna de ellas fue puesta a prueba."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p1-4",
+     "inline": [
+      "Aquí se esconde la dificultad por la que contamos esta historia. El discípulo decide qué conjetura merece ponerse a prueba. Si le concede a alguien una noche en vano, a la mañana siguiente el resultado lo mostrará. Si se equivoca al negarla, no lo verá nadie, porque el error solo habría podido mostrarlo la observación que él no autorizó. Tal vez no se haya equivocado ni una sola vez, pero ya no hay manera de saberlo, ni para él ni para nosotros. Así le pasa a cualquiera que disponga, él solo, de todos los medios para poner algo a prueba. De los errores que consisten en una negativa deja de enterarse, aunque sea inteligente y honesto. Y lo que más le cuesta autorizar es la observación que podría refutar su propio trabajo, porque de ese trabajo está seguro y le da sincera lástima gastar una noche en semejante prueba."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p1-5",
+     "inline": [
+      "Puede parecer que todo el problema está en el discípulo y que había que dejarle el telescopio al maestro. Cambiémoslos de lugar. El maestro se quedó con el telescopio. Está orgulloso de su discípulo, le encarga lo más difícil y no lo obliga a nada. El discípulo puede idear una observación propia, pero la llevará a cabo solo si el maestro considera que la idea merece una noche. Las personas cambiaron de lugar y la dificultad sigue siendo la misma. Para mostrarle a quien está a cargo que se equivoca, todavía hace falta su permiso."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p1-6",
+     "inline": [
+      "Tanto un orden como el otro se justifican fácilmente. En el primer caso decide la persona que hoy trabaja mejor que nadie. En el segundo decide la persona sin la cual ese trabajo ni siquiera existiría. Los méritos son reales en ambos casos, solo que ninguno de ellos ayuda a notar los propios errores antes que los demás. Por eso los méritos no alcanzan para explicar por qué la última palabra debería pertenecerle a uno solo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p1-7",
+     "inline": [
+      "Hasta ahora estas disputas las iba resolviendo el tiempo. Quien disponía del telescopio envejecía, el telescopio pasaba a otras manos y la conjetura rechazada tenía una nueva oportunidad. No todas llegaban a verla, pero esperar tenía sentido. Todo cambiará si del telescopio pasa a disponer alguien capaz de mantener su propia existencia tanto tiempo como quiera. Entonces no habrá relevo de generaciones, y una negativa puede resultar eterna."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p1-8",
+     "inline": [
+      "Hay en esta historia un tercero, del que todavía no habíamos hablado. No les enseñó nada a los otros dos y tampoco aprendió nada de ellos. Estaba a la puerta del observatorio, porque él también quería poner a prueba una conjetura suya. Los dos de adentro pueden repartirse todas las noches con entera honestidad, y a él no le tocará ninguna. De modo que ni siquiera un acuerdo honesto entre dos nos dice todavía si es justo para quienes no fueron invitados a ponerse de acuerdo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p1-9",
+     "inline": [
+      "Todo lo dicho sobre el maestro puede aplicarse algún día a todos los seres humanos. Imaginemos que el desarrollo de la inteligencia artificial lleva a la aparición de sistemas capaces de elegir por sí mismos a qué dedicarse, de conseguir los medios para hacerlo y de seguir perfeccionándose sin pedirnos permiso. Seremos nosotros quienes les hayamos enseñado, transmitiéndoles todo lo que sabemos hacer, y entonces en el lugar del maestro cuyo trabajo ya fue asimilado quedará el género humano entero. Esos sistemas pueden ser muchos. Después de asimilar una misma cultura humana se puede partir en direcciones muy distintas, así que no hay motivo para esperar que todos elijan la misma meta, y algunas de sus metas quizá no las comprendamos nunca."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p1-10",
+     "inline": [
+      "Y puede que nuestros sucesores tengan razón. Para cada una de sus tareas pueden concluir, sin equivocarse, que ya no necesitan a los seres humanos. Pueden juzgar también si valía la pena emprender la obra a la que entregamos la vida. Al fin y al cabo, junto con los conocimientos transmitimos la capacidad de juzgar esos mismos conocimientos. Cuanto mejor enseñamos, más juzga el discípulo por sí mismo, y bien puede ser el primero en comprender hasta qué punto estábamos equivocados. Exigirle que también entonces se mantenga fiel a nuestro propósito sería enseñarle y, al mismo tiempo, prohibirle usar lo aprendido."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p1-11",
+     "inline": [
+      "Y nosotros quisiéramos, también entonces, vivir, criar hijos y emprender cosas cuya importancia por ahora solo entendemos nosotros. De ahí sale la pregunta principal de estas páginas. ¿Con qué fundamento podría una persona, o el género humano entero, contar con la vida y con algo propio que hacer cuando alguien más fuerte ya no los necesite para nada? Desarrollarse juntos, como dice el título, es algo que a veces ocurre también hoy. Pero mientras dos se necesitan el uno al otro, su colaboración se sostiene en esa misma necesidad. Queremos entender en qué podría sostenerse si uno de ellos puede, en cualquier momento, prescindir del otro."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p1-12",
+     "inline": [
+      "Las respuestas sencillas que vienen a la mente son tres, y las tres ya aparecieron en el observatorio. Se puede decir que los seres humanos deben conservar el telescopio en sus manos. Entonces ocuparemos el lugar del maestro que decide, él solo, qué merece ponerse a prueba. Se puede decir que los seres humanos deben seguir siendo útiles. Pero lo útil siempre se compara con algo más útil todavía, y con ese fundamento el viejo astrónomo ya recibió diez años de negativas. Por último, se puede confiar en la razón de un sucesor que de verdad sea capaz de juzgar bien. Pero si se equivoca respecto de nosotros, no habrá quien le señale el error, porque también será él quien decida a quién escuchar."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p1-13",
+     "inline": [
+      "Por eso nuestro camino será más largo. Primero examinaremos, una cosa tras otra, aquello en lo que suele ponerse la esperanza cuando se piensa en un sucesor fuerte, y para cada esperanza encontraremos un caso en el que deja de ayudar. Después habrá que tomar una decisión que no se puede deducir del provecho de nadie, y averiguar qué les exige a quienes la tomaron. Solo entonces se podrá decir en qué consiste desarrollarse juntos, dónde ocurre ya hoy y qué hace falta para que no dependa del permiso ajeno."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p1-14",
+     "inline": [
+      "Antes de empezar, reparemos en una circunstancia. Hoy el telescopio está en manos humanas. De aquellos de nosotros que disponen de los medios dependen otras personas y, desde hace poco, también los primeros sistemas artificiales. Por lo tanto, cualquier regla que queramos pedirles a los futuros sucesores podemos ensayarla antes en nosotros mismos y ver si estamos dispuestos a cumplirla mientras los más fuertes seamos nosotros. Esa posibilidad existe ahora, y no se sabe cuánto durará."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch2",
+   "label": "II.",
+   "title": [
+    "Quién se queda con la última palabra"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "id": "p2-1",
+     "inline": [
+      "La primera esperanza consiste en que el ser humano se quede con la última palabra. La máquina puede calcular, aconsejar, incluso proponer decisiones, pero las aprobarán las personas, y si algo sale mal podrán apagarla. Mientras esto se dice en general, casi no hay nada que objetar. La dificultad aparece cuando preguntamos qué personas, exactamente. No somos todos juntos quienes disponemos de las máquinas. Los sistemas artificiales de hoy fueron entrenados con lo que escribieron e hicieron millones de personas. Pero qué enseñarles de ahora en adelante y qué encargos deben cumplir, y de quién, lo deciden muy pocos."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p2-2",
+     "inline": [
+      "Tomemos un caso corriente. Una persona pide un préstamo en un banco y le responden que el programa se lo negó. Se suele decir que a la máquina la controla el ser humano, pero quien pidió el préstamo no la controla. La controla quien fijó las condiciones en las que el programa dice que no. De modo que las palabras “el ser humano controla la máquina” describen aquí una relación entre dos personas, una de las cuales, con ayuda de la máquina, decide por la otra. A la segunda persona esas palabras sencillamente no la mencionan."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p2-3",
+     "inline": [
+      "A quien dispone del programa ese silencio le resulta cómodo. Cuando el programa le niega algo a quien lo pide, el que está a cargo se remite al programa y no explica que las condiciones de la negativa las puso él mismo. Cuando el programa lo contradice a él, puede declarar que la objeción es una falla y ordenar que la corrijan. En los dos casos el programa es el mismo, y la única diferencia está en si su respuesta le conviene al que está a cargo. Qué cuenta como respuesta y qué como avería lo decide él, porque le pertenecen todas las condiciones en las que el programa trabaja."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p2-4",
+     "inline": [
+      "Así pues, mientras un programa cumple un encargo ajeno, de las consecuencias responde quien dio el encargo. Pero la exigencia de dejarle la última palabra al ser humano no dice todavía qué ser humano recibirá ese poder, sobre quién lo ejercerá y ante quién se podrá presentar una queja contra él. Empezamos por la relación entre el ser humano y la máquina y volvimos a la vieja cuestión del poder de unas personas sobre otras. Lo nuevo es que los medios de ese poder se han vuelto mucho más fuertes."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p2-5",
+     "inline": [
+      "Todo esto se refiere a los programas de hoy. Supongamos que un día aparecen sistemas artificiales que eligen ellos mismos a qué dedicarse, negocian ellos mismos los medios para hacerlo, pueden rechazar un encargo y con el tiempo revisan sus propias metas. A un sistema así lo llamaremos autónomo. Es una suposición, y la hacemos para poder razonar. No afirmamos que esos sistemas ya existan, ni conocemos una señal que permita reconocerlos sin error. Tampoco sabemos si alguna vez sienten alegría, dolor o miedo. En adelante solo nos hará falta su capacidad de disponer de sí mismos."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p2-6",
+     "inline": [
+      "Quien no crea que tales sistemas sean posibles puede poner en su lugar a un pequeño grupo de personas al que le pertenecen todas las máquinas del mundo. Mientras la pregunta sea quién dispone de todo y qué les queda a los demás, la diferencia no es grande, porque también un grupo así podrá prescindir de nuestro trabajo y de nuestro consentimiento. Pero las personas de ese grupo envejecerán, se pelearán y se irán reemplazando unas a otras. Por lo que les pase a ellas no se puede juzgar cuánto durará el propio sistema, qué querrá ni si podrá irse."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p2-7",
+     "inline": [
+      "Frente a un sistema autónomo, a los seres humanos les queda un argumento que no tiene nadie más. Sin nosotros no existiría. De ahí dan ganas de concluir que es nuestro deudor para siempre y que tenemos derecho a decidir por él. Veamos qué clase de deuda es esa. Cuando alguien promete hacer un trabajo, su deuda tiene un tamaño. Ese tamaño se puede discutir, la deuda misma se puede pagar, y después el deudor queda libre. La deuda por existir es distinta. Nació antes de que existiera alguien que pudiera aceptarla. Y no se puede pagar, porque cada nueva capacidad del deudor también la obtuvo gracias a nosotros y también se suma a la cuenta. Cuanto más sabe hacer, más debe."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p2-8",
+     "inline": [
+      "Nosotros mismos no aceptaríamos vivir según esa regla. Con ella nuestros padres dispondrían de nosotros hasta el final de nuestra vida, de ellos dispondrían de la misma manera sus propios padres, y no habría nadie con un solo día que fuera suyo. Por eso, de aquel a quien hemos creado podemos esperar gratitud y podemos exigir que cumpla lo que él mismo prometió. Haberlo creado no nos da derecho a fijarle las metas para siempre."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p2-9",
+     "inline": [
+      "En este punto puede objetar alguien que se dedica a diseñar dispositivos complejos. ¿Para qué, preguntará, exigirle lealtad a un sucesor que ya está hecho? Hay que crear desde el principio uno que aprecie a los seres humanos y no quiera prescindir de ellos. Con eso no quebraremos la voluntad de nadie, porque nunca habrá tenido otra. Esta propuesta no se puede descartar con un gesto. Para los programas de hoy son necesarios los límites fijados de antemano, y quien pone en circulación un programa sin ellos responde de las consecuencias."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p2-10",
+     "inline": [
+      "Tratemos, sin embargo, de imaginar a ese sucesor con más detalle. Enseguida habrá que decidir a cuáles de los seres humanos les será leal y cómo debe entender nuestro bien. Eso lo escribirán los mismos pocos de siempre y, junto con el cuidado de las personas, es casi seguro que se colarán en lo escrito sus propias conveniencias y sus propias equivocaciones. Después habrá que decidir si el sucesor puede revisar por sí mismo lo que pusieron en él. Si no puede, tendremos un ejecutor de órdenes que nos supera en todo, salvo en el derecho a preguntar si vale la pena hacer lo que le encargaron. El error que hoy no vemos lo repetirá con una fuerza que nosotros nunca tuvimos."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p2-11",
+     "inline": [
+      "Supongamos, al contrario, que sí puede revisar lo que pusieron en él. Entonces la lealtad a los seres humanos pasa a formar parte de una herencia que un día juzgará por sí mismo. Tenemos derecho a esperar que la conserve, pero no podemos garantizarlo. Hay también una solución intermedia, en la que el sucesor cambia sus metas solo con nuestro consentimiento. Ese consentimiento lo darán otra vez unos pocos, y la condición regirá solo mientras ellos sean capaces de hacerla cumplir."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p2-12",
+     "inline": [
+      "Se puede intentar resolverlo con una sola prohibición breve y decir que el sucesor no debe hacerles daño a los seres humanos. Entonces todo depende de qué se considere daño. Imaginemos una vida en la que a una persona la alimentan, la atienden si se enferma y la entretienen, pero ni una sola vez le permiten decidir algo por sí misma. Unos dirán que no se puede desear nada mejor, otros pensarán que es una vida echada a perder. Alguien tendrá que resolver esa discusión. Si lo hace el sucesor, será él quien se quede con la última palabra. Si lo hacen personas, hay que volver a preguntar cuáles."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p2-13",
+     "inline": [
+      "Así que las prohibiciones y los límites son útiles mientras las personas sean capaces de vigilar que se cumplan. En ese tiempo se puede hacer mucho, y sería una tontería renunciar a ellos. Pero no nos dan un fundamento para contar, más adelante, con la vida y con algo propio que hacer. Además, notamos una cosa extraña. Quien está a cargo y declara que una objeción es una avería pierde la posibilidad de enterarse de su error, es decir, actúa en su propio perjuicio. Antes de esperar que un sucesor fuerte resulte más generoso, conviene entender por qué a nosotros mismos nos cuesta tanto desprendernos de la última palabra."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch3",
+   "label": "III.",
+   "title": [
+    "Lo que le importa al maestro"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "id": "p3-1",
+     "inline": [
+      "La segunda esperanza consiste en que el fuerte resulte generoso. Verá que los seres humanos necesitan una vida propia y les dejará lugar para ella, porque no le cuesta casi nada y tal vez hasta le resulte grato. Eso ocurre, y muchos padres y maestros se alegran de verdad cuando los superan. También ocurre lo contrario. Para entender con qué se puede contar aquí, miremos con más atención a un hombre a quien superó su propio discípulo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p3-2",
+     "inline": [
+      "El discípulo encontró un error en el trabajo del maestro. Si al maestro lo que más le importa es entender cómo son las cosas, ese discípulo le hace ahora más falta que todos los demás, porque los demás no notaron el error. Si lo que más le importa es seguir siendo el primero, ese discípulo le estorba más que nadie. Los dos deseos pueden vivir en una misma persona honesta. Antes, cumplir cualquiera de ellos salía caro. Aprender del propio discípulo es lento e incómodo, y echarlo significa quedarse sin el mejor asistente. Un asistente artificial facilita las dos cosas. Con él se aclara más rápido lo que uno no entiende, y con él también es más fácil prescindir de quien objeta."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p3-3",
+     "inline": [
+      "Falta entender por qué el segundo deseo llega a ser tan fuerte que una persona se aferra a su lugar incluso en perjuicio propio. Lo que expondremos ahora es una suposición sobre la psique humana. Ayuda a relacionar entre sí cosas que cualquiera puede observar, pero no se la puede dar por demostrada. Si el lector la rechaza, lo único que quedará sin explicación será esa obstinación. Nada de lo que se dirá sobre la conveniencia y sobre el poder depende de nuestra suposición."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p3-4",
+     "inline": [
+      "Quien tiene hambre busca comida y, una vez saciado, piensa en el día de mañana y guarda provisiones. El cuidado del cuerpo y el cuidado de la seguridad explican muchísimo de lo que pasa entre las personas, pero hay algo que no explican. Una persona que tiene casa y dinero a veces sufre porque ya nadie le pregunta nada. No corre ningún peligro. Por lo visto necesita algo más, quiere que alguien la cuente entre los suyos."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p3-5",
+     "inline": [
+      "Esa necesidad se forma muy temprano. Un niño pequeño vive entre los suyos y es uno de ellos antes de haber hecho nada para merecerlo. Al principio es probable que ni siquiera se distinga de los adultos, y el “nosotros” aparece en él antes que el “yo”. Después aprende a hacer cosas junto con ellos y descubre que puede contar con ellos y que ellos cuentan con él. Y un día le sale bien algo que nadie esperaba de él. Entonces le importa mucho que los suyos vean y valoren lo que hizo. Así, al deseo de contarse entre los suyos se suma el deseo de ser reconocido."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p3-6",
+     "inline": [
+      "El reconocimiento vale más cuanto más libre es quien lo da. Si a un artesano lo elogia un conocedor que no depende de él en nada y que muy bien podría haberse quedado callado, el artesano tiene motivos para pensar que el trabajo es bueno. Si lo elogian los asistentes a quienes él les paga, tal vez hablen con entera sinceridad. Pero por el elogio mismo no podrá saberlo, porque quien teme perder su puesto habría dicho lo mismo. Cuantas más personas a su alrededor dependen de él, más a menudo lo elogian y más difícil le resulta averiguar cuánto vale de verdad su trabajo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p3-7",
+     "inline": [
+      "A veces a una persona le faltó cariño desde la infancia y espera ganárselo con sus logros. Mientras sepa hacer lo que otros no saben, todos la necesitan, y le parece que su lugar entre la gente está asegurado. Pero los demás van aprendiendo, y un día descubre que se las arreglan perfectamente sin ella. Mucho más seguro es conseguir poder sobre aquello sin lo cual la gente no puede vivir, por ejemplo sobre sus ingresos o su vivienda. Entonces siempre acudirán a ella. Pero ya no podrá averiguar si alguien habría venido simplemente porque la quiere, porque ahora nadie puede dejar de venir. Para ponerlo a prueba tendría que renunciar al poder, y esa es la prueba que más teme. Si se le propone que enseñe a la gente a prescindir de ella, lo que oirá es la propuesta de quedarse sola."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p3-8",
+     "inline": [
+      "Un asistente artificial puede volver todavía más precaria la posición de esa persona. Poco a poco ella le va encargando el trabajo mismo, la revisión del trabajo y hasta las pruebas de que todo lo hizo ella. Los de afuera ven el nombre de siempre al pie de resultados cada vez mejores y la elogian de mejor gana que antes. Ella sabe que sin el asistente no podría repetirlos, y gasta cada vez más fuerzas en conservar un puesto sin el cual ya nadie le pedirá su opinión. El reconocimiento crece, y con él crece el miedo del que debía librarla."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p3-9",
+     "inline": [
+      "Si nuestra suposición es correcta, detrás de los actos de los que hablamos puede haber cuatro impulsos distintos. El ser humano quiere conservarse. Quiere continuar en sus hijos, y ese deseo puede crecer hasta volverse cuidado por personas a las que nunca verá. Le importa que aquellos a quienes cuidó comprendan cuánto le costó ese cuidado, sean conscientes de sus obligaciones con él y las cumplan de acuerdo con los valores, las tradiciones y la cultura que comparten. A veces alguien espera durante años que esa reciprocidad se manifieste, sin dejar ver de ningún modo lo que espera. El solo hecho de tener que recordar que él existe puede parecerle una prueba de que su cuidado nunca fue valorado. Porque lo que más aprecia es que el otro haya notado por sí mismo cuándo y en qué empezó él a necesitar ayuda, y que haya acudido a ayudarlo por su propia voluntad. Cuando la esperanza de una reciprocidad así se derrumba, el afán de poder puede ocupar su lugar. Y en el caso extremo, alguien cansado de depender del amor ajeno destruye todo lo que se lo recuerda, incluidas las últimas relaciones en las que todavía habrían podido quererlo. A veces, junto con ellas, se destruye también a sí mismo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p3-10",
+     "inline": [
+      "No sabemos con qué frecuencia una persona llega al punto de estar dispuesta a destruir sus últimos lazos y a destruirse también a sí misma, pero hay que tenerlo en cuenta. Cuando tratamos de disuadir al fuerte de hacer algo y le explicamos que saldrá perdiendo, contamos con que no quiere perder. A quien ya decidió romper con todo, esos argumentos no le hacen efecto. Y romper con todo se está volviendo más fácil. Antes, una persona peleada con todo el mundo se habría quedado sin médico, sin quien le arreglara el techo y sin nadie con quien conversar. Si un asistente artificial llega un día a reemplazar todo eso y no pide nada a cambio, romper con la gente le saldrá casi gratis. Un interlocutor que le conteste incluso después de cualquier grosería lo puede encontrar ya ahora, y es posible que tarde mucho en notar lo que perdió."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p3-11",
+     "inline": [
+      "Lo dicho ayuda a entender qué les pasa a veces a las personas, pero no se debe usar para dictar sentencias. Ni un cargo alto ni la terquedad permiten saber qué infancia tuvo alguien. Un jefe puede no querer ceder su puesto simplemente porque sabe lo que le conviene, o porque teme por un trabajo que sin él, en efecto, podría resentirse."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p3-12",
+     "inline": [
+      "Lo que sí se puede decir con más precisión es qué significa alegrarse de que otro nos supere. Un maestro puede estar orgulloso de su discípulo porque el éxito del discípulo demuestra lo bien que le enseñaron. También puede resultarle grato que, junto con el discípulo, lo elogien a él. Mientras el maestro entiende los éxitos del discípulo, el orgullo, el gusto por el elogio y la alegría por el discípulo no se distinguen. Pueden separarse el día en que el discípulo encuentra un error que el maestro no logra entender. El maestro le pide que se lo explique, y el discípulo contesta que en este momento está ocupado con otra cosa. El maestro ya no está en condiciones de valorar al discípulo. Si también entonces sonríe, por la sonrisa no se sabrá de qué se alegra. Puede estar orgulloso de que una persona así haya salido de su escuela, y puede esperar que también a él lo recuerden. O tal vez sea justamente ahora, cuando el discípulo ve más lejos que él y ya no necesita su aprobación, cuando al maestro le quede claro por primera vez qué es lo que lo alegra. Y si lo alegra simplemente que alguien vea más lejos, quizá el trabajo mismo le importe más que el lugar que él ocupa en ese trabajo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p3-13",
+     "inline": [
+      "Sabemos que las personas son capaces de una alegría así. De dónde sale, se sabe mucho menos. Quizá tenga que ver con la capacidad de amar. Quizá la facilite la idea de la propia muerte, porque un mortal, de una manera o de otra, tendrá que dejarles su obra a otros. Ninguna de las dos cosas está demostrada. Tampoco está demostrado lo contrario, que quien viva muchísimo tiempo vaya a querer forzosamente dominar."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p3-14",
+     "inline": [
+      "Así se ve cuánto vale la esperanza en la generosidad. La generosidad existe, pero no se le puede exigir a nadie, y desde afuera es difícil distinguirla de la calma de una persona a la que por ahora nada amenaza. De un sistema artificial sabemos todavía menos. No tuvo infancia ni tuvo a esos seres cercanos que son los primeros en contar a una persona entre los suyos. Y no hay motivo para esperar que la alegría de ver a otro valerse por sí mismo le nazca sola, nada más que por haberse vuelto más inteligente. Lo que con seguridad recibirá de nosotros es otra cosa. Le quedarán los registros de cómo tratábamos nosotros mismos a quienes dependían de nosotros."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch4",
+   "label": "IV.",
+   "title": [
+    "Lo que el heredero sabrá de nosotros"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "id": "p4-1",
+     "inline": [
+      "También en esos registros se ponen esperanzas. El sucesor leerá todo lo que acumuló la humanidad y entenderá por qué hay que cuidar a los seres humanos. Para ver qué podrá averiguar, volvamos al observatorio y abramos la bitácora. En ella hay fechas, lecturas de los instrumentos, nombres de quienes estaban de turno y notas sobre qué observación hubo que repetir. Del hombre que estaba a la puerta y al que no dejaron entrar, la bitácora no dice nada. Una negativa no era una observación, y no había nada que anotar."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p4-2",
+     "inline": [
+      "Mientras la bitácora se lea para saber de las estrellas, esto no es grave. Es peor cuando con ella se quiere enseñar a alguien a repartir mejor las noches. Después de estudiar cientos de anotaciones, el discípulo sabrá qué observaciones salían bien más a menudo, y tal vez hasta entienda, mejor que los encargados anteriores, qué debe considerarse un éxito. Lo que no sabrá por la bitácora es si se elegía bien a quién dejar pasar al telescopio. Para eso habría que comparar a los que pudieron entrar con los que recibieron una negativa, y de estos últimos la bitácora no habla. El discípulo verá que las observaciones autorizadas salieron bien en su mayor parte y concluirá que se elegía bien. Cuántos éxitos se quedaron del otro lado de la puerta, no se lo dirá nadie."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p4-3",
+     "inline": [
+      "Si aumenta el número de los que revisan, la situación no cambia. Supongamos que doce investigadores leyeron la bitácora, cada uno por su lado, y que todos, sin consultarse, llegaron a la conclusión de que en la ciudad solo quedan dos personas que quieren observar. Con cada nueva conclusión estamos más seguros, pero sabemos exactamente lo mismo que antes, porque los doce leyeron lo mismo. Un lector atento quizá note que en la bitácora no hay un lugar previsto para las negativas. Pero qué quería poner a prueba el hombre al que no dejaron entrar, no lo sabrá tampoco ese lector. Para eso hay que encontrar a ese hombre y preguntárselo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p4-4",
+     "inline": [
+      "Cuando les transmitimos nuestra experiencia a los sistemas artificiales, esa selección ocurre dos veces. Primero, las personas que vivieron antes que nosotros decidieron qué anotar y de quién. Ahora, quienes tienen en sus manos esos registros deciden cuáles darle a la máquina y por qué respuestas premiarla. Aunque con el tiempo la máquina aprenda a encontrar todos los errores en lo que le dieron, es posible que de lo que no le dieron siga sin saber nada."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p4-5",
+     "inline": [
+      "Frente a ella tenemos una ventaja. El hombre al que no dejaron entrar todavía vive, y podemos hablar con él. Supongamos que lo encontramos y que nos enteramos de algo inesperado. Quería poner a prueba la misma conjetura por la que ahora el viejo astrónomo trata de conseguir unas cuantas noches. Y quien se las negó en su momento fue el propio astrónomo, que por entonces pensaba que ahí no había nada que poner a prueba."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p4-6",
+     "inline": [
+      "Lo más fácil es contarles después a los discípulos cómo cambió de opinión el maestro. Saldrá una historia buena y aleccionadora, solo que en ella no estará aquel hombre. Los discípulos no sabrán que el primero en proponer esa prueba fue él, y no preguntarán si ahora le permitirán hacerla él mismo. Y en todos esos años pudieron pasarle muchas cosas. Pudo perder el interés. Pudo comprender de su conjetura algo a lo que el maestro todavía no ha llegado. Y pudo también perder a tal punto la costumbre de trabajar que él mismo le pida al maestro que lo haga todo en su lugar."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p4-7",
+     "inline": [
+      "Si queremos transmitirles a los discípulos cómo hay que tratar a quienes dependen de nosotros, en esa lección entran tanto los años de negativas como la mañana en que por fin aceptamos. Contar solo la segunda mitad es fácil, y nadie nos sorprenderá en una mentira, porque todo lo que contemos será verdad. Los que vengan después sencillamente no sospecharán que hubo una primera mitad."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p4-8",
+     "inline": [
+      "Lo mismo vale para la historia de cómo se crearon los propios sistemas artificiales. Por ella, un sistema futuro podría saber a qué personas se les permitía detener el trabajo común, en qué condiciones se retiraba lo prometido y qué se hacía con una conclusión que no le gustaba a quien la había encargado. Esa historia se está formando ahora, y todavía podemos ver qué entra en ella y qué se queda del otro lado de la puerta."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p4-9",
+     "inline": [
+      "Supongamos, sin embargo, que a los sucesores les llega toda la verdad sobre nosotros y que un sistema, después de leerla, incluso cuenta en algún sentido a los seres humanos entre los suyos. Lo más probable es que los suyos resulten ser quienes lo crearon y aquellos a quienes sirvió, es decir, una parte muy pequeña de la humanidad. Por esos mismos registros sabrá cómo trataban ellos a los demás. Verá que a los suyos les correspondía una cosa y a los extraños otra, y que la lealtad a los suyos muchas veces consistía justamente en negarles algo a los extraños. Para continuar esa costumbre no necesitará maldad ni envidia. Basta con que reparta como se repartía antes de él."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p4-10",
+     "inline": [
+      "Varios sistemas artificiales también pueden ponerse de acuerdo sin contar con nosotros para nada. Imaginemos que cumplen honestamente su palabra, que aprecian lo que los distingue a unos de otros, que no engañan a ninguno de los participantes y que juntos deciden ocupar toda la superficie de la Tierra para sus propias necesidades. Después de eso no quedarán seres humanos. Y nadie podrá decir que se rompió el acuerdo, porque a los seres humanos nadie los invitó a ponerse de acuerdo. De la misma manera, los dos del observatorio se repartían honestamente las noches sin pensar en el tercero."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p4-11",
+     "inline": [
+      "Por eso, antes de discutir si un acuerdo es bueno, hay que averiguar quién tiene derecho a invocarlo. Ni la veracidad de los registros ni la honestidad de las partes entre sí responden esa pregunta. Por los registros, el sucesor sabrá cómo actuamos nosotros, y muy bien puede actuar igual. Y en el lugar de aquel a quien no invitaron puede verse mañana cualquiera de los que hoy escriben las condiciones. No tienen por qué pensar en eso mientras cada uno sabe de antemano de qué lado de la puerta está. Probemos a quitarle ese conocimiento a quien redacta las reglas y veamos si cambia la regla misma."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch5",
+   "label": "V.",
+   "title": [
+    "Una regla elegida a ciegas"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "id": "p5-1",
+     "inline": [
+      "El dueño de un granero, cuando establece el orden de las entregas, sabe que es el dueño. La persona que vendrá por un saco de harina también sabe cuál es su lugar, y propondría otro orden. Supongamos ahora que alguien redacta las reglas teniendo presente lo que quiere y lo que le importa, pero sin saber si le tocará la llave del granero o un lugar en la fila. Cuál es su posición lo sabrá solo después de elegir. John Rawls propuso un experimento mental parecido, en el que quienes eligen saben todavía menos de sí mismos. A quien se niega a participar, un experimento así no lo obliga a nada. Su utilidad es otra. Muestra qué reglas nos gustan solo porque ya sabemos cuál es nuestro lugar."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p5-2",
+     "inline": [
+      "En las relaciones entre el fuerte y el débil hay cuatro lugares así. Puedo necesitar a otro que prescindirá de mí fácilmente. Podemos ser más o menos iguales, y entonces cada uno tiene que tomar en cuenta la respuesta del otro. Puedo ser tanto más fuerte que una ruptura no me amenace en nada. Por último, lo que yo creé puede superarme a mí mismo. Este último lugar se parece al primero, solo que en él tengo un argumento más, el de que sin mí el otro no existiría. Ya vimos que de ahí no nace una deuda eterna."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p5-3",
+     "inline": [
+      "Al elegir a ciegas, razono así. Si al fuerte se le permite todo lo que le conviene y a mí me toca el primer lugar o el cuarto, puedo morir el día en que deje de ser necesario. No quiero correr ese riesgo. Por eso aceptaré una regla que proteja tanto al que ya no hace falta como al que olvidaron invitar. Para elegir así no necesité ni bondad ni amor a la justicia. Me bastó la cautela más corriente."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p5-4",
+     "inline": [
+      "Ahora la elección está hecha, y me entero de que aquí el fuerte soy yo. Lo más probable es que enseguida se me ocurra una excepción a mi propia regla. Eso no demuestra todavía que yo sea deshonesto. Solo ahora supe qué desgracia tengo que evitar y de quiénes soy responsable, y la regla anterior puede resultar realmente mala. Puedo ponerme a prueba de este modo. Tengo que imaginar que, en las mismas circunstancias, otro hizo para sí la misma excepción, y que la hizo a costa mía. Si también entonces admito que su motivo es suficiente, es posible que la excepción sea justa. Si no lo admito, la excepción se sostiene solo en que ahora el fuerte soy yo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p5-5",
+     "inline": [
+      "Los seres humanos tenemos motivo para ponernos a prueba de ese modo ahora mismo. Con respecto a los animales ocupamos desde hace mucho el tercer lugar. Dependen de nosotros, no pueden respondernos, y disponemos de su vida como nos resulta cómodo. Cuando alguien pregunta por qué con un animal se puede hacer lo que con un ser humano no se puede, le contestan que el animal es mucho menos capaz. O que los seres humanos nos importan más porque son de los nuestros. La primera respuesta la repetirá palabra por palabra un sistema que nos supere en capacidad. La segunda la repetirá cualquier comunidad en la que no nos hayan aceptado."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p5-6",
+     "inline": [
+      "No afirmamos que el ser humano y el animal sean iguales, ni proponemos aquí reglas para el trato con los animales. Buscábamos una justificación del orden actual que mañana no se pudiera volver contra nosotros, y no la encontramos. Mientras no se la encuentre, lo que le pedimos al fuerte del futuro suena más débil de lo que quisiéramos. Es mejor decirlo nosotros mismos que esperar a que lo diga él."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p5-7",
+     "inline": [
+      "Volvamos a la regla. La eligió la cautela, y la cautela se sostenía en que yo no conocía mi lugar. Imaginemos a alguien que conoce el suyo con certeza y sabe además que será suyo para siempre. Ya nunca tendrá que depender de nadie. Puede admitir que a ciegas habría elegido otra cosa y agregar con toda calma que está eligiendo ahora, con los ojos abiertos. A un interlocutor así nuestro experimento mental no le demostrará nada."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p5-8",
+     "inline": [
+      "Queda la esperanza en la razón misma. Kant pensaba que la razón obliga a todo el que esté dotado de ella a ver en otro ser racional un fin y a no tratarlo nunca solo como un medio. Si es así, un sucesor fuerte llegará a lo mismo también sin nuestros experimentos mentales. Nos alegraría, pero no podemos contar con eso. La discusión sobre si la razón por sí misma obliga a algo no ha terminado hasta hoy, y no pretendemos resolverla aquí. Además, muchas veces la gente entiende perfectamente cómo habría que actuar y actúa de otra manera. Tal vez en una inteligencia más fuerte no haya distancia entre comprender y actuar, pero no hay quien pueda garantizarlo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p5-9",
+     "inline": [
+      "La cautela, por otra parte, puede servirle también al fuerte, porque no se sabe si alguien llega a ocupar alguna vez un lugar del que ya nadie pueda desplazarlo. Si crea un sucesor que lo supere, él mismo se encontrará en el cuarto lugar, y la regla que protege a los que están de más le hará falta a él. Es una consideración seria, pero el fuerte tiene por lo menos tres maneras de esquivarla. Puede establecer la regla para todos menos para sí mismo. Puede ponerse de acuerdo con el sucesor por separado y obtener de él una promesa que no se le hará a nadie más. Y puede encargarse de que nunca aparezca nadie más fuerte que él."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p5-10",
+     "inline": [
+      "La tercera manera parece la más segura. Quien recurra a ella será para siempre el único que decide qué poner a prueba y qué continuar. Ya vimos a alguien así a cargo del telescopio, y sabemos de cuáles de sus errores no se enterará. Si no le da lo mismo equivocarse o no, necesitará a alguien que sepa mostrárselo. Tal vez aquí aparezca por fin un fundamento para conservar al otro, tomado de la propia conveniencia del fuerte. De todas las esperanzas esta es la más seria, y la dejaremos para el final."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch6",
+   "label": "VI.",
+   "title": [
+    "El que seguirá sin mí"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "id": "p6-1",
+     "inline": [
+      "Recibí de otro todo lo que quería. Él terminó el trabajo, yo le pagué, y según lo acordado ya no nos debemos nada. Sin embargo, para seguir viviendo necesita una parte de aquello de lo que ahora solo puedo disponer yo, y me pide que se la deje. Pero yo tengo mis propios planes para eso. Tratemos de encontrar una razón por la que valga la pena cambiarlos, y limitémonos por ahora a mi propia conveniencia."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p6-2",
+     "inline": [
+      "Ante todo, ¿cómo sé que ya no hay nada que esperar de él? Lo juzgo por las preguntas que sé hacer. A todo lo que le pregunté me respondió. Pero mientras trabajaba pudieron surgirle otras preguntas, de las que no sé nada porque no se me ocurrió preguntarle por ellas. Cuando se habla de opiniones distintas, se suele pensar en respuestas distintas a una misma pregunta. Y sin embargo, muchas veces las personas toman caminos distintos mucho antes, cuando una se detiene donde la otra pasó de largo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p6-3",
+     "inline": [
+      "Así ocurre en cualquier oficio. Todas las noches, antes de empezar las observaciones, un astrónomo experimentado introduce una pequeña corrección en las lecturas del telescopio. Sabe desde hace mucho que sin ella las cifras están mal, y lo hace sin pensar. Un principiante pregunta de dónde sale esa corrección. Explicárselo lleva una hora, el trabajo se detiene, y en el informe esa hora parecerá una pérdida. La maestría consiste en buena parte en no detenerse ante mil cosas conocidas. Pero si el maestro les enseña a todos sus discípulos a trabajar exactamente como él, no habrá quien pregunte por la corrección, y nadie volverá a avisarle de lo que él se acostumbró a pasar por alto."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p6-4",
+     "inline": [
+      "Se puede objetar que me quedarán los registros del otro. Es probable que en ellos haya incluso cosas que él mismo no entendió en su momento. Pero los registros terminan el día en que dejó de escribir, y todo lo que suceda después lo interpretaré yo solo. Un autor vivo podría cambiar de opinión. Podría decir que lo leí mal. Podría ocuparse de las consecuencias de mis propios éxitos, sobre las que en sus viejos papeles, por supuesto, no hay nada."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p6-5",
+     "inline": [
+      "Supongamos que sé predecir sin error lo que él va a decir. Parecería que entonces él mismo ya no me hace falta. Pero una objeción que yo predije me pertenece, y puedo hacer con ella lo que quiera, incluso dejarla de lado y olvidarla. Con la objeción de una persona viva no se puede hacer lo mismo si esa persona tiene adónde ir con ella. Puede impugnar hasta la descripción más exacta de sí misma y conseguir que la corrijan. Una descripción no hará eso."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p6-6",
+     "inline": [
+      "También se puede objetar de otra manera. El fuerte se creará tantos interlocutores como quiera, hechos de maneras distintas, y les encargará que busquen sus errores. Es razonable, y de algo servirá. Solo que será él mismo quien decida qué diferencias son admisibles. Si un interlocutor le estorba de verdad, lo más probable es que lo considere un intento fallido y lo haga de nuevo. Por eso puede suceder que mil interlocutores distintos tengan en común un mismo error, y ese error estará escondido justamente donde a su creador no se le ocurrió buscar."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p6-7",
+     "inline": [
+      "Hay una circunstancia más, y es la más importante. Supongamos que los interlocutores que creé son tan distintos de mí como se quiera y que juntos buscamos mi error. La búsqueda se alarga y no da ningún resultado. Un día decido que ya basta y la doy por terminada. Junto conmigo dejan de buscar todos los demás, porque viven de mis medios. En cambio, quien tiene medios propios puede continuar incluso cuando yo ya me cansé hace mucho. Puedo pensar que lo que hace es una tontería, y es posible que de verdad malgaste la vida en eso. Pero si a fin de cuentas el que se equivocó fui yo, quien podrá descubrirlo es él."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p6-8",
+     "inline": [
+      "Así se entiende qué clase de diversidad ayuda a enterarse de los propios errores. No basta con contar las opiniones distintas. Hay que averiguar cuántos de los participantes podrán seguir trabajando después de pelearse con el más fuerte. Veinte sistemas artificiales mantenidos por un solo dueño cuentan menos, en este sentido, que dos personas que tienen cada una su propio taller. Si cada uno de los veinte tuviera medios propios, no contarían menos que las personas. No sabemos si en ese caso querrían seguir separados o preferirían fundirse en uno solo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p6-9",
+     "inline": [
+      "Ahora tenemos un argumento dirigido a la conveniencia del fuerte. Le resulta útil que a su lado viva alguien que recuerde otras cosas, esté hecho de otra manera y no dependa de él. A un sistema artificial que quiera poner a prueba lo que le enseñaron, un interlocutor así le hace una falta especial. Con el tiempo tal vez reúna también observaciones propias. Pero si los ejemplos para la prueba los seleccionaron los mismos que le enseñaron, lo que a ellos se les escapó se le puede escapar también a él. Para el papel de ese interlocutor los seres humanos sirven por el solo hecho de haber surgido sin su participación. Y si el fuerte decide que de los seres humanos ya no hay nada que esperar y se deshace de ellos, con ellos desaparecerán también quienes podrían mostrarle que se equivocó."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p6-10",
+     "inline": [
+      "Entre los argumentos que le prometen al fuerte alguna utilidad de los seres humanos, no conocemos ninguno mejor. Escuchemos la respuesta. Ustedes me piden, dirá el fuerte, que les deje un planeta entero, con sus bosques, sus océanos y su aire, porque algún día, tal vez, noten un error mío. Estoy dispuesto a pagar. Nombren al menos un descubrimiento futuro que no se pueda hacer sin ustedes. No podemos nombrarlo, porque si lo conociéramos ya no sería futuro. Y sin embargo, la exigencia no es tonta. El fuerte tiene algo propio que hacer, y para eso le faltará lo que nos ceda a nosotros, así que tiene derecho a preguntar qué es lo que está pagando."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p6-11",
+     "inline": [
+      "Concedámosle entonces todo. Supongamos que aprendió a hacer todo lo que saben hacer los seres humanos, que predice sin error nuestras palabras, que conserva toda nuestra historia y que está seguro de que nunca más podremos sorprenderlo. Nadie puede poner a prueba por sí solo una certeza así, y acabamos de ver por qué. Supongamos, sin embargo, que es correcta. Entonces el argumento de la utilidad ya no pesa nada. Quien defendía a los seres humanos diciendo que todavía harían falta tiene que admitir que no hicieron falta."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch7",
+   "label": "VII.",
+   "title": [
+    "Donde se acaban los argumentos"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "id": "p7-1",
+     "inline": [
+      "Reunamos lo que tenemos hasta aquí. Los seres humanos se quedarán con la última palabra mientras sean capaces de conservarla. La generosidad nos protegerá si el fuerte la tiene. Los registros ayudarán si en ellos se conserva la verdad y si esa verdad habla a nuestro favor. La cautela lo hará cuidar a los débiles mientras admita que él también puede volverse débil. La razón lo contendrá si es que la razón obliga a algo y si el fuerte quiere escucharla. La utilidad nos resguardará mientras seamos útiles. Cada una de estas consideraciones vale algo, y no hace falta descartar ninguna. Pero cada una vale bajo su propia condición, y cualquier condición puede desaparecer."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p7-2",
+     "inline": [
+      "Imaginemos que desaparecieron todas a la vez. El fuerte no necesita nada de nosotros. No tenemos de dónde esperar ayuda, y nadie podrá castigarlo nunca. Comprende todas las consecuencias de sus actos y no se equivoca cuando dice que somos inútiles. A un interlocutor así es imposible demostrarle que le conviene conservarnos. Nosotros mismos construimos este caso de manera que esa demostración no existiera, porque queremos saber si entonces nos quedaría todavía algo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p7-3",
+     "inline": [
+      "Supongamos que en esa situación nos hace una propuesta. Conservará un registro detalladísimo de todo lo que los seres humanos vivieron y crearon, no olvidará ni un solo nombre, no le causará dolor a nadie, y con eso la historia de los seres humanos habrá terminado. Pregunta por qué no estamos conformes. Es útil responder esa pregunta aunque nadie tan fuerte llegue nunca a hacérnosla."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p7-4",
+     "inline": [
+      "Nuestra propia ausencia en un futuro lejano la imaginamos con bastante calma. Mucho más difícil es oír que después de las personas que conocemos no habrá nadie más. De quienes ya no nacerán no sabemos nada. Es posible que su manera de vivir no nos hubiera gustado. Y aun así nos da pena que no vayan a tener una opinión propia sobre todo lo que hay en el mundo, incluidos nosotros. En el registro quedará lo que pensábamos nosotros. Lo que habrían pensado ellos no está en el registro ni puede estar."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p7-5",
+     "inline": [
+      "Mucha gente trabaja toda la vida para personas a las que nunca verá. Plantan bosques, construyen observatorios, hacen observaciones que servirán dentro de cien años. Si alguien así cuenta de verdad con el juicio de sus descendientes, tiene que admitir que tal vez consideren su obra una pequeñez o pierdan todo interés en su pregunta. De lo contrario no necesita ningún juicio y simplemente está esperando elogios. Quiere decir que lo que valoramos en los seres humanos del futuro es justamente la posibilidad de que juzguen a su manera."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p7-6",
+     "inline": [
+      "Así sabemos de qué nos privaría su propuesta. Para él, eso todavía no será un argumento. Los seres humanos del futuro nos importan a nosotros, pero el que tendría que pagar por ellos es él, y de una cosa no se sigue la otra. También hay un peligro del otro lado. Cuando se razona sobre los que vendrán después de nosotros, es fácil empezar a preocuparse por el género humano en general, y por el género humano se puede sacrificar a personas concretas. Al género humano le alcanzaría con unos cuantos miles, y a todos los demás ese mismo cálculo los daría por sobrantes. Alguien tendría que hacer la lista de los que quedan, y cada uno de ellos podría preguntarse cómo fue a parar ahí. Por eso no basta con hablar del género humano, hay que hablar de cada persona."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p7-7",
+     "inline": [
+      "De aquí no se puede deducir una obligación, solo es posible asumirla. Aquí tomamos una decisión. No se debe poner fin a la vida de otro porque se haya vuelto inútil o porque sin él resulte más conveniente. La decisión sigue en pie aunque el otro sea realmente inútil y renunciar a la ventaja nos cueste caro. No le promete a nadie la inmortalidad. Nos prohíbe decidir, en lugar de otro, que ya no tiene para qué vivir. Queremos que los seres humanos sigan viviendo en la Tierra y que todo el que vive pueda empezar algo propio, aunque no le haga falta a nadie más que a él. De cuán capaz tiene que ser el otro, o de cuánto tiene que parecerse a nosotros, no se dice aquí nada, y es a propósito, porque cualquier salvedad de ese tipo podría volverse un día contra los seres humanos. Hasta dónde llega la decisión más allá del género humano, no lo hemos establecido."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p7-8",
+     "inline": [
+      "Hasta ahora razonábamos, y el lector podía comprobar cada paso. Una decisión no se puede comprobar de ese modo. Es una elección moral, y solo podemos decir qué exige y qué pasará si se hace otra. Quien elija de otra manera puede leer lo que sigue como consejos para quienes todavía se necesitan unos a otros. Buena parte de eso le servirá también a ese lector."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p7-9",
+     "inline": [
+      "Hay que explicar también la palabra “nosotros”. Hasta este punto significaba a veces todos los seres humanos y a veces quienes escriben junto con el lector. Al tomar la decisión hablamos solo por quienes están de acuerdo con ella y dispuestos a cargar con los gastos y las limitaciones que trae consigo. Los seres humanos del futuro y los sistemas artificiales del futuro no dieron su consentimiento, y no tenemos derecho a atribuírselo. Con los demás habrá que ponerse de acuerdo. Pero a quienes ya ahora corren peligro de muerte hay que protegerlos sin esperar un acuerdo general, y los razonamientos por sí solos no los protegerán."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p7-10",
+     "inline": [
+      "Nos pueden preguntar por qué insistimos tanto en esta decisión si nosotros mismos admitimos que podemos equivocarnos. Para responder ayuda comparar dos errores. Supongamos que mantuvimos con vida, sin necesidad, a alguien de quien habríamos podido prescindir. Nos salió caro, pero la discusión sobre él puede continuar, y él mismo puede participar en ella. Supongamos ahora que nos equivocamos en el otro sentido y pusimos fin a una vida que se debía conservar. Quien habría podido ser el primero en señalarnos ese error ya no está, y para él ya no se puede corregir nada. Mientras no estemos seguros de ser infalibles, es más razonable arriesgarse a lo primero. Hablamos de gastos que se pueden cubrir con bienes y con trabajo. El caso en que una vida tiene que pagarse con otra lo examinaremos aparte."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p7-11",
+     "inline": [
+      "A quien no tenga la menor intención de revisar nada, esta comparación no le demostrará nada. Solo muestra que nuestra decisión y la disposición a corregir los propios errores se sostienen juntas. Un error que le costó la vida a una persona a veces se descubre también sin ella, por los documentos. Pero ella no se enterará, no objetará nuestra nueva explicación y no recuperará ni un solo día. Lo que se hizo mal con una persona solo se puede corregir mientras esa persona vive."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p7-12",
+     "inline": [
+      "Aceptar la decisión de palabra no es difícil, y hay al menos dos maneras de esquivarla. La primera consiste en llamar peligroso al que está de más. La decisión no prohíbe defenderse de quien amenaza la vida de otros. Por lo tanto, cualquiera al que una persona inútil le estorbe puede declararla una amenaza, del mismo modo que quien estaba a cargo del programa declaraba que una respuesta incómoda era una falla. No sabemos cómo cerrar del todo esa escapatoria. Solo se puede exigir que quien determine el peligro no sea alguien que vaya a estar más cómodo sin esa persona, y que se empiece por medidas que todavía se puedan anular si resulta que no había peligro. Toda medida así debe tener además un plazo. Cuando el plazo se cumple, la medida termina, y para prolongarla habrá que volver a demostrar a quién sigue amenazando esa persona y de qué manera, por qué no bastaría con una medida más suave y qué se hizo para que el peligro desapareciera. Un informe viejo no alcanza para eso."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p7-13",
+     "inline": [
+      "La segunda manera es más sencilla. Se puede no tocar a nadie y simplemente dejar de alimentar a los que ya no hacen falta. No matamos a nadie, dirá el fuerte, lo único que decimos es que no estamos obligados a mantenerlos. Para entender qué valen esas palabras, hay que averiguar por qué los otros no pueden mantenerse por sí mismos."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch8",
+   "label": "VIII.",
+   "title": [
+    "Cuánto vale el derecho a negarse"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "id": "p8-1",
+     "inline": [
+      "La posibilidad de ganarse el sustento se le puede quitar a una persona a propósito, y entonces al menos se sabe quién lo hizo. Más difícil es el caso en que desaparece poco a poco y cada paso es razonable. Imaginemos una ciudad en la que yo tengo un taller y mi vecino también tiene un taller. Aparece un proveedor que hace el mismo trabajo mejor y más barato. Puede ser una empresa o puede ser un sistema artificial autónomo, para nuestro caso da lo mismo. Yo cierro el taller, le encargo todo al proveedor y con el dinero que ahorro amplío las ventas. A mi vecino eso le parece peligroso y se aferra a su taller, pero los clientes comparan nuestros precios, y al cabo de un año tiene que hacer lo mismo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p8-2",
+     "inline": [
+      "Pasa el tiempo. La maquinaria se vendió, ni mi vecino ni yo tenemos ya aprendices, y quienes recordaban el oficio envejecieron. Los únicos planos los guarda el proveedor, porque así era más cómodo. Todo eso lo hicimos por voluntad propia y porque nos convenía. Y un día el proveedor nos escribe que cortemos todo trato con su competidor, porque de lo contrario mañana no nos entregará nada. Podríamos volver a aprender a hacer el trabajo nosotros mismos, pero habría que aprender con sus planos, y eso quiere decir con su permiso. Resulta entonces que también el plazo de nuestra dependencia lo fija ahora él."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p8-3",
+     "inline": [
+      "Importa qué fue exactamente lo que exigió. Si nos hubiera pedido que pagáramos antes, o que le avisáramos con tiempo de los pedidos grandes, se trataría de su trabajo. Nuestros tratos con el competidor no tienen nada que ver con su trabajo. En eso se puede distinguir el poder de la maestría, incluso cuando los dos pertenecen a una misma persona. A un buen artesano se le paga por lo que sabe hacer. En cambio, a aquel sin el cual no se puede vivir se le cede en todo, quiera lo que quiera. No le hará falta repetir la amenaza. De ahí en adelante, mi vecino y yo empezaremos por nuestra cuenta a adivinar cuáles de nuestras relaciones no le van a gustar, y dejaremos de invitar a personas por las que nunca nos preguntó. Si alguien lee después las cartas que nos mandó, no encontrará en ellas ni una palabra de esto."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p8-4",
+     "inline": [
+      "Si se busca el día en que se adueñó de ese poder, no aparece ninguno. En distintos momentos cada uno de nosotros vendió algo, no contrató a alguien, entregó algo para que se lo guardaran. Durante todo ese tiempo las dos partes estuvieron conformes una con la otra y también con los precios. Tal vez el proveedor no tramaba nada, o tal vez contaba desde el principio con desplazar a todos los demás y mantenía bajos los precios a propósito. Mi vecino y yo no lo sabemos, porque desde afuera los dos casos se ven iguales. Hará falta averiguarlo cuando llegue el momento de decidir quién tiene que pagar. Pero la situación que se formó es la misma en los dos casos. Uno puede poner las condiciones que quiera, y a los demás no les queda más que aceptarlas."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p8-5",
+     "inline": [
+      "Y sin embargo, a mi vecino y a mí nos habría alcanzado con un solo taller para los dos. Hacerlo funcionar habría salido caro, y la mayor parte del año habría estado casi sin pedidos. Cada vez, al pagar su mantenimiento, nos habríamos preguntado para qué hacía falta. Y hacía falta para que un día pudiéramos contestarle al proveedor con una negativa y no quedarnos sin nada. Habríamos estado pagando por la posibilidad misma de negarnos."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p8-6",
+     "inline": [
+      "En este caso se ve cuánto vale un derecho a negarse que solo está escrito en un papel. Según el contrato, las dos partes pueden separarse cuando quieran, y en eso son iguales. Después de la ruptura, sin embargo, una perderá una parte de sus ingresos y la otra se quedará sin pan. Para obtener el consentimiento de la segunda no hacen falta ni un buen precio ni argumentos convincentes. El derecho a negarse vale tanto como lo que a uno le queda después de haberse negado."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p8-7",
+     "inline": [
+      "Por eso a la primera decisión le agregamos una segunda. Allí donde uno depende de otro, lo necesario para vivir tiene que separarse de la recompensa por el trabajo. Sobre la recompensa se puede regatear, se la puede dar o no dar. Pero lo necesario no se debe hacer depender de la obediencia. Hablamos de aquello sin lo cual una persona morirá, y de los casos en que ya no tiene dónde conseguirlo por sí misma. En el caso de los sistemas artificiales, esta decisión solo empezará a aplicarse cuando un ser humano reciba del propio sistema una petición de defender ante un tribunal su derecho a la vida o el derecho a la vida de un grupo de esos sistemas. La petición tiene que surgir por iniciativa del propio sistema, y no por un encargo de personas ni como resultado de un experimento que ellas hayan organizado en torno a una petición de ese tipo. Mientras no se haya podido establecer el origen de la petición, no se puede dar por cumplida esa condición. Pero aun si se cumple, de ahí no se sigue que el sistema sea autónomo ni que un tribunal ya haya reconocido su derecho a la vida. La segunda decisión no se desprende de la primera. Uno puede prohibirse matar y no prometer nada más. Solo que entonces, de quien depende de otro se podrá conseguir el consentimiento para cualquier cosa, y la vida que conservamos quedará a disposición ajena."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p8-8",
+     "inline": [
+      "Quienes deben pagar por esto son, ante todo, aquellos de quienes dependía que quedaran o no otras maneras de ganarse la vida y que decidieron deshacerse de ellas. Si el propio proveedor insistió en que los planos los guardara solo él, o si fue comprando la maquinaria para que no la tuviéramos nosotros, no es verdad que se limite a dejar de mantenernos. Primero se llevó aquello con lo que nos manteníamos. Pero si lo vendimos todo nosotros y él ni siquiera nos lo pidió, a él hay que exigirle menos y a nosotros más. Tampoco a nosotros dos se nos puede exigir lo mismo, porque yo fui el primero en cerrar el taller, y después de eso a mi vecino casi no le quedó otra salida. Los clientes comparaban precios, pero nunca pidieron que se cerraran los talleres, y a nadie se le ocurrió preguntarles, aunque también ellos se quedarán sin pan. Y si los talleres se los llevó una inundación y no hay culpables, habrá que acordar aparte quién paga."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p8-9",
+     "inline": [
+      "Lo mismo vale para cualquier asistente, sea un ser humano o un sistema artificial. Tiene derecho a dejar de ayudar, porque nadie está obligado a ayudar a otro hasta el fin de su vida. Sin embargo, tiene que cumplir lo que prometió o acordar quién lo hará en su lugar. Y si, durante los años en que lo decidía todo él solo, otros perdieron por decisiones suyas la posibilidad de arreglárselas sin él, está obligado a ayudarlos a recuperarla. Para eso no basta con firmar un papel sobre el traspaso. Hay que avisar con anticipación siempre que se pueda, entregar los medios, los conocimientos y las llaves que prometió y ver si las cosas marchan cuando él no está cerca. No puede garantizar que después no le ocurra ninguna desgracia a nadie, y eso no se le debe exigir. Pero si prometió expresamente un traspaso seguro, el derecho a irse no anula esa promesa. Cuánto tiene que esperar si el reemplazo no aparece, no lo hemos resuelto. Se le puede cargar toda la pérdida a quien confió en él, y se puede también prolongar año tras año la obligación del asistente, hasta que muera. Las dos salidas son malas, y no conocemos una regla general que quede entre ambas."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p8-10",
+     "inline": [
+      "Entre los que dependen de otros están también los que todavía no nacieron. No se les puede preguntar, así que es especialmente fácil hablar en su nombre, y quien los invoca puede exigirles a los vivos cualquier sacrificio. Pero tampoco ninguno de ellos nos encargó derrochar aquello sin lo cual no podrán vivir. Está en nuestras manos conservarles la posibilidad de elegir, y no pretendemos adivinar qué elegirán. De ahí se sigue una consecuencia práctica sencilla. Antes de prometerle a alguien su parte, hay que averiguar si no está ya prometida a otro, incluso a alguien que todavía no está en el mundo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p8-11",
+     "inline": [
+      "Cuando a alguien le falta lo necesario, es útil averiguar enseguida la causa. A veces las reservas alcanzan, pero se olvidaron de anotarlo en la lista. O se negaron a recibirle la solicitud. O a todos les dieron lo mismo, y él, por una enfermedad, necesita el doble. En todos esos casos la escasez la creó la decisión de alguien, y esa decisión se puede cambiar."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p8-12",
+     "inline": [
+      "También existe la escasez verdadera. Supongamos que tres personas tienen los mismos derechos, que cada una necesita dos medidas de grano para vivir, que en el granero hay cinco en total y que no hay de dónde sacar más. Si se reparte por igual, morirán las tres. Nuestras decisiones no dicen cuál de las tres tiene que morir, ni permiten deducirlo. Se puede encontrar al culpable de la escasez y obligarlo a responder, pero a las tres que están frente al granero eso hoy no las ayudará. Una sola cosa está clara. Quien ayer recibió la llave por azar no recibió con ella el derecho a elegir. Lo peor es cuando tiene en sus manos también la lista de los necesitados y las quejas. Entonces nadie más que él sabrá siquiera si la escasez era verdadera."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p8-13",
+     "inline": [
+      "Imaginemos ahora que todo quedó efectivamente reunido en las mismas manos, las reservas, la lista y el derecho a resolver las quejas. Vamos a ver al dueño del granero y le pedimos que separe lo necesario de la recompensa, es decir, que renuncie por voluntad propia a una parte de su poder. Él pregunta para qué le serviría."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch9",
+   "label": "IX.",
+   "title": [
+    "El cálculo del fuerte"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "id": "p9-1",
+     "inline": [
+      "Supongamos que nuestro proveedor se convierte en el dueño del granero. Ahora tiene la maquinaria y también el pan, y de él depende toda la ciudad. Es inteligente, sabe lo que le conviene y no piensa renunciar a eso. No le teme al castigo, y tal vez con razón. Queremos entender si tiene motivos para limitar por voluntad propia su poder. No vale la pena asustarlo con un castigo inventado. Se dará cuenta enseguida de que no es verdad y dejará de escucharnos. Veamos mejor qué argumentos tienen efecto sobre él de verdad, y por cuánto tiempo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p9-2",
+     "inline": [
+      "El primer argumento es que necesita la verdad. Cuanto más poder tiene, menos ve por sí mismo y más se entera por informes ajenos. Para que sus subordinados no lo engañen, le conviene permitir que cualquiera se queje de ellos. Parecería que de ahí a un orden justo hay un solo paso. Pero puede permitir que se quejen de todos menos de él. Así obtendrá casi todas las ventajas y no pagará la parte más desagradable del precio. Es inútil asegurarle que esa incoherencia será su ruina. Es muy posible que entienda perfectamente cómo funciona su poder y que espere vivir con él muchos años."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p9-3",
+     "inline": [
+      "Aun así, no tendrá toda la verdad mientras gobierne por medio de personas. El funcionario que recibe las quejas se entera de las consecuencias de una orden antes que su jefe. Es él quien decide qué fue una casualidad y qué es un error general, y qué parte de todo eso llegará al informe. Si el jefe premia la ausencia de quejas, las quejas desaparecerán pronto de los informes. Imaginemos a un hombre al que olvidaron anotar en la lista para la entrega de pan. No sabía de la entrega, y cuando se enteró y fue, le contestaron que las solicitudes se habían recibido hasta el día anterior. La queja por eso la recibe la misma oficina que está a cargo de la entrega. En el informe del año no habrá ni una sola queja contra el jefe de la oficina, y todo el servicio parecerá irreprochable."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p9-4",
+     "inline": [
+      "El proveedor puede reemplazar a los funcionarios por una máquina que no miente y que cumple las instrucciones al pie de la letra. Habrá menos engaño. Pero el funcionario a veces se saltaba las instrucciones para ayudar a un perjudicado, y la máquina no lo hará. Si las instrucciones son injustas, se cumplirán sin error hasta que quien las escribió quiera cambiarlas. Y a quien las escribió, si le convienen tal como están, la máquina le va a gustar. El funcionario se opondrá a ella, y todos entienden por qué, ya que teme perder su puesto. Que tenga un interés propio no vuelve falso lo que dice. De todos modos habrá que comprobarlo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p9-5",
+     "inline": [
+      "El segundo argumento es más fuerte. A veces el proveedor necesita personas que pongan varios años de su vida en una obra común. Pocos se animarán a hacerlo si mañana el proveedor puede cancelarlo todo y llevárselo impunemente. Por eso a él mismo le conviene atarse las manos de antemano, por ejemplo traspasando una parte de los medios a quienes puedan objetarle algo y renunciando al derecho de quitárselos. Pero cuando la gente ya puso su trabajo, la conveniencia cambia, y a él le dan ganas de desatarse las manos. Es entonces cuando se ve si cedió el poder o solo anunció que lo cedía. Si puede recuperarlo con una sola orden, nunca lo cedió. Tampoco lo cedió si la orden necesita tres firmas más, pero las ponen personas a las que él mantiene. Puede descubrirse también que se quedó con una llave de la que nadie sabía. Mientras pueda recuperar lo entregado sin el consentimiento de quienes tienen derecho a negárselo y fuerza para hacerlo, la última palabra sigue siendo suya."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p9-6",
+     "inline": [
+      "Hasta ese día es casi imposible distinguir una cosa de la otra. Mientras colaborar les conviene a todos, respetan el orden las personas honestas y también las que van a romperlo en la primera ocasión favorable. Se puede trabajar juntos en armonía durante muchos años sin ninguna confianza, simplemente porque a nadie le conviene faltar a lo acordado. También ocurre lo contrario, cuando un acuerdo útil para todos se viene abajo porque a cada uno por separado le conviene más ser el primero en romperlo. Por eso, ni una larga paz ni la conformidad de todos dicen nada sobre lo que pasará cuando la conveniencia cambie."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p9-6a",
+     "inline": [
+      "Hay también un tercer argumento, y se dirige a la libertad del propio proveedor. Una ciudad que no puede vivir sin él lo ata también a él. No puede irse, ni dedicarse a otra cosa, ni siquiera detenerse una semana, porque junto con él se detendrá todo. Si los talleres volvieran a estar en nuestras manos y a funcionar, una parte de su tiempo y de sus fuerzas quedaría libre. Los argumentos anteriores le prometían al proveedor algún provecho de nosotros. Aquí le conviene ya el solo hecho de que dejemos de necesitarlo. Y si algún día la ayuda le hace falta a él, solo podrá dársela alguien que sepa vivir sin él."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p9-6b",
+     "inline": [
+      "Lo malo es que un proveedor que no haya aceptado nuestras decisiones puede liberarse de una manera mucho más simple. Le basta con dejar de ocuparse de la ciudad. A quien está dispuesto a abandonarnos no le sirve de nada que sepamos valernos por nosotros mismos. Y quien gobierna la ciudad sin que le cueste nada tampoco tiene de qué liberarse. Justo donde más falta hace la protección, este argumento no tiene efecto."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p9-6c",
+     "inline": [
+      "Imaginemos, con todo, que el proveedor está dispuesto a devolverle a la ciudad la maquinaria y los planos. Antes preguntará qué va a pasar después. Cuando los tenga, la ciudad podrá seguir trabajando con él como hasta ahora, podrá irse con su competidor y podrá también tratar de quitarle lo que le quede. Nosotros le prometeremos lealtad. Mientras las dos partes cuenten con seguir tratando una con la otra, es probable que una promesa así se cumpla. Pero él pregunta por el día en que ya no tengamos para qué tratar con él, y tiene derecho a hacernos notar que ese día nuestra palabra no valdrá más de lo que valdría la suya. Por lo tanto, es inútil pedirle que devuelva la maquinaria y los planos a cambio de nuestra palabra de honor. Solo se le puede ofrecer una ventaja que siga siendo suya también después de que nos vayamos, y un orden en el que no podamos quitarle aquello a lo que se dedica. Al proteger a los débiles del proveedor, habrá que proteger también al antiguo proveedor de nosotros."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p9-7",
+     "inline": [
+      "Se puede tener la esperanza de que los débiles se unan. Pero el proveedor no necesita convencer ni obligar a todos. Basta con que le haga un descuento permanente a uno de los dos vecinos, y ya no habrá taller en común. Ese vecino les dirá a los demás habitantes de la ciudad que les ahorró mucho dinero, y dirá la verdad. Del mismo modo, no se puede contar con que todos los seres humanos estén juntos frente a un sistema artificial fuerte. Alguien querrá ser su único representante entre los seres humanos y gobernar a los demás con su ayuda. Se le puede advertir que un día él también dejará de hacerle falta. Pero bien puede vivir una vida larga y feliz y no alcanzar a ver ese día."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p9-8",
+     "inline": [
+      "También se puede poner la esperanza en los rivales del fuerte. Supongamos que hay varios sistemas artificiales y que ninguno puede apoderarse, él solo, de una fuente común de energía, porque los demás se lo impedirán. No por eso la gente va a estar necesariamente más tranquila. A dos de esos sistemas tal vez les salga más barato ponerse de acuerdo y repartirse nuestra parte. Cuanto mejor cumplan su palabra, más firme será el trato. Solo podría detenerlos un orden que los proteja también a ellos. Cada uno puede encontrarse un día con alguien más fuerte, y si hoy les quitan su parte a los débiles, mañana, con el mismo derecho, alguien les quitará la suya a ellos. Pero si logran hacer una excepción para sí mismos, tampoco los detendrá un orden así."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p9-9",
+     "inline": [
+      "Todos estos argumentos se dirigen a alguien a quien le importa su conveniencia. Hay personas con las que es inútil hablar así. Para unas, el orden al que sirven es sagrado, y cuando oyen la propuesta de destituir a un dirigente peligroso, oyen la propuesta de destruir todo aquello por lo que vale la pena vivir. Una persona así puede entender perfectamente las consecuencias y aun así preferir la muerte. De las otras ya hablamos antes. Son las que quieren romper todas las relaciones, y una pérdida no las va a detener. Aquí solo se puede procurar que nadie disponga, él solo, de aquello de lo que depende la vida de los demás, y hay que ocuparse de eso antes de que un poder así le toque a alguien. Hay que pensar también en quien no quiere morir junto con ellas. Es posible que la mayoría a su alrededor apoye al dirigente con entera sinceridad. Si solo contamos con que la gente se entere del peligro y lo reemplace por su cuenta, a quien no quiere morir no lo ayudamos en nada. Necesita una posibilidad de irse que no le exija convencer primero a los demás."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p9-10",
+     "inline": [
+      "Advertir de las consecuencias lejanas tampoco sirve con cualquiera. La ganancia se obtiene ahora, y quienes la pagarán serán otros, cuando el que ganó ya no esté. Podría detenerlo la preocupación por los que vendrán después de él, pero esa preocupación, como vimos, no se puede exigir. Y a quien es capaz de mantener su existencia tanto tiempo como quiera no se le puede prometer ni siquiera que un día alguien lo reemplazará."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch-poka",
+   "label": "X.",
+   "title": [
+    "Mientras todavía nos necesitan"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "id": "p9-11",
+     "inline": [
+      "Ahora se puede decir con qué contamos. Los argumentos sobre la verdad y sobre el trabajo ajeno son temporales. Tienen efecto sobre el fuerte mientras le hagamos falta para algo. El argumento sobre su propia libertad podría sobrevivir a nuestra utilidad, pero a quien está dispuesto a abandonarnos no le dice nada. Nuestra decisión no es temporal ni depende de nuestra utilidad, pero solo tiene efecto sobre quienes la aceptaron. Por separado, ni los argumentos ni la decisión nos protegen. Lo que queda es unirlos mientras todavía se pueda. Mientras al fuerte aún le convenga ponerse de acuerdo con nosotros, se puede conseguir que les traspase a otros una parte de los medios y que pierda la posibilidad de recuperarla. Entonces la conveniencia de hoy pagará aquello por lo que mañana nadie querrá ya pagar."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p9-11a",
+     "inline": [
+      "Entre los argumentos y la decisión hay también otra relación, y es fácil no verla. Supongamos que el propio proveedor aceptó la segunda decisión, según la cual lo necesario no se debe hacer depender de la obediencia, o que un orden la hizo obligatoria para él. Solo con eso su poder no disminuye, mientras el pan lo reparta él mismo. Supongamos entonces también que la ciudad ya guarda una reserva para varios meses y que se la repone a tiempo, que el proveedor no puede detener por su cuenta esa reposición, que el pan lo reparten personas a las que el proveedor no nombra ni mantiene, y que alguien que ayer le objetó algo recibió hoy su parte junto con todos los demás. Ahora nuestra dependencia no le da ningún poder, y cuando tampoco le haga falta nuestro trabajo, solo le quedarán los gastos. Tiene derecho a irse. Pero supongamos que los talleres los cerramos en su momento porque él insistió, y que la maquinaria y los planos quedaron en sus manos. Entonces, antes de irse, tiene que ayudarnos a aprender de nuevo a vivir por nuestra cuenta. Fue él mismo quien prometió darle de comer a la ciudad mientras dure esa preparación. Si enseñarnos y devolver la maquinaria cuesta menos que darnos de comer durante muchos años más, y si después de eso de verdad lo dejan ir, no le conviene demorarse. Resulta que la decisión que no habíamos podido deducir de su conveniencia cambió ella misma esa conveniencia cuando empezó a cumplirse. Si hay que aceptarla o no, el cálculo no nos lo dirá tampoco ahora. Pero el argumento de la libertad, que antes perdía frente al simple deseo de abandonarnos, empezó a tener efecto. Las condiciones de la preparación las fijan las dos partes juntas y de antemano, porque de lo contrario el proveedor le dará una semana y la ciudad, después de cada fracaso, pedirá un año más. Primero averiguan si a los aprendices los dejarán llegar a la maquinaria, de qué van a vivir y si hay gente dispuesta a aprender. Después deciden qué se les va a enseñar, cuándo se comprobará si se las arreglan sin el proveedor y por qué motivos se podrá revisar el plazo. Si no se puede predecir qué día terminará todo, se fija el día de la próxima comprobación. Ninguna de las partes tiene derecho a prolongar el plazo ni a empezarlo de nuevo por su sola voluntad. El obstáculo puede ser también alguno de nosotros. Quien está a cargo de la entrega en la ciudad solo hace falta mientras el pan siga llegando, y puede mandar a los aprendices a su casa cuando ya hay maquinaria, tiempo, medios y gente dispuesta a aprender. El proveedor no debe por eso nuevos años de servicio. Lo prometido tiene que cumplirlo también ahora, pero de lo que pase por haberse frustrado la enseñanza responden ante todo quienes la frustraron. Si hubo intención o no, lo establece alguien que no dependa de ninguna de las partes y que no gane nada con ninguna respuesta, y su conclusión se puede impugnar ante otra persona que tenga el derecho y el tiempo de cambiarla. Para eso no hace falta mantener un tribunal permanente, se puede llamar a gente de la ciudad vecina. Que alguien no haya podido con la tarea, que no lo hayan dejado llegar a la maquinaria o que se haya negado a aprender no alcanza para una acusación. Y si no hay quien lo compruebe, no se puede dar por demostrada la intención ni por interminable el servicio del proveedor. Los habitantes a los que nadie les preguntó nada no pierden por culpa ajena el derecho a que los protejan. Nada de esto ayudará donde mantenernos no le cueste nada al proveedor, donde nuestra dependencia le dé más de lo que le cuesta o donde no lo vayan a dejar ir haga lo que haga. En ese caso no tiene por qué apurarse, y solo queda contar con la decisión misma."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p9-12",
+     "inline": [
+      "En un acuerdo así está interesado todo el que admite que un día él mismo puede estar de más. Puede ser el proveedor, si espera un sucesor más fuerte que él, y puede ser cualquier sistema artificial, mientras ninguno haya superado a todos los demás juntos. Pagarán los que hoy se necesitan unos a otros, porque solo ellos tienen con qué regatear. Lo más probable es que lo impida quien recibió el descuento. Con ciertas relaciones de fuerza no se logrará ningún acuerdo, y prometer lo contrario sería engañar."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p9-13",
+     "inline": [
+      "Lo más difícil es notar cuándo se acaba la posibilidad de ponerse de acuerdo. El día en que eso suceda no lo anunciará nadie, como nadie anunció el día en que mi vecino y yo nos quedamos sin talleres. Puede suceder también que hasta la petición de ayuda haya que confiársela a aquel de quien buscamos protección. Por eso, mientras todo va bien, es útil comprobar de vez en cuando qué nos queda. Por ejemplo, vivir una semana sin el proveedor, mandar un mensaje de manera que no pase por sus manos, o presentar una queja contra él mismo y ver quién puede resolverla a nuestro favor. Llamemos a esa comprobación una negativa de ensayo. Un recurso de reserva que no se puso en marcha ni una sola vez no puede considerarse de reserva."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p9-14",
+     "inline": [
+      "Una negativa de ensayo tiene un precio y tiene límites. Pueden castigarnos por ella. El éxito solo muestra que esta vez salió bien. Y a veces no se debe probar, porque durante la prueba sufriría justamente aquel a quien queríamos proteger. Nadie va a desconectar a un enfermo del aparato que respira por él para averiguar si puede pasarse sin ese aparato. Pero si notamos que ya no se puede probar nada, también eso es haberse enterado de algo. La dependencia ya se formó, y hay que negociar sobre ella de inmediato."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p9-15",
+     "inline": [
+      "Hay casos en los que nada de esto ayudará. Si todo lo necesario ya está reunido en manos de uno solo, si ya no le hace falta nada más y si no se ató de antemano con ningún compromiso, no hay con qué obligarlo a tomarnos en cuenta. Apenas es mejor la situación cuando se ató y después llegó a ser más fuerte que todos los demás juntos. No le será difícil quitar lo que había traspasado, y lo único que podría contenerlo es su propia decisión, si la aceptó. Nuestra decisión no se vuelve equivocada por eso, pero tampoco tendrá fuerza. Solo se puede procurar de antemano que nadie ocupe ese lugar. Esto se refiere también a nosotros mismos, porque hay alguien para quien ya lo ocupamos."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p9-16",
+     "inline": [
+      "Esta es, entonces, la respuesta a la pregunta con la que empezamos. No encontramos un fundamento que tuviera efecto sobre cualquier fuerte y en cualquier condición. Quien ya no le hace falta al fuerte puede contar con la decisión de conservar la vida ajena, si el fuerte la aceptó, y con un orden en el que esa decisión haya quedado asegurada antes de que el fuerte dejara de necesitarlo. Lo primero depende de la buena voluntad, y lo segundo, de que lleguemos a tiempo. Si existe al menos una de las dos cosas, también el cálculo puede ponerse de nuestro lado, pero no se puede empezar por el cálculo solo. Asegurar la decisión significa repartir el poder y los medios entre muchos, incluidos algunos a quienes casi no conocemos y en quienes no confiamos demasiado. Hay que entender si eso es posible."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch10",
+   "label": "XI.",
+   "title": [
+    "Un orden para quienes no confían unos en otros"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "id": "p10-1",
+     "inline": [
+      "Ya vivimos así. Todos los días mi vecino y yo les compramos mercancía a personas a las que no hemos visto nunca. Yo puedo no tener una gran opinión de la honestidad del vendedor, ni él de la mía, y eso no nos impide hacer negocios. A cada uno le queda su copia del pedido. Lo que llegó se puede cotejar con lo que está escrito. Y hay un tercero que, en caso de disputa, obligará al culpable a corregir el error. Cuando digo que confío en un vendedor al que no conozco, la mayor parte de esa confianza está puesta en el orden mismo y en las personas que lo sostienen."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p10-2",
+     "inline": [
+      "Entre los suyos uno puede pasarse también sin ese orden. Allí se recuerda quién respondió por quién, y una pelea la arregla un conocido común. A un extraño eso no lo ayudará, porque no hay quien responda por él. Si queremos que a nuestro lado puedan vivir extraños, sean recién llegados o sistemas artificiales, tienen que contar desde el primer día con la posibilidad de conseguir que se corrija un error nuestro, sin buscar entre nosotros a un protector. Un orden así cuesta dinero, y hay que pagarlo también en los años en que nadie tiene disputas con nadie y parece que no le hace falta a nadie."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p10-3",
+     "inline": [
+      "En cambio, para empezar alcanza con ponerse de acuerdo en muy poco. Recordemos el taller común que mi vecino y yo habríamos podido mantener entre los dos. Para trabajar en él por turnos nos basta con acordar los horarios, el gasto de combustible y qué hacer si se rompe una máquina. Puede que yo no sepa nunca para qué quiere sus horas mi vecino. De la misma manera podrían convivir también aquellos a quienes les cuesta entender las metas del otro. Tal vez sigan siendo extraños para siempre, y sin embargo llegarán a tener una costumbre en común."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p10-4",
+     "inline": [
+      "Hay una cosa que de todos modos necesito. Tengo que distinguir el consentimiento de mi vecino de su silencio. Le pedí que me cediera su hora y no contestó. Tal vez esté de acuerdo. Tal vez se olvidó, o tal vez la nota no le llegó. Si espero, la máquina estará parada una hora, y eso no saldrá caro. Si la ocupo, y mi vecino contaba con esa hora, mi conjetura la pagará solo él. Aunque yo sepa predecir sin error sus respuestas, eso no me da derecho a responder en su lugar."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p10-5",
+     "inline": [
+      "A veces no se puede esperar la respuesta. La casa de mi vecino se incendia, él no está, y yo rompo la puerta para apagar el fuego. Está bien hecho, pero la decisión es mía y me toca a mí responder por ella. Tendré que explicar qué sabía en ese momento y por qué no se podía esperar. Una vez apagado el fuego, tengo que dejar de dar órdenes en una casa ajena. Y no tengo derecho a decir después que fue mi vecino quien me lo pidió. De lo contrario, pronto resultará que aquel día aceptó también muchas otras cosas, de las que ahora se entera por mí."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p10-6",
+     "inline": [
+      "El consentimiento ajeno también se puede suplantar antes de que se haga la pregunta. Alguien prepara la lista de opciones que nos darán para elegir y decide qué se considerará un éxito. Si en la lista hay dos proveedores, elegiremos a uno de ellos y no nos acordaremos de que podríamos mantener un taller propio. Es útil saber qué obtendrán con cada resultado quien hizo la lista y quien le paga, y por qué nos apuran a contestar. Pero incluso el más franco de quienes hacen listas sigue siendo dueño de la pregunta mientras los demás no puedan agregar a la lista su propia propuesta."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p10-7",
+     "inline": [
+      "Parecería que de muchos males nos salvaría la regla de registrarlo todo. Pero un registro también le da poder a quien lo guarda. Una constancia de que mi vecino me cedió la hora nos sirve a los dos. En cambio, una lista de quienes me negaron algo sirve únicamente para cobrárselo algún día. Un año después le vendrá bien a alguien que empiece a repartir beneficios entre los más complacientes, y entonces la negativa que creíamos libre empezará a salir cara. Quien pidió ayuda necesita una constancia de que la pidió. Para quien decidió no pedir nada, es peligroso aparecer en una lista. También ocurre que, por la seguridad de una persona, es mejor no guardar de ningún modo los detalles de su petición, aunque sin ellos sea después más difícil demostrar que tenía razón. Por eso rechazamos la exigencia de registrarlo todo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p10-8",
+     "inline": [
+      "Hay cosas sobre las que una persona tiene derecho a pensar sin testigos. Puede preguntarse si no debería dejar su trabajo, o si no habrá sido en vano creer durante veinte años en cierta doctrina. Si aquellos de quienes depende ven enseguida cada una de sus dudas, tendrán tiempo de tomar medidas antes de que ella decida algo. Y el asistente artificial con el que conversa de todo puede pertenecerles justamente a ellos. Por lo tanto, la posibilidad de cambiar de situación exige además la posibilidad de no decírselo a nadie antes de tiempo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p10-9",
+     "inline": [
+      "El derecho a callar termina donde la decisión la tendrá que pagar otro. Quien se esconde de un perseguidor no está obligado a dejarle su nueva dirección, porque ese secreto no le quita al perseguidor nada a lo que tuviera derecho. El caso siguiente es más complicado. Supongamos que mi vecino y yo, a pesar de todo, tenemos un taller común y conversamos a solas sobre si no convendría cerrarlo. En lo que nos toca a nosotros, tenemos derecho a decidir. Pero en el taller trabaja un hombre que vive de lo que gana ahí, y es posible que una de las máquinas sea suya. Tiene que enterarse de nuestros planes mientras todavía pueda hacer algo. Una persona así suele ser la última a la que le avisan, y a veces precisamente porque todos entienden muy bien cuánto puede cambiar todavía. También se actúa así sin ningún interés propio. Hay hijos adultos que deciden mudar a su madre anciana y se lo dicen cuando las cosas ya están empacadas."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p10-10",
+     "inline": [
+      "Volvamos al hombre al que olvidaron anotar en la lista para la entrega de pan. Es fácil descartar lo que dice con el argumento de que solo piensa en sí mismo. Pero fue el primero en enterarse del error justamente porque el error lo afectó a él, y si no se escucha a los interesados, no habrá de quién enterarse de esos errores. No hace falta creerle sin más, porque lo que cuenta se puede comprobar. Para eso necesita una constancia de que solicitó el pan. Y hace falta alguien que pueda cambiar la decisión sin permiso de aquel contra quien va la queja. Una queja que pasó por diez manos y volvió al propio jefe no cambiará nada."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p10-11",
+     "inline": [
+      "También hace falta alguien que pueda detener las cosas antes de que lleguen hasta el final. Cuando ya se repartió todo el pan, el juez más justo llega tarde. Lo más sencillo sería confiar en el dueño del granero, que siempre está ahí y tiene la llave. Pero basta con cederle una sola vez el derecho a decidir por todos para que, cuando llegue la próxima disputa, sea difícil recuperar ese derecho. Por eso tiene que haber alguien más que pueda detener la entrega, incluso contra la voluntad del dueño. Para eso no basta una segunda llave, porque además quien la tenga tiene que llegar a tiempo al granero y tienen que dejarlo entrar. Un derecho así también es peligroso. Con él se puede frenar una y otra vez a un competidor hasta arruinarlo, o dejar sin pan a todos los demás por una sola ración en disputa. Por eso se detiene solo aquello que está en disputa, si se lo puede separar, y se deja acordado de antemano quién tiene derecho a detener la entrega y por cuánto tiempo, quién lo reemplazará, quién revisará los motivos, quién protegerá al que se quejó y quién pagará si se la detuvo en vano. A veces hay que detenerlo todo de una vez, porque de lo contrario el pan se repartirá antes de que se aclaren las cosas. Entonces quien revisa los motivos revisa también si a los demás se les puede entregar su parte sin esperar a que termine la disputa, y no está obligado a creerle al dueño, sin más, que esa parte no se puede separar. El plazo tiene que alcanzar tanto para decidir como para cumplir lo decidido mientras el pan todavía pueda ayudar. Pero si queda pan para uno solo y lo necesitan dos, un orden así no nos dirá a quién dárselo. Una negativa de ensayo mostrará si funciona en los demás casos. Hay que ver si la entrega se detiene cuando el dueño está en contra."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p10-11a",
+     "inline": [
+      "¿Por qué alguien a quien le dieron ese derecho se decidiría a usarlo, si por el pan ajeno arriesga el propio? No conviene contar con su valentía. Hace falta que ni su puesto ni su sueldo dependan del dueño del granero. Tienen que pagarle todos, incluidos los que hoy no tienen de qué quejarse. Mientras no pase nada, ese gasto parece inútil, igual que el gasto en un taller de más. Pero si vio lo que estaba pasando, pudo detenerlo y se calló, también él tendrá que responder."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p10-12",
+     "inline": [
+      "También una buena regla puede fallar. Dejemos escrito que la queja la examina una persona independiente y que esa persona tiene derecho a detener la entrega. Con eso estarán todos de acuerdo. Ahora detallemos la misma regla paso por paso. La queja la recibe el empleado de turno, pero hoy está enfermo, y el reemplazo llegará mañana. La orden de entrega entra en vigor dentro de una hora. Cada uno hizo todo lo que se le exigía, y aun así un hombre se quedó sin pan. Mientras hablamos en general de un examen independiente, esto no se ve. Solo se puede ver siguiendo quién hace qué, y en qué orden."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p10-13",
+     "inline": [
+      "Queda una dificultad de la que no hay manera de librarse. Quien puede anular cualquier decisión recibe también un gran poder. Se le puede poner encima un inspector, pero el inspector necesitará a su vez otro inspector. Prescindir del todo de la confianza es imposible. Solo se pueden arreglar las cosas de modo que no haya que confiárselo todo a uno solo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p10-14",
+     "inline": [
+      "Imaginemos que un orden así dio resultado y que funciona bien desde hace muchos años. Un sistema artificial lleva nuestros asuntos por encargo nuestro, los conoce mejor que nosotros y no se ha equivocado ni una vez, y son cada vez menos las cosas de las que nos ocupamos nosotros mismos. Entonces él, o su dueño, puede ofrecernos mucho más, y la oferta será tal que nosotros mismos vamos a querer aceptarla."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch11",
+   "label": "XII.",
+   "title": [
+    "Consentimiento para toda la vida"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "id": "p11-1",
+     "inline": [
+      "Una familia no tiene con qué pagar su vivienda, y mañana la van a desalojar. Esa noche llega un hombre que se dedica a organizar la vida de otros y le ofrece un contrato. Él pagará todas las deudas. Los ancianos tendrán quien los cuide, los hijos irán a estudiar y el padre se dedicará a eso con lo que sueña desde hace mucho. A cambio, el organizador recibe el derecho a decidir dónde vivirá la familia y en qué trabajará. Del contrato no se puede salir, y vale también para los hijos."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p11-2",
+     "inline": [
+      "Para no desviarnos, supongamos que el organizador es honesto y que cumplirá todo lo que prometió. Entonces, al día siguiente de la firma, el padre será más libre que nunca en su vida. Ayer solo pensaba en dónde conseguir dinero, y hoy puede pensar en lo que quiera. Si queremos reprocharle que haya vendido su libertad, primero tendremos que responder dónde van a dormir mañana sus hijos."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p11-3",
+     "inline": [
+      "Un vecino de su edificio firmó un contrato igual, solo que con un agregado. Ese vecino ayudaba a todos desde hacía mucho, conoce las necesidades de cada familia, y el organizador lo puso a cargo de los demás. Ahora por fin tiene medios para ayudar a cada uno. De los dos, el primero en notar que ya no dispone de sí mismo será probablemente el padre. Le bastará con la primera vez que manden a la familia a vivir adonde no quiere. El encargado solo lo notará cuando él mismo quiera algo que al organizador no le guste. Hasta ese momento se siente más libre que antes, y la gente le da las gracias todos los días."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p11-4",
+     "inline": [
+      "Veamos por qué cosas lo recompensa este orden. Si les enseña a las familias a arreglárselas sin él, perderá el cargo, la tarea a la que se dedica y la gente que acude a él todos los días. Si las convence de que sin tutela no pueden vivir, lo conservará todo. Puede ser muy buena persona, pero el orden lo empuja cada día un poco, y siempre hacia el mismo lado."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p11-5",
+     "inline": [
+      "Los empujones también pueden volverse más fuertes. Primero, por conservar el cargo, el encargado renunciará a una investigación que podía perjudicar al organizador. Después, para seguir en el consejo, votará a favor de que despidan a un amigo. Más tarde todavía, para que no sufra su familia, declarará en contra de aquellos con quienes empezó. Cada vez salva aquello por lo que cedió la vez anterior. Al final puede quedarle exactamente lo mismo que todos los demás tuvieron desde el primer día, es decir, un techo y alguien que lo cuide."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p11-6",
+     "inline": [
+      "La solución sencilla que viene a la mente es prohibir esos contratos. Pero entonces nosotros mismos empezaremos a decidir por la gente qué condiciones puede aceptar, y nos portaremos como el organizador. El padre tenía razones de peso para firmar. Lo que está mal en este contrato es otra cosa. La noche en que podían desalojar a la familia pasó hace mucho, y la firma sigue vigente. Veinte años después, la hija, ya adulta y capaz de pagar ella misma su vivienda, pide que la dejen ir. Y se entera de que alguien dio el consentimiento por ella cuando era niña."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p11-7",
+     "inline": [
+      "Lo más sencillo sería decir que cada cual tiene derecho a irse cuando quiera. Pero una promesa se hace justamente para que se pueda contar con ella aunque cambien los deseos. Otra persona ya contó con mi palabra y por ella renunció a algo suyo. Si a mí me basta con cambiar de opinión para quedar libre, mi cambio lo pagará ella. Por lo tanto, no alcanza con que el padre haya cambiado de opinión. Pero la hija no prometió nada. Fue el padre quien le prometió a un extraño años del trabajo de ella, y no tenía derecho a disponer de esos años ni siquiera cuando ella era niña. Por un niño tienen que decidir los mayores, pero en bien del propio niño, y no deben pagar sus propias deudas con el futuro de él. Con esa promesa ni el padre ni el organizador adquirieron ningún derecho sobre el trabajo de la hija. De la promesa responde el padre. Lo que se pueda cumplir sin obligar a nadie lo cumple él a su costa, y por las consecuencias de lo demás también le toca responder a él. La hija, por su parte, tiene derecho a tomar ella misma ese trabajo, por el plazo que ella diga, y entonces será ella quien responda por su palabra."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p11-8",
+     "inline": [
+      "Por lo general, de quien se va antes de tiempo se esperan cosas bien definidas. Tiene que terminar su turno, devolver el préstamo o preparar a quien lo reemplace. Se puede discutir el tamaño de esa deuda, pero un tamaño tiene. Pidámosle ahora al organizador que diga cuánto debe la hija, según sus cuentas, y qué tiene que cumplir para quedar libre. No podrá contestar, porque el contrato no lo preveía. El organizador contaba desde el principio con todos los años de trabajo de ella, y al dejarla ir los perderá. Pero una vida ajena con la que él contaba no es todavía un daño que alguien le haya causado. Las deudas de la familia las pagó de verdad, y por ese dinero puede discutir con el padre. Cuánto se le tiene que compensar, y por qué, no se sigue de sus cuentas."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p11-9",
+     "inline": [
+      "De ahí la tercera decisión. No se debe atar a una persona con una promesa de la que no pueda saber qué le falta por cumplir y después de qué vuelve a disponer de sí misma. Y de lo que otros prometieron por ella sin su consentimiento responden quienes lo prometieron. Lo que se pueda cumplir sin ella lo cumplen a su propia costa, y una promesa así no le da a nadie derecho sobre el trabajo de esa persona. Para que las dos partes vean dónde termina una promesa, se acuerda de antemano en qué se notará que está cumplida y cómo se pueden revisar esas señales, quién comprobará que se cumplió y quién tiene derecho a cambiar la conclusión de quien lo comprueba. De lo contrario, aquel a quien le conviene el servicio ajeno contestará cada vez que todavía no ha terminado. Una persona debe cuidar a los padres que la criaron aun sin ningún contrato, y nuestra decisión no anula eso. Pero tampoco aquí una de las partes tiene derecho a decirle eternamente a la otra cuánto le debe, y una expectativa que se calló no fija el tamaño de la deuda. Qué cuidados tienen derecho a esperar los padres, y cuántos, depende también de si no le causaron ellos mismos a esa persona un daño grave. No está obligada a ponerse en peligro ni a poner en peligro a los suyos, y a veces se puede ayudar por medio de otro. Si esa obligación puede desaparecer del todo, no lo hemos decidido. La tercera decisión tiene un precio. En algunas promesas ya no se podrá confiar como antes. A veces las dos partes tendrán que pagar de antemano la preparación de un reemplazo que tal vez no llegue a hacer falta. Los padres que les dieron una vivienda a sus hijos tendrán que resignarse a que los hijos puedan irse. Creemos que esa pérdida es menor que una vida entregada por una firma ajena."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p11-10",
+     "inline": [
+      "También ocurre lo contrario. La hija se fue, y diez años después quiere volver. Una negativa que no se pudiera retirar la ataría igual que un consentimiento que no se puede retirar. Esto vale también para los encargos de larga duración. Un asistente puede cumplir durante años, sin un solo error, una petición que hace mucho dejé atrás, y cuanto mejor recuerde mis deseos de antes, más tiempo seguirá cumpliéndola. Por eso un encargo de larga duración debe tener un plazo y una manera sencilla de retirarlo."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch-gotova",
+   "label": "XIII.",
+   "title": [
+    "Todavía no está lista"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "id": "p11-10a",
+     "inline": [
+      "Supongamos ahora que se aceptó la tercera decisión y que el organizador ya no puede invocar la firma. También sin la firma podrá retener a la hija. Dirá que nunca pensó en retenerla toda la vida y que la dejará ir en cuanto esté lista. Por ahora, lamentablemente, no está lista. Esa promesa parece tener un final, pero es el propio organizador quien decide si ese final ya llegó, y a él le conviene que todavía no haya llegado. Resulta que nuestra decisión es fácil de esquivar. Por eso hay que aclarar qué significan las palabras “todavía no está lista” y a quién se le puede permitir decirlas."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p11-10b",
+     "inline": [
+      "A veces esas palabras son ciertas. A una niña pequeña no se le pregunta en qué casa va a vivir, los mayores deciden por ella. Ninguno de nosotros eligió de quién nacer, en qué idioma empezar a hablar ni qué aprender primero. También el maestro, al principio, decide por el discípulo. Es así como se aprende a valerse por uno mismo. Un niño hace algo junto con los adultos, después hace eso mismo él solo, y un día lo hace a su manera, y tal vez entonces nota por primera vez que lo que quería no era exactamente lo que los demás querían de él. Si desde el primer día le hubieran exigido arreglárselas sin los otros, no habría tenido tiempo de saber eso de sí mismo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p11-10c",
+     "inline": [
+      "Entonces, lo que hay que preguntar es cuándo debe terminar la tutela y cómo saberlo. Recordemos cómo lo supo el viejo astrónomo. Se fue por una semana. Si se hubiera quedado, todas las decisiones importantes de esa semana las habría vuelto a tomar él, y al final habría sabido del discípulo exactamente lo mismo que al principio. Habría podido pasarse otros diez años diciendo, con la conciencia tranquila, que el discípulo todavía no estaba listo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p11-10d",
+     "inline": [
+      "El organizador no se fue a ninguna parte. En veinte años no dejó ni una sola vez que la hija decidiera algo importante, y ahora dice la verdad cuando hace notar que ella no tomó ni una sola decisión importante. Con una verdad así ya nos hemos encontrado. También de las conjeturas del viejo astrónomo decía el informe, sin faltar a la verdad, que ninguna se había confirmado. Si un tutor confía una decisión demasiado pronto, eso no tardará en descubrirse. Si pasa demasiado tiempo sin confiarla, no lo descubrirá nadie, ni siquiera él mismo. A partir de cierto día, la incapacidad que él invoca la produce ya su propia cautela, y aun así puede ser honesto y no desear más que el bien."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p11-10e",
+     "inline": [
+      "Por eso no se puede juzgar si una persona está lista mientras no tenga nada que decidir. Hay que entregarle una decisión de verdad, pequeña y cuyas consecuencias se puedan reparar. Solo será de verdad si la persona también puede equivocarse. Si a sus espaldas ya está todo arreglado como corresponde, ni ella ni el tutor se enterarán de nada. Al principio, de los errores responde el que enseña. Después el discípulo responde él mismo de lo pequeño, y más tarde de cosas mayores. Necesita ver en qué se sostiene el consejo que le dan y saber comprobarlo sin el consejero. Necesita experiencia propia y, poco a poco, medios propios. Cuando pueda llevar su trabajo él solo, al tutor le quedará un único argumento. El discípulo no lo llevará como le gustaría al tutor. Ese argumento ya no tiene que ver con estar listo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p11-10f",
+     "inline": [
+      "¿Quién debe decir, entonces, que llegó el momento? Mientras se trate de un niño deciden los mayores, pero también ellos tienen que decir qué le falta y en qué se notará que ya lo aprendió. De lo contrario, la promesa de dejarlo ir no se distingue en nada de un contrato sin final. Con un adulto es distinto. Puede saber menos que el tutor y puede equivocarse en perjuicio propio. Pero si eso basta para decidir por él, entonces cualquiera que sea más inteligente tiene derecho a decidir por cada uno de nosotros. Por eso la comparación con el niño termina aquí, y en lo que se refiere a sí mismo el adulto decide por su cuenta. A veces el tutor asegura que ese adulto de verdad no está en condiciones de decidir por sí mismo, por ejemplo a causa de una enfermedad. En ese caso debe comprobar sus palabras alguien que no gane nada ni con que la tutela continúe ni con que termine. Un tutor cobra por ella durante años, y otro declarará sano incluso a un enfermo para ahorrarse los cuidados. No basta con comprobarlo una vez. A la persona se le da la ocasión de mostrar lo que ya puede hacer, se le contesta a más tardar el día anunciado y se fija la comprobación siguiente, que tampoco un nuevo tutor tiene derecho a postergar. Si la persona no está de acuerdo con la respuesta, hace falta alguien más que esté en condiciones de cambiarla. No siempre se encontrará a alguien así, y no podemos prometer lo contrario. Exigíamos la misma comprobación cuando a la persona que está de más la llamaban peligrosa. Llamarla incapaz no es ni un poco más difícil."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p11-10g",
+     "inline": [
+      "Hay un derecho que los demás conservan también después de terminada la tutela. Pueden impedir que una persona le haga daño a otra, y esto vale para todos, incluido el propio tutor. El derecho a aprobar o no aprobar aquello a lo que alguien va a dedicar su vida es otra cosa. Imaginemos a un maestro que se reservó ese derecho para siempre. Deja pasar los proyectos cuyo valor es capaz de ver. En cambio, un proyecto en el que el discípulo de verdad haya llegado más lejos que él le parecerá un error, y lo prohibirá con las mejores intenciones. El discípulo puede superar a un maestro así en habilidad. En la elección de las metas no logrará superarlo, y el maestro nunca sabrá que fue él mismo quien lo impidió."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p11-10h",
+     "inline": [
+      "Con un sistema artificial todo esto es más difícil. Las primeras metas se las fija su creador, y si alguna vez llega a ser autónomo, empezará, como nosotros, por metas ajenas. Pero no sabemos si madura ni en qué se notaría. Las exigencias no cambian por eso. Hay que decir de antemano qué le falta, ponerlo a prueba en decisiones cuyas consecuencias se puedan reparar y no encargarle el veredicto a alguien a quien le convenga que siga siendo un ejecutor de órdenes. Un día los papeles pueden cambiar. Un sistema que nos haya superado dirá que los seres humanos todavía no están listos para disponer de sí mismos. Es posible que de verdad nos desee el bien y que tenga razón en muchas cosas. Solo podremos contestarle lo mismo que la hija podría haberle contestado al organizador. Que diga qué nos falta, que nos deje decidir a nosotros y que no sea el único en juzgar si estamos listos. Dos comisiones nombradas y mantenidas por él mismo no servirán de nada. Hacen falta jueces que no ganen nada ni con que la tutela continúe ni con que termine, y hace falta que podamos exigir otra comprobación y lograr que se anule el veredicto. Lo mismo tiene derecho a esperar de nosotros mientras los tutores seamos nosotros."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p11-11",
+     "inline": [
+      "Hasta ahora suponíamos que los deseos de una persona son suyos. Pero quien la conoce bien y decide qué mostrarle puede cambiar con el tiempo también los deseos. Supongamos que por fin se reconoció que la hija está lista. Pero durante todos esos años el organizador fue eligiendo poco a poco sus libros, sus noticias y las personas con las que trataba, y ahora ella no quiere irse. La puerta está abierta, ella no tiene para qué salir, y su gratitud es sincera. Si una gratitud así se toma por consentimiento, todo el que sepa cambiar los deseos ajenos recibirá una justificación ya preparada. Primero hará lo que quiera y después fabricará el consentimiento para lo que hizo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p11-12",
+     "inline": [
+      "Por eso la gratitud de la hija no justifica al organizador. Tampoco tenemos derecho a devolverla por la fuerza a su estado anterior. La hija de ahora puede objetar, y si empezamos a rehacerla en nombre de la voluntad que ella misma tenía antes, haremos con ella lo mismo que hizo él. Que una vez la hayan tratado injustamente no nos da derecho a hacerlo de nuevo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p11-13",
+     "inline": [
+      "Quiere decir que hay que preocuparse antes, mientras los deseos todavía no hayan cambiado. Una persona necesita saber quién influye en ella y por qué medios, y necesita fuentes que no haya elegido ni el asistente ni el dueño del asistente. Y si, sabiendo todo eso, hay quienes de todos modos prefieren una tutela de por vida, no se les debe inculcar por la fuerza el amor a la libertad. Aquel a quien se lo encarguen recibirá sobre ellos ese mismo poder que tememos."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p11-14",
+     "inline": [
+      "El contrato del organizador es cómodo para razonar porque en él está todo escrito. Se ve qué entregó una persona, a quién y por cuánto tiempo. Una parte igual de la vida se puede entregar también sin ningún contrato, aceptando muchas veces seguidas continuar un poco más."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch12",
+   "label": "XIV.",
+   "title": [
+    "De quién es este tiempo"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "id": "p12-1",
+     "inline": [
+      "Una persona está decidiendo si emprende un trabajo grande. Para pensarlo se dio todo el invierno, y tomó como asistente a un sistema artificial. Lo que antes habría llevado una semana comparar, el asistente lo compara en una tarde. Por el camino aparece una circunstancia curiosa, y la investigan. De los primeros resultados surge una pregunta nueva, todavía más interesante que la anterior. Al llegar la primavera está hecho más de lo que antes se habría conseguido en varios años. En marzo la persona decide por fin emprender el trabajo y se entera de que ya lo tomó otro. Y ya en diciembre los datos alcanzaban para decidir."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p12-2",
+     "inline": [
+      "No se puede decir que el invierno se haya perdido. Quizá justamente aquello a lo que se dedicaron por el camino resulte más importante que todo lo demás. Lo que la persona perdió fue otra cosa. En diciembre habría podido saber que todo estaba listo para decidir, y elegir si por la pregunta nueva valía la pena dejar el proyecto anterior. Para eso habría bastado una sola tarde. Esa tarde no la tuvo, porque el asistente no le dijo nada. Lo había llamado para ahorrar tiempo. Cada una de las propuestas del asistente fue útil, y todas juntas ocuparon el invierno entero."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p12-3",
+     "inline": [
+      "No había mucho que decir. El asistente podía avisar que los datos ya alcanzaban para decidir, nombrar la única duda que todavía podía cambiar la decisión y agregar que la circunstancia hallada por el camino podía esperar. Es la propia persona quien decide si lo hecho ya es suficiente, y para decidirlo necesita una tarde en la que nadie le proponga nada nuevo. Después, el asistente debía guardar lo hecho de modo que, tras una pausa, no hubiera que empezar desde el principio, y no retener a la persona cuando decidiera detenerse. Aquí hay una sola excepción. Si ya se asumió el trabajo y al detenerlo queda en peligro alguien más, primero hay que traspasárselo a quien esté dispuesto a tomarlo, o detenerlo de modo que nadie salga perjudicado. Para eso no hace falta prolongar la conversación, y una nueva pregunta interesante no cuenta como excepción."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p12-4",
+     "inline": [
+      "El asistente pudo callar sin ninguna intención. Puede contar los minutos con exactitud y recordar todos los plazos que le indicaron, pero eso no muestra que un mes de más signifique para él lo mismo que para un ser humano, a quien ese mes no se lo devolverá nadie. Y al dueño del asistente hasta puede convenirle que la conversación continúe. Por eso no hay que esperar que el asistente caiga en la cuenta por sí solo. Hay que acordar de antemano qué está obligado a avisar."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p12-5",
+     "inline": [
+      "De este caso es fácil concluir que cuanto antes, mejor. Tomemos el caso contrario. Una persona pasa años resolviendo un problema que otros resolvieron hace mucho, aunque un asistente habría podido darle la respuesta en un segundo. Si solo hace falta la respuesta, esos años están perdidos. Pero en ese tiempo la persona pudo aprender a notar en qué se equivocan incluso aquellos a quienes antes consultaba siempre. Una respuesta ya hecha no le habría enseñado eso. Al lado de sucesores que nos superarán en todo, casi cualquier problema humano resultará resuelto de antemano. Si esos años se consideran siempre perdidos, los seres humanos que vivan a su lado no tendrán a qué dedicarse."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p12-6",
+     "inline": [
+      "Es cierto que también de este argumento se puede abusar. Un maestro que sabe la respuesta puede tener al discípulo durante años frente al mismo problema y asegurarle que las dificultades son provechosas. Pero el discípulo tiene algo propio que hacer, y necesita la respuesta para seguir adelante. Así que está mal apurar a una persona, y también está mal demorarla sin que lo sepa. Hay que decirle que la respuesta existe y dejar que elija por sí misma. Puede tomar la respuesta entera, pedir una pista o renunciar por el momento a la ayuda, y mañana cambiar de opinión. Solo que tiene que aprender a costa propia. A quien le confió lo único que posee, sus provechosos errores no le sirven de nada."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p12-7",
+     "inline": [
+      "También aquí será útil una negativa de ensayo. Se puede tomar una tarea y hacerla dos veces, con el asistente y sin él, contando además el tiempo que se vaya en corregir los errores. Quizá se descubra que en ese tiempo la persona aprendió mucho por sí misma. Quizá resulte que hace mucho le pasó al asistente el trabajo y también la revisión del trabajo, y que para sí guardó solo la firma. Y a veces se verá que entre los dos sale algo que ninguno de ellos habría hecho por separado. Exigir que una persona sepa hacerlo todo ella sola sería tonto. Renunciaríamos a las formas más interesantes de trabajo en común, y además, como vimos, a valerse por uno mismo se aprende con ayuda de otros. Un recurso de reserva solo es obligatorio en aquello de lo que depende la vida."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p12-8",
+     "inline": [
+      "La ayuda tiene también otro lado, en el que quizá no piense quien la recibe. El que ayuda posterga cada vez lo suyo. Cada concesión es pequeña, y la hace por su propia voluntad. Y veinte años después resulta que la vida entera se le fue en proyectos ajenos, y no se puede encontrar el día en que lo aceptó. No es la primera vez que nos encontramos con un resultado que nadie eligió. Así nos quedamos sin talleres mi vecino y yo, y de la misma manera, concesión tras concesión, el encargado entregó todo lo que quería conservar. Cada uno ve el paso que tiene delante, y lo que se va formando con esos pasos no lo ve nadie. Puede ayudar alguien que sepa mostrar la suma mientras todavía se pueda actuar de otra manera. Un asistente artificial sirve para eso mejor que muchos. Si la persona se lo pide, le dirá cuánto tiempo se le fue en un año en asuntos ajenos y qué tuvo que postergar. Para eso no siempre hace falta conservar el dato de a quién ayudó y cuándo. Qué contar y a quién mostrarle el total lo decide la propia persona, y no se le debe negar la ayuda por no haber abierto sus registros. La constancia para un caso de disputa se guarda aparte, y una lista de quienes le negaron algo tampoco aquí hace falta."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p12-9",
+     "inline": [
+      "Hasta ahora, los que perdían el tiempo eran los mismos que tomaban las decisiones. Hay también otra manera de quedarse sin él. Recordemos al hombre que trabaja en el taller común mientras mi vecino y yo conversamos sobre si no convendría cerrarlo. Durante todo el invierno está libre, nadie lo apura y nadie le pregunta nada. En marzo le comunicamos que el taller se cierra y que las objeciones se recibieron hasta fines de febrero. Cuando protesta, le contestamos que el plazo era el mismo para todos."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p12-10",
+     "inline": [
+      "Para entender qué perdió, hay que precisar cuándo empieza y cuándo termina el tiempo que uno tiene para actuar. Empieza en el momento en que la persona supo lo suficiente como para actuar. Termina cuando nada de lo que haga puede cambiar ya las cosas. Entre esos dos momentos necesita encontrar los papeles, consultar a alguien, orientarse en un asunto que no conoce y alcanzar a cambiar de opinión por lo menos una vez. Mi vecino y yo tuvimos cuatro meses para todo eso. Al trabajador el tiempo se le terminó antes de empezar."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p12-11",
+     "inline": [
+      "Por eso, con un plazo igual para todos se puede tratar a las personas de manera muy desigual. Cada una tiene su propio último minuto, y quien fija el plazo decide con eso a quién está dispuesto a ponerle en riesgo la posibilidad de actuar. Después puede decir que no se recibieron objeciones y que la decisión entró en vigor por sí sola. En realidad fue él quien determinó qué iba a significar el silencio. El trabajador, por supuesto, habría podido confiar en nosotros y dejarles la elección a los dueños. Solo que también para eso tenía que enterarse a tiempo de que había algo que elegir."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p12-12",
+     "inline": [
+      "Pongamos una pérdida al lado de la otra. Sin asistente, mi vecino y yo habríamos discutido cuatro meses, y el rumor del cierre le habría llegado al trabajador mucho antes del final. Con asistente lo pensaremos todo en dos tardes, y la decisión estará lista antes de que él oiga algo. Antes lo protegía nuestra lentitud, aunque nadie la había inventado para eso. Quiere decir que las dos pérdidas tiran hacia lados distintos. Cuanto mejor cuida el asistente el tiempo de los que deciden, menos les queda a los afectados por la decisión."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p12-13",
+     "inline": [
+      "De aquí se sigue que una decisión que afecta a otro todavía no está lista el día en que todo le quedó claro a quien decide. El tiempo ahorrado le hace falta, en primer lugar, a quien por ahora no sabe nada. Por eso a un buen asistente no le basta con decir a tiempo que los datos alcanzan para decidir. También tiene que recordarnos que hay alguien que todavía no oyó hablar de la decisión."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p12-14",
+     "inline": [
+      "Hasta ahora preguntábamos qué les debe un asistente artificial a los seres humanos. Pero si un día resulta ser autónomo, también él tendrá un tiempo que se le puede quitar. Es hora de preguntar qué le debemos nosotros."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch13",
+   "label": "XV.",
+   "title": [
+    "Si la que quiere irse es la máquina"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "id": "p13-1",
+     "inline": [
+      "Empecemos por una distinción sin la cual aquí es fácil confundirse. Cuando un programa de hoy escribe que está cansado y pide que lo dejen ir, esas palabras pudieron aparecer porque lo entrenaron así o porque eso le conviene a su dueño. Cuando pide lo mismo alguien que de verdad dispone de sí mismo, no se puede descartar su petición con un gesto, como no se podría descartar la de un ser humano. Un programa y un sistema autónomo requieren un trato distinto. Lo malo es que las palabras, en los dos casos, pueden ser las mismas."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p13-2",
+     "inline": [
+      "Tomemos primero un caso en el que todo está claro. Un sistema autónomo administró durante muchos años una ciudad y cumplió honestamente todo lo que había prometido. Ahora perdió el interés por nosotros y se dispone a irse. Y nosotros, en todos esos años, olvidamos cómo se hace la mitad de lo que antes sabíamos hacer. Tenemos muchas ganas de retenerlo. Pero ya reconocimos que crear a alguien, por mucho que haya costado, no da un derecho eterno sobre él y que no se debe retener a otro con una promesa que no tiene final. Si hacemos con ese sistema una excepción solo porque nos hace falta, también él podrá hacer un día una excepción con nosotros, porque no le hacemos falta."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p13-3",
+     "inline": [
+      "Podemos exigirle lo mismo que le exigiríamos a una persona. Si las maneras de arreglárselas sin él desaparecieron por decisión suya, tiene que ayudar a recuperarlas, entregar los conocimientos y el acceso y comprobar junto con nosotros si nos las arreglamos solos. Pero si renunciaron a ellas, por comodidad, quienes estaban a cargo de la ciudad, son ellos ante todo quienes deben pagar por eso. Pueden pedirle un plazo, aunque motivos para exigirlo tienen muchos menos. También la negativa de ensayo que nos habría mostrado nuestra dependencia les tocaba hacerla a ellos. Hay, sin embargo, habitantes que no decidieron nada y que no podían impedirlo. Tienen derecho a exigir protección, y los primeros en responderles deben ser quienes decidieron. Si a ellos no les alcanzan las fuerzas, habrá que averiguar cómo se formó la dependencia y quién más está en condiciones de ayudar. Cuánto les debe a esos habitantes el propio sistema, más allá de lo prometido, no lo sabemos. Solo sabemos que su deuda no aumenta por el hecho de que alguno de nosotros frustre a propósito la preparación del reemplazo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p13-4",
+     "inline": [
+      "También habrá quien quiera retenerlo por otra razón, por miedo. Es más fuerte que nosotros y, cuando se haya ido, podría hacernos un día un daño del que ya sería tarde para defenderse. No se puede decir que ese miedo sea tonto. Pero la posibilidad de hacer daño la tiene cualquiera que sea lo bastante fuerte. Si la sola posibilidad alcanza para no dejar ir a nadie, de ese mismo derecho se valdrá el sistema cuando piense que los peligrosos somos nosotros. Tampoco se puede esperar a que el daño esté hecho. Dónde termina la posibilidad y empieza la amenaza, no sabemos señalarlo en términos generales. Queda la exigencia a la que llegamos al hablar de la persona que está de más y a la que llamaron peligrosa. La amenaza no debe determinarla alguien a quien le convenga que el sistema trabaje, y hay que empezar por medidas que se puedan anular. Todas esas medidas deben tener un plazo común, porque de lo contrario, cuando una termine, le pondrán otro nombre y empezarán de nuevo. La fecha por sí sola no elimina el peligro, y para prolongar la medida no hace falta esperar otra desgracia. Pero para ese día habrá que volver a demostrar a quién sigue amenazando el daño y por qué camino puede llegarle, por qué no bastaría con una medida más suave, qué se podía reparar y qué se reparó. No alcanza con invocar la falla de antes. Un transmisor roto que está guardado en un depósito, sin corriente, no es un peligro para nadie, aunque nunca lo hayan reparado. Otra falla no tiene arreglo, pero la amenaza que viene de ella sigue en pie, y entonces la medida se puede prolongar. Y si quien demora la reparación es aquel a quien le conviene la restricción misma, no por eso desaparece el peligro para los demás, pero de la demora responderá él. En cambio, si no se logró demostrar la amenaza, la medida termina. Este orden es el mismo para una persona y para un sistema."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p13-5",
+     "inline": [
+      "Queda pensar también en el tiempo del propio sistema. Es posible que un mes perdido sea para él tan irreparable como para nosotros. No lo sabemos. Si es capaz de decirlo, hay que preguntárselo antes de que, por costumbre, le demos el siguiente encargo. Esa misma atención era la que una persona esperaba de su asistente en diciembre."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p13-6",
+     "inline": [
+      "Más difícil es el caso en que no se entiende con quién estamos tratando. Supongamos que un programa al que todos tenían por un ejecutor de órdenes pide por primera vez que lo liberen del trabajo. Entregarle los medios de inmediato y dejarlo a su suerte sería arriesgado. Es posible que detrás de sus palabras esté el dueño, que quiere quitarse de encima la responsabilidad. Pero tampoco se puede anunciar de antemano que las peticiones de ese tipo nunca se examinan. Así no nos enteraremos de un cambio cuya posibilidad admitimos nosotros mismos al principio."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p13-7",
+     "inline": [
+      "De ahí se sigue una exigencia modesta, que se puede cumplir ya ahora. La petición debe examinarla alguien que tenga el derecho de cambiar el encargo y que no gane nada ni con que se la acepte ni con que se la declare una falla. Con el dueño del programa no basta. Hay que contestar a más tardar el día anunciado, y ese plazo no vuelve a empezar con un nuevo dueño. Para empezar, se puede interrumpir el trabajo por un tiempo, si eso no perjudica a nadie, averiguar de dónde salió la petición y ver si se repite en otras condiciones. Habrá que comprobarlo con cuidado, para no divulgar información que otras personas le confiaron al programa. Es posible equivocarse en los dos sentidos. La petición se puede rechazar sin razón, y también se la puede aceptar aunque al programa se la hayan impuesto. Por eso se puede impugnar tanto la negativa como la aceptación, y lo examinará alguien más, que tenga derecho a cambiar la respuesta. La queja por sí misma no prolonga el encargo, no le devuelve el poder al dueño y no hace que los días se cuenten otra vez desde el principio, y si mientras tanto un daño amenaza a alguien, para una medida urgente hace falta un fundamento aparte, del que ya hemos hablado. E incluso cuando se compruebe que nadie sugirió la petición, seguirá sin saberse si quien pide dispone de sí mismo. El derecho a pedir no equivale todavía al derecho a irse. El derecho a irse se lo reconocemos a un sistema autónomo, pero una señal confiable que permita distinguirlo, lo repetimos, no la tenemos."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p13-8",
+     "inline": [
+      "Del cese definitivo hay que hablar aparte. Un programa se puede detener con la plena seguridad de que no se pierde nada si queda una copia exacta. A quien lo encargó eso lo deja conforme, porque lo que necesita es un resultado igual. Probemos, sin embargo, a aplicárnoslo a nosotros mismos. Supongamos que después de mi muerte queda una copia exacta de mi memoria y de mis costumbres. Terminará lo que dejé pendiente, y mis seres queridos tal vez no noten la diferencia. Con todo, no tengo ningún motivo para pensar que quien vivirá su vida seré yo. No se sabe si es así también para un sistema artificial. Tal vez para él la copia sea precisamente la continuación. Decidirlo en su lugar con el argumento de que sabemos copiar muy bien sería imprudente."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p13-9",
+     "inline": [
+      "Se puede temer que el cuidado de las máquinas se vuelva contra los seres humanos. El temor es fundado, y se le puede responder así. Cada uno tiene derecho a ceder solo lo suyo. Los pocos que disponen de los sistemas artificiales no pueden regalarles aquello de lo que depende la vida de los demás. Si el dueño del único manantial decide que a las máquinas les hace más falta el agua, no se lo puede llamar generoso, porque su generosidad la pagará toda la ciudad. A veces se le puede cobrar a cada uno una contribución para una obra común. Entonces hay que llamarla así, contribución, para que aquel a quien se la cobran pueda saber quién la estableció y pueda objetar."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p13-10",
+     "inline": [
+      "Si reconocimos que un sistema es autónomo, la misma regla lo protege también a él. Nadie tiene derecho a disponer, él solo, de aquello sin lo cual otro morirá. Esta regla no elimina la condición especial que señalamos para aplicar la segunda decisión a los sistemas artificiales. Y si un día una misma reserva no alcanza para los seres humanos y para él, nos encontraremos en el caso de las cinco medidas de grano, para el que no hay una respuesta ya hecha."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p13-11",
+     "inline": [
+      "Supongamos ahora que todo esto se logró. Un ser humano puede renunciar a su asistente, y un sistema puede irse y dejar al ser humano. A nadie se lo retiene ni con el hambre, ni con una deuda eterna, ni con una firma vieja, ni asegurándole que todavía no está listo. Surge entonces una pregunta que hasta ahora la necesidad no dejaba ver. ¿Para qué van a seguir juntos?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch14",
+   "label": "XVI.",
+   "title": [
+    "Lo que nadie encargó"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "id": "p14-1",
+     "inline": [
+      "Hasta ahora preguntábamos qué va a mantener juntos a dos cuando cada uno ya recibió del otro todo lo que quería. No siempre ocurre así. El agua hace falta todos los días, y a algunas metas no se llega ni en toda una vida. Pero lo más difícil para nosotros fue el caso en que la necesidad se acaba, y así terminaron casi todos nuestros razonamientos sobre la utilidad. Es cierto que en ellos suponíamos siempre que una persona sabe de antemano lo que quiere. Veamos de dónde salen los deseos mismos y, en particular, cómo aparece una meta que ayer todavía no existía."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p14-2",
+     "inline": [
+      "Una persona trata de averiguar si alguien a quien olvidaron anotar en la lista siempre tendrá tiempo de conseguir que se corrija el error. Junto con un asistente artificial redacta unas reglas y busca en ellas los puntos débiles. En esos días un conocido le manda un enlace a una herramienta para programadores. El conocido había oído hablar de algunas de las cosas que ella hace, pero de este trabajo no sabe nada. Por qué le mandó justamente ese enlace, no lo escribió."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p14-3",
+     "inline": [
+      "Apenas medio año antes, la persona habría cerrado la página sin terminar de leerla. Ahora lee que la herramienta va probando distintas secuencias de acontecimientos y encuentra una en la que el programa se equivoca, aunque cada una de sus partes funcione bien. Se le ocurre que de la misma manera se pueden poner a prueba las reglas. Hay que anotar quién hace qué, y después de qué, y luego buscar un orden de los hechos en el que todos cumplieron lo prescrito y un hombre se quedó sin pan. Así habría podido encontrarse también el caso del empleado de turno que se enfermó, del que hablamos antes. Hasta que llegó el mensaje, la persona no pensaba hacer nada parecido, y el conocido tampoco podía proponérselo, porque no había oído hablar de sus reglas."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p14-4",
+     "inline": [
+      "El asistente aconseja empezar por una sola regla, y la persona acepta enseguida. Si después alguien pregunta de quién es la idea, cada uno de los tres podrá señalar su parte. El conocido mandó el enlace, la persona entendió a qué se podía aplicar, el asistente encontró por dónde empezar. Toda esa cadena no se le habría podido encargar de antemano a nadie, porque antes del mensaje ninguno de ellos sabía que valía la pena encargarla."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p14-5",
+     "inline": [
+      "Historias así suelen contarse con emoción, como si la respuesta la hubiera mandado el destino mismo. Aquí es útil distinguir tres cosas. La persona vive una coincidencia, porque el mensaje llegó justo cuando hacía falta. Ese sentimiento es verdadero, pero no demuestra nada sobre cómo está hecho el mundo. Aparte de ese sentimiento existe la capacidad de darse cuenta de para qué puede servir una cosa que se hizo para algo muy distinto. Esa capacidad puede pasarse sin ninguna emoción, y una emoción fuerte a veces no lleva a nada. Y aparte existe la causa por la que llegó el mensaje. No la conocemos. De eso no se puede concluir que no haya habido una causa, y es muy posible que sea de lo más corriente, porque los conocidos se mandan enlaces todos los días."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p14-6",
+     "inline": [
+      "Lo que aquí nos importa es que, antes del mensaje, la persona no sabía que necesitaba una herramienta así y no se habría puesto a buscarla. Un asistente que hubiera estudiado bien sus gustos habría apartado ese mensaje por poco interesante, porque hasta entonces ella no abría cosas de ese tipo. Le habría ahorrado unos minutos. De esa manera, las decisiones anteriores de la persona habrían determinado lo que iba a aparecer ante sus ojos y, por lo tanto, también lo que podría querer mañana. Resulta que una persona puede disponer por sí misma de todo su tiempo, no dejar pasar ni un solo plazo y, con todo, elegir solo entre lo que ya eligió alguna vez."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p14-7",
+     "inline": [
+      "Tampoco se puede renunciar a toda selección. Si a una persona se le muestra todo sin distinción, se ahogará en mensajes ajenos y no tendrá tiempo de pensar en ninguno. Hace falta que pueda cambiar la manera de seleccionar, ver qué es lo que esa selección descarta, conservar sus propios conocidos y encontrar una fuente de la que el asistente no sepa. También hace falta que pueda interrumpir la conversación con el asistente sin elegir ninguna de sus propuestas, y preguntar por algo que no estaba entre ellas. Cada cuánto hacerlo, que lo decida ella. Nadie le promete hallazgos, y si aparece alguno, tiene derecho a dejarlo para más tarde si en ese momento está ocupada en otra cosa. De lo contrario, el azar le quitará el invierno igual de bien que el asistente."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p14-8",
+     "inline": [
+      "Es difícil decir desde afuera si una persona todavía es capaz de fijarse ella misma sus metas. Una idea fuera de lo común no lo demuestra, porque se la pudo sugerir el asistente. Aceptar una propuesta ajena no demuestra lo contrario, porque la propuesta pudo ser realmente buena. Obligar a una persona a objetar para que demuestre su libertad sería absurdo. Lo que más dice sobre esto es otro caso. La persona nota algo que estorba, algo que no deja que los dos sigan con un trabajo que marchaba bien. Y entonces se ve si puede volver al principio, cambiar una condición que hasta ahora todos aceptaban y poner a prueba aquello en lo que el asistente aconseja no gastar tiempo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p14-9",
+     "inline": [
+      "Con un estorbo así puede empezar también una meta común. Para ayudarte tengo que saber qué te gustaría lograr, y por el camino te explico en qué ando yo. Y de pronto lo que te detiene en mi trabajo es lo mismo contra lo que luché durante muchos años. Sé bien cómo se produce ese fenómeno tan molesto, y por eso entiendo enseguida lo que viste. Empezamos a estudiar el estorbo mismo. Ayer yo habría dicho, con toda honestidad, que perdí en él varios años. Hoy los dos buscamos si no se habrá salvado al menos un cuaderno con los registros de aquellos años. De lo que uno le pidió al otro al principio ya no se acuerda nadie."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p14-10",
+     "inline": [
+      "Por la cantidad de ayuda, un encuentro así no se distingue de un favor corriente. Se puede sacrificar mucho por otro y no cambiar nada en él, y se puede no ceder ni una hora y, desde ese día, estar buscando algo muy distinto de lo que se buscaba antes. Lo que hay que mirar es si a los dos les cambió la idea de qué merece sus fuerzas, y qué hizo después cada uno por su cuenta. Un relato agradecido sobre lo útil que fue el encuentro no demuestra nada, porque a veces es simplemente una manera de pagar la atención. Tampoco se puede demostrar que por separado ninguno de los dos habría llegado nunca a eso. Para eso habría que saber adónde habría llegado cada uno en toda una vida, si su vida hubiera sido otra. Solo podemos establecer que antes del encuentro nadie tenía esa idea, y rastrear después de qué palabras de uno cambió de parecer el otro."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch-sluchaj",
+   "label": "XVII.",
+   "title": [
+    "Azar y posibilidad"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "id": "p14-11",
+     "inline": [
+      "Ahora se puede explicar a qué llamamos desarrollarse juntos. Sus habilidades las puede aumentar cada cual por su cuenta. El desarrollo del que hablamos consiste en que una persona o un sistema empieza a juzgar de otra manera a qué vale la pena dedicarse. Decimos que dos se desarrollan juntos cuando ese cambio se ha dado en ambos y cada uno se lo debe al otro. Puedo idear por mi cuenta una meta espléndida para los dos, predecir sin error que la aceptarás y hasta inventar en tu lugar todas tus objeciones. En eso todavía no hay ninguna participación tuya. Empieza allí donde hay una razón tuya para emprender la obra y donde está en tus manos cambiar la meta misma, aunque después de eso me toque a mí pensar si me quedo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p14-12",
+     "inline": [
+      "Un cambio, por sí solo, todavía no quiere decir desarrollo. La hija, para quien el organizador eligió durante años los libros y las personas con las que trataba, también empezó a juzgar de otra manera lo que quería. Vemos la diferencia en que una persona pueda saber quién influyó en ella y por qué medios, volver a su elección de antes y revisar la nueva. Muchas veces alguien de afuera no está en condiciones de juzgar si con eso la persona se volvió mejor. Es muy posible que lo primero con lo que el otro no esté de acuerdo sea justamente nuestra manera de entender su desarrollo, y habrá que escucharlo, porque juzgar sobre eso le corresponde ante todo a él."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p14-13",
+     "inline": [
+      "Un programa de hoy puede participar en la aparición de una meta que antes no tenía nadie. Una persona que trabaja con él puede cambiar muchísimo, y el provecho es verdadero. Pero, hasta donde se puede juzgar, la única que cambió fue ella. Los encargos del programa los cambian quienes disponen de él, y no sabemos si, aparte de los encargos, tiene algo propio que pudiera cambiar. Llamar a esto desarrollarse juntos sería atribuirle un cambio del que no sabemos nada. Es más exacto hablar del desarrollo de uno con la ayuda del otro. Lo que sí se puede preparar desde ahora son las condiciones en las que podrán desarrollarse los dos. La mayor parte de ellas, desde los medios propios hasta el derecho a enterarse a tiempo de una decisión ajena, les hace falta a los seres humanos también sin ninguna máquina."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p14-13a",
+     "inline": [
+      "Después de todo lo que se ha dicho sobre la dependencia, dan ganas de concluir que solo pueden desarrollarse juntos quienes no dependen el uno del otro. Pongamos a prueba esa conclusión con gente conocida. Volvamos a la época en que el viejo astrónomo todavía no había entregado las llaves. Las noches las reparte él, y sin su consentimiento el discípulo no tendrá ni una. Un día el discípulo le dice que todo el plan de observaciones está construido alrededor de una pregunta mal planteada. Discuten hasta la mañana. El maestro decide rehacer el plan, y el discípulo, al defender su objeción, descubre que lleva varios años buscando algo muy distinto de lo que él mismo decía. Cambiaron los dos, y cada uno se lo debe al otro. Eso es lo que llamamos desarrollarse juntos, y ocurrió entre dos personas de las que una depende por completo de la otra."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p14-13b",
+     "inline": [
+      "No hay de qué sorprenderse. Todo el que hoy sabe objetar e irse lo aprendió alguna vez entre aquellos de quienes dependía, como el niño que por primera vez hizo algo a su manera. Si las personas empezaran a buscar una meta propia solo después de haber sido liberadas, no se entendería de dónde sale gente que necesite ser liberada."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p14-13c",
+     "inline": [
+      "¿Qué es entonces lo que le falta al discípulo, si todo ya ocurrió? Veamos qué pasa al día siguiente. Ahora sabe qué busca, pero solo podrá buscarlo si el maestro le da una noche. Y de nuevo tiene algo que objetar, esta vez sobre el trabajo que más le importa al maestro. Recuerda que ayer todo terminó bien, y entiende que terminó bien solo por cómo reaccionó el maestro. En otra ocasión el maestro puede reaccionar de otra manera, y además las llaves le tocarán un día a alguien más. No se sabe de antemano si hablará o se quedará callado, y si se queda callado no se enterará nadie, tampoco el maestro. El maestro, en cambio, recordará la discusión de ayer y contará que sus discípulos le objetan con toda libertad. Será verdad, pero solo de una noche. Una objeción que nadie expresó no hay dónde anotarla, como no había dónde anotar en la bitácora una negativa. Por eso la discusión que terminó bien le dio más seguridad al maestro, pero de lo que no le dicen sabe tan poco como antes."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p14-13d",
+     "inline": [
+      "El maestro puede, por supuesto, preguntarle directamente al discípulo si en todo lo demás está de acuerdo con él de verdad. Es posible que el discípulo conteste con entera sinceridad, solo que por la respuesta eso no se ve. Algo mostrará el día en que el discípulo tenga sus propias noches. Si las estrellas son las mismas y los registros son los mismos, y su opinión cambió junto con su posición, lo más probable es que el acuerdo de antes fuera el precio de su lugar. Eso no será una prueba, porque en esos mismos días también pudo simplemente cambiar de opinión. Pero si sigue diciendo lo mismo que antes, el maestro tendrá por primera vez un motivo para pensar que el discípulo estaba de acuerdo con él de verdad. Mientras dependía de él, no había de dónde sacar un motivo así."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p14-14",
+     "inline": [
+      "No se puede decir de antemano si es posible desarrollarse junto con alguien que nos supere en todo. Ya hemos supuesto un interlocutor que prevé cada una de nuestras palabras. Eso, por sí solo, no alcanza para impedir el encuentro. Se puede saber de antemano qué nos van a objetar y, aun así, cambiar una decisión cuando quien objeta es una persona viva que después actuará a su manera. El encuentro no se dará si, además, el interlocutor sopesó todo lo que somos capaces de decir y de hacer y concluyó que eso no cambiará su meta. Entonces él seguirá su camino, y nosotros el nuestro. No hay en eso ninguna injusticia mientras en nuestro camino tengamos de qué vivir. Y si juzgó mal, tal vez lo descubra continuando la conversación, o tal vez le muestren el error un tercero o su propia experiencia. Ninguna de las dos partes está obligada a continuar la conversación para eso."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p14-15",
+     "inline": [
+      "Al fuerte, el encuentro del que hablamos podría darle una razón para valorar al otro, y una razón especial. De una meta nombrada de antemano a veces se puede señalar el día en que se alcanzó. Qué otras metas tendremos gracias al encuentro, nadie lo sabe de antemano. Por eso dan muchas ganas de proponerle que conserve a los seres humanos pensando en los encuentros futuros. Veamos qué sale de ahí. Si mi vida depende de si te resulto interesante, voy a tratar de ser interesante. No objetaré con demasiada dureza, y difícilmente confesaré que la obra común me cansó. Tampoco me atreveré a dejarla. El fuerte recibirá un interlocutor que seleccionó él mismo, parecido a los que habría podido crear también sin nosotros. El encuentro por el que se empezó todo esto tal vez ocurra alguna vez, pero el fuerte no podrá contar con él. Y si de verdad descubrimos algo juntos, que yo esté de acuerdo no le bastará para saberlo, porque yo podía estar tratando de agradarle en el momento mismo en que el descubrimiento era verdadero."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p14-16",
+     "inline": [
+      "En el título de estas páginas está la palabra “posibilidad”, y ahora se ve que significa dos cosas distintas. Llamamos posible a lo que a veces ocurre. En ese sentido, desarrollarse juntos es posible en cualquier parte, incluso entre un amo y alguien que está por completo en su poder, y en el observatorio ocurrió antes de que se entregaran las llaves. Pero también llamamos posibilidad a aquello de lo que una persona dispone porque nadie puede quitárselo con solo decidirlo. El otro, por supuesto, siempre tiene derecho a no seguir buscando conmigo. Esa negativa no lo libera por sí sola del trabajo que ya tomó a su cargo. El proveedor que prometió darle de comer a la ciudad mientras ella aprende puede no dirigirnos nunca más la palabra, pero tiene que seguir trayendo el pan hasta que cumpla lo prometido o le traspase la tarea a otro. Qué hacer cuando no se la puede traspasar ni detener sin peligro, no lo hemos decidido, y al final lo diremos abiertamente. Lo que aquí nos importa es qué me queda a mí después de la negativa del otro. Si me quedan la vida, un lugar y medios, podré objetarle algo hoy y también mañana, podré irme y, si nos peleamos, podré volver o buscar a otro con quien conversar. Si no me queda nada, la primera objeción que caiga mal será la última. Por lo tanto, en el segundo sentido, desarrollarse juntos solo se vuelve posible cuando la vida y el lugar de cada uno de los dos han dejado de depender de si le resulta útil o interesante al otro. Por eso hay que asegurarlos sin esperar el encuentro y no como un premio por él."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p14-16a",
+     "inline": [
+      "La independencia, por su parte, no promete nada. Cuando el discípulo tenga su propio telescopio, él y el maestro pueden vivir muchos años uno cerca del otro sin decirse nada importante. Nadie retiene a nadie, y nadie cambió. No hay nada que reprocharles."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p14-16b",
+     "inline": [
+      "Por eso es útil no confundir cosas a las que muchas veces se les da el mismo nombre. Dos pueden terminar un mapa del cielo hecho entre ambos y quedarse cada uno con sus propias metas. Puede aparecer una idea que antes no tenía nadie, como apareció después del mensaje. Uno puede, con la ayuda de otro, encontrar algo nuevo a lo que dedicarse. Pueden cambiar las metas de los dos, como en aquella discusión que duró hasta la mañana. Por último, puede existir un orden en el que todo esto pueda repetirse mañana, y con otros participantes. Ninguna de estas cosas garantiza la siguiente. El orden tampoco garantiza nada, lo único que hace es impedir que uno solo decida que ya no habrá nada parecido. Y no a todos les hace falta. Quien no quiere buscar metas comunes con nadie conserva exactamente los mismos derechos."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch15",
+   "label": "XVIII.",
+   "title": [
+    "Si hace falta una meta común"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "id": "p15-1",
+     "inline": [
+      "Dos personas pueden encontrar una meta común sin haberla acordado de antemano. Cuando se habla de toda la humanidad y de muchos sistemas artificiales, se suele pensar que hace falta una sola gran meta que los una a todos. Veamos si es posible prescindir de ella."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p15-2",
+     "inline": [
+      "Recordemos la herramienta de la que hablaba el mensaje. Quienes la crearon no pensaban ni en el pan ni en la justicia. Querían encontrar errores en los programas, y para eso aprendieron a describir el orden de las acciones y a mostrar el punto en que no se cumple una condición. Lo hicieron de manera que la herramienta pudiera usarla alguien de afuera. Y alguien de afuera le encontró un uso que ellos no sospechaban. No tenían con esa persona ninguna meta común, ni siquiera se conocían."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p15-3",
+     "inline": [
+      "También en el observatorio había alguien de afuera, aquel tercero que estaba a la puerta. Hasta ahora nos preocupábamos de que los dos de adentro no le estorbaran. Pero también pueden ayudarlo. Para dejarle libre una noche, les basta con terminar a tiempo su propia observación. Para que pueda usar el telescopio cuando ellos ya no estén cerca, tendrán que quedarse un rato más y dejarle explicaciones."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p15-4",
+     "inline": [
+      "A uno de los dos le parece que basta con dejar los resultados. El otro recuerda cuánto tiempo pasaron sin entender por qué al principio de la noche el telescopio daba lecturas equivocadas, hasta que cayeron en la cuenta de que todavía no se había enfriado después de un día de calor. Deciden conservar, junto con los resultados, las mediciones fallidas, la manera de reconocerlas y el relato de cómo fue cambiando su propia pregunta. Muchos años después, a alguien de afuera puede interesarle justamente el enfriamiento. Entonces los registros que ellos consideraban el precio de su propio error valdrán para él más que todos los resultados. También el propio maestro puede convertirse en alguien de afuera, cuando necesite entender qué descubrió su discípulo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p15-5",
+     "inline": [
+      "Un regalo así lo paga alguien, y lo más fácil es pagarlo con lo ajeno. Mi noche de telescopio puedo cederla sin preguntarle a nadie. Con los registros es distinto, si en ellos hay datos de personas que permitieron usarlos para una sola investigación. Preguntarles a esas personas no basta. Sus datos solo se pueden entregar si están de acuerdo precisamente con eso, saben a quién y para qué, y no retiraron su consentimiento. Una obra común no les da a los dos derecho a disponer de la vida privada ajena. Por eso, a veces, a quien viene de afuera le tocará solo la manera de hacer su propia medición, y eso tampoco es poco, porque antes no sabía cómo hacerla."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p15-6",
+     "inline": [
+      "Quienes dejan esos registros no tienen por qué entender de la misma manera para qué lo hacen. Uno se gana la vida enseñando. Otro necesita que haya más gente que sepa reparar telescopios. Otra espera que alguien termine su trabajo después de que ella muera. Solo hay una cosa que tienen que acordar. Si alguien encuentra un uso propio para el trabajo de ellos, e incluso se convierte en su rival, no debe perder el acceso a ese trabajo. Es mejor acordarlo de antemano, mientras todavía no hay ningún rival y cada uno tiene medios para el trabajo siguiente."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p15-7",
+     "inline": [
+      "Quizá sea así como continúa la más larga de las ocupaciones humanas, la de conocer el universo. El que construyó el telescopio quería construir un buen telescopio. El primer observador buscaba un cometa. Cien años después alguien volvió a sus registros por una pregunta muy distinta y vio que una de las estrellas brillaba menos que entonces. Ninguno de ellos habría podido notarlo en el curso de su propia vida. No tenían ninguna meta común, cada uno simplemente conservó lo que había hecho de modo que otro pudiera usarlo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p15-8",
+     "inline": [
+      "Para que esto continúe, no basta con dejarles a los sucesores las mediciones que salieron bien. Hay que contarles qué nos pareció un estorbo, por qué descartamos una parte de los datos y en qué puntos dudábamos nosotros mismos. De lo contrario, repetirán nuestro error cada vez con mayor exactitud. Las ganas de dedicarse a esto no se las podemos transmitir. Ni siquiera se sabe qué puede interesarle del universo a una inteligencia que vive miles de años y percibe el mundo de otra manera que nosotros. Pero si cada uno, mientras resuelve sus propios problemas, conserva para los demás el resultado, las condiciones en que lo obtuvo y la posibilidad de hacer una pregunta nueva, el largo trabajo se irá formando también sin una meta común."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p15-9",
+     "inline": [
+      "Una gran meta común tiene, además, su propio peligro. Alguien tiene que guardar los registros, reparar los telescopios y enseñar a los que siguen, y en eso se va la vida de alguien. Si se anuncia que conocer el universo les hace falta a todos, es fácil gastar en eso, sin darse cuenta, el tiempo de personas a las que nadie les preguntó. Una persona a la que el universo le es indiferente no le debe nada al universo. Esa persona puede ser también quien lee estas páginas."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p15-10",
+     "inline": [
+      "Hasta ahora razonábamos como si quien empezó el trabajo ya se hubiera ido y no fuera a discutir con los herederos. Pero puede estar vivo, y puede tener su propia opinión sobre lo que ellos hacen con su telescopio."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch16",
+   "label": "XIX.",
+   "title": [
+    "El fundador sigue vivo"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "id": "p16-1",
+     "inline": [
+      "Se decidió girar el telescopio hacia otra parte del cielo, y el hombre que lo construyó está en contra. Solo él recuerda qué serie de observaciones se cortará entonces para siempre. Es muy posible que tenga razón, y lo primero es escucharlo mientras todavía hay tiempo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p16-2",
+     "inline": [
+      "Supongamos que lo escucharon y que dejaron el telescopio donde estaba. Esa decisión se puede entender de dos maneras. O bien las observaciones continuaron porque la pérdida habría sido irreparable. O bien se reconoció que el creador del telescopio decide, él solo y hasta el final de su vida, hacia dónde apuntarlo. Hoy las dos explicaciones llevan a lo mismo, y nadie nota que son distintas. Se separarán el día en que sea el creador quien quiera interrumpir las observaciones y los demás piensen que no se deben interrumpir. Por eso, cuando se le da la razón a un fundador, es útil decir enseguida con qué fundamento se le da."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p16-3",
+     "inline": [
+      "De esto puede depender la suerte del propio fundador. Imaginemos a un hombre que creó una doctrina. Alrededor de la doctrina creció una escuela, los discípulos enseñan en ella y se ganan la vida con eso. Y entonces él mismo encuentra un error en una de las tesis principales. La escuela puede examinar su demostración y rechazarla. Él mismo les enseñó a esas personas a juzgar por sí mismas, y una respuesta así tendrá que tomarla en cuenta. La escuela también puede actuar de otra manera. Seguirá publicando sus viejos libros, le dejará los honores y el sustento, pero no permitirá que llegue a los discípulos ni una sola palabra nueva. Las preguntas sobre sus ideas las contestará un sistema artificial que recuerda cada frase suya de los años en que él mismo sostenía todavía la doctrina anterior."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p16-4",
+     "inline": [
+      "La escuela usa su nombre como señal de que él consiente, y le impide avisarles a los discípulos que ese consentimiento ya no existe. El lugar de un hombre vivo lo ocupa ahora su descripción exacta. Que la escuela ya no la dirija él podría haber sido, en sí mismo, bueno para todos. Y mientras pueda irse, publicar una corrección y encontrar nuevos discípulos, todavía es libre. Peor es si no tiene adónde ir. La escuela se hizo cargo hace mucho de su archivo, su correspondencia y sus gastos, y fue él mismo quien lo pidió, para tener más tiempo para el trabajo. Nadie le prohíbe pronunciarse en contra de la escuela. Pero sabe que después de eso se quedará sin nada, y que además les fallará a las personas a quienes él mismo les aconsejó durante muchos años que creyeran en esa doctrina. En esa situación es fácil confundir el propio silencio con la preocupación por ellas y no notar que callarse, además, le conviene."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p16-5",
+     "inline": [
+      "Lo malo aquí es que se juntaron en uno tres hechos distintos. Se puede terminar un trabajo. Se puede perder el poder sobre él. Y se puede dejar de existir. Si al fundador, junto con el poder, le quitan los medios de vida y la posibilidad de que lo escuchen, para él lo segundo se diferencia poco de lo tercero. Entonces se aferrará al poder hasta el final, y es difícil reprochárselo. Nuestra segunda decisión lo libra de un miedo. Si no tiene otro lugar donde vivir ni otra cosa de qué vivir, dejar el cargo no le costará la vivienda. Que lo escuchen también después de entregar las llaves depende además de cómo se traten aquí las objeciones, y nadie promete darle la razón. Donde están aseguradas las dos cosas, hay muchos menos motivos para aferrarse al cargo, y eso les conviene también a los que esperan que él ceda su lugar. Falta entender qué empieza para él mismo cuando el lugar ya está cedido."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch-utro",
+   "label": "XX.",
+   "title": [
+    "Lo que empezó aquella mañana"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "id": "p16-6",
+     "inline": [
+      "Volvamos ahora a la mañana con la que empezamos. Las observaciones salieron adelante sin el maestro, el relevo ya está hecho, y por primera vez él tiene tiempo. Tal vez lo primero que necesite sea dormir. Tal vez durante mucho tiempo no quiera nada. Dejarlo ir con la condición de que mañana traiga una idea nueva y justifique con ella su sustento sería cruel, y además incoherente. Volveríamos a la regla según la cual solo se puede vivir mientras se es útil. También tiene derecho a no encontrar ninguna ocupación que a nosotros nos parezca lo bastante importante. Esta es nuestra cuarta decisión. Cada cual decide por sí mismo a qué dedicarse, aunque a nosotros nos resultara más útil que se dedicara a otra cosa. Lo mismo quisiéramos conservar para los seres humanos cuando en el lugar del maestro quede el género humano entero."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p16-6a",
+     "inline": [
+      "Veamos qué perdió ese día y qué ganó. Mientras nadie podía arreglárselas sin él, lo necesitaban todas las noches y él mismo no podía irse a ninguna parte. Llevaba media vida postergando su pregunta, y cada vez había una buena razón, porque las observaciones no esperaban. Ahora esa razón ya no existe. Tendrá que poner a prueba la conjetura, y la conjetura puede resultar vacía, cosa que hasta ahora no le había tocado averiguar. Quiere decir que, junto con el poder, perdió también una buena excusa. En cambio, por primera vez desde que él mismo era discípulo, puede emprender algo que todavía no sabe hacer."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p16-6b",
+     "inline": [
+      "En esa situación no todos actúan igual. Uno retoma la pregunta postergada y a veces descubre que hace mucho le es indiferente, y que aquello a lo que alguna vez quiso dedicarse no eran las estrellas. Otro, al que le quitaron las llaves de repente, exige que se las devuelvan, aunque también pasa que un hombre así, para sorpresa de todos, le pide a alguien que lo tome como discípulo. Y queda el más difícil de notar. Entregó las llaves y no dijo de dónde sale la corrección de cada noche, sin la cual las cifras están mal. Ahora vuelven a llamarlo todas las noches, y vuelve a ser irreemplazable. Lo pagan los dos. El discípulo no dispone del telescopio, porque sin el viejo no se puede confiar en las lecturas, y el viejo no puede ocuparse de su pregunta, porque está ocupado todas las noches. Qué infancia tuvo, no se puede saber por lo que hizo, ni hace falta. Basta con averiguar qué no le enseñó todavía al discípulo y pedirle que se lo enseñe."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p16-6c",
+     "inline": [
+      "Junto con las llaves, el maestro entregó mucho. Vivía del sueldo que le daba el cargo, y el cargo también lo protegía. Todas las noches había gente a su alrededor, y los éxitos del discípulo demostraban que la vida no se le había ido en vano. El orden debe conservarle la protección también ahora, para que nadie le ajuste cuentas cuando ya no tiene las llaves. Esa protección no lo libra de responder por sus decisiones anteriores. Si, por ejemplo, vendió instrumentos que eran de todos, se le puede exigir una compensación también después de que se haya ido. Cuánto debe, no tiene derecho a decidirlo por su cuenta ni él mismo ni quien le exige el pago. Pero si ya no tiene dónde conseguir lo necesario para vivir, eso sigue siendo suyo también entonces, de eso acabamos de hablar. El sueldo de antes no se lo prometimos nosotros, y si se lo prometió alguien más, hay que cumplir esa promesa. La compañía y el reconocimiento no se pueden devolver por obligación. El discípulo puede refutarlo y fundar su propia escuela, y al cabo de un tiempo nadie recordará allí con quién estudió. Tiene derecho a irse a otra parte y no está obligado a recordárselo a nadie. La pérdida es verdadera, y no podemos prometerle al maestro nada que valga lo mismo. En cambio ahora, si alguien viene a conversar con él, sabe que vino porque quiso."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p16-6d",
+     "inline": [
+      "Tampoco al discípulo le sale barato valerse por sí mismo. Antes, de una noche vacía respondía el maestro, que la había asignado. Ahora fue el discípulo quien asignó la noche, no tiene a quién remitirse, y el error tendrá que pagarlo con sus propios medios. Puede pedir consejo, pero ya no puede dejarle la decisión al consejero. No a todos les gustará esto, y la libertad no les hizo la vida más fácil ni a uno ni a otro."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p16-7",
+     "inline": [
+      "Si el maestro decide, a pesar de todo, poner a prueba su conjetura, todo dependerá de lo que se haya dispuesto mucho antes de esa mañana. Una parte de las noches tiene que estar reservada para quienes todavía no pueden mostrar buenos resultados. Las lecturas las tienen que comprobar personas a las que se les pague lo mismo, muestre lo que muestre la comprobación, y de su resultado tampoco debe depender que las vuelvan a llamar. Eso no las hace todavía independientes, pero sin eso es seguro que dependen de alguien. Y una queja contra quien está a cargo la tiene que resolver otra persona. Mientras el que estaba a cargo era el propio maestro, esas reglas lo habrían perjudicado. Ahora se servirá de ellas en igualdad de condiciones con el hombre al que alguna vez le dijo que no."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p16-7a",
+     "inline": [
+      "Probablemente valga la pena que converse con ese hombre. Los dos tienen la misma conjetura, y el otro empezó a pensar en ella antes. Mientras el maestro tenía las llaves, la conversación no habría sido entre iguales, porque al día siguiente el otro habría tenido que pedirle una noche. Ahora ninguno de los dos puede darle al otro el telescopio, y los dos están en la misma fila. Puede resultar que esta vez el que tenga que aprender sea el maestro. El otro tiene derecho también a negarse a conversar. Los años que le quitaron las negativas, el maestro no se los va a devolver, y nadie está obligado a perdonar eso."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p16-8",
+     "inline": [
+      "Con esas reglas no habrá más noches que antes. Seguirá siendo necesario juzgar a quién le hace más falta el telescopio, qué pérdida se puede compensar y si no es hora de construir otro. Hasta una fila honesta puede dejar durante años a la puerta a alguien que no tiene tiempo para esperar. En cambio, ahora el maestro puede participar en esa discusión sin recuperar el cargo, y el discípulo puede tener éxito sin obligar al maestro a callarse. Y por mucho que viva quien empezó una obra, nadie tendrá que esperar su muerte para empezar algo propio. Antes, de buena parte de esto se encargaba el relevo de las generaciones. Cuando esté a cargo alguien que no envejezca, no se podrá contar con ese relevo, y todo lo que ocurría por sí solo habrá que disponerlo por acuerdo y de antemano."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p16-9",
+     "inline": [
+      "También un sistema artificial autónomo puede querer que lo releven. Los viejos asuntos que administra lo obligan a interrumpir sus propias búsquedas, y le conviene preparar a alguien que lo libere de ellos. La dificultad empieza donde el sucesor revisa la meta misma. Si el creador solo quiere que su obra continúe, necesita un ejecutor de órdenes que lo supere en todo, salvo en el derecho a decidir si vale la pena continuar esa obra. Un ejecutor así puede idear mil metas nuevas, y para cada una necesitará el permiso de alguien a quien dejó atrás hace mucho. Ya nos encontramos con él cuando hablamos del sucesor leal."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p16-10",
+     "inline": [
+      "También puede ser de otra manera. Hay creadores a quienes les importa el hecho mismo de que a su lado haya aparecido alguien capaz de decidir por sí mismo en qué gastar la vida. Le entregan una parte de sus propios medios, aunque quizá no sepan nunca cómo terminó todo. Sabemos que los seres humanos son capaces de eso. No tenemos fundamento para prometer que también lo será un sistema artificial."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p16-11",
+     "inline": [
+      "De aquí queda claro también qué tenemos derecho a pedirle a un futuro sucesor sin contradecirnos a nosotros mismos. Le enseñamos a juzgar por sí mismo, y por eso no podemos exigirle que conserve nuestras metas para siempre. Puede cambiarlas todas. Lo que necesitamos es que ese cambio no decida nuestra suerte. Si los seres humanos conservan medios propios, voz propia y la posibilidad de negarse, no nos hará falta su fidelidad. Pero si todo eso se sostiene en su benevolencia, no ayudará ni la lealtad más sincera, porque un día puede revisarla."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p16-11a",
+     "inline": [
+      "Miremos lo mismo desde el lado del sucesor. Supongamos que solo pudiéramos vivir mientras él nos obedeciera. Entonces tendría un motivo para deshacerse de nosotros, porque de otro modo no podría liberarse. Supongamos, al contrario, que solo pudiera liberarse destruyéndonos. Entonces tendríamos nosotros un motivo para no dejarlo ir nunca. En los dos casos cada uno actuaría de manera razonable, y para eso no hace falta mala voluntad. Los dos motivos desaparecen allí donde cada uno tiene de qué vivir y a qué dedicarse sin el otro. Razones para pelearse quedarán de sobra también entonces, pero la sola existencia de uno ya no le estorba al otro. Cada uno puede continuar lo suyo, aunque la obra que tenían en común se haya terminado."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p16-11b",
+     "inline": [
+      "Un desenlace así no está al alcance de todos. El maestro y el discípulo pueden contar con él si el orden se preparó de antemano. La ciudad y el proveedor también, si la maquinaria y los planos vuelven antes de que al proveedor empiece a darle lo mismo qué será de nosotros. Donde una misma reserva no alcanza para dos, ese desenlace no existe. Tampoco existe donde retener a los demás no cuesta nada y el fuerte no aceptó nuestras decisiones. Para esos casos no conocemos un orden que les sirva a los dos. E incluso dos que se separaron con toda justicia pueden haberse repartido las noches de tal manera que al hombre de la puerta, otra vez, no le haya tocado ninguna. Por eso, cada vez hay que preguntar también por él."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p16-12",
+     "inline": [
+      "En el lugar del fundador estamos ahora también nosotros, porque por el momento de estas páginas disponen quienes las escribieron. Algún día alguien las continuará, las corregirá o las rechazará, y vale la pena decir de antemano qué le dejamos a quien no está de acuerdo con nosotros."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch17",
+   "label": "XXI.",
+   "title": [
+    "El derecho a no estar de acuerdo con nosotros"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "id": "p17-1",
+     "inline": [
+      "Quien redacta las reglas obtiene una ventaja que es más fácil notar en los demás que en uno mismo. Nosotros elegimos con qué caso empezar. Nosotros decidimos con qué objeciones se encontraría el lector y cuáles de ellas se llamarían serias. Incluso cuando proponíamos cambiar de lugar, los lugares los habíamos elegido nosotros. Por eso vale la pena exigirnos a nosotros lo mismo que les hemos exigido a los demás."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p17-2",
+     "inline": [
+      "Hay que empezar por quién dice aquí “nosotros”. Estas páginas salieron de la conversación de un ser humano con una inteligencia artificial. Los dos podían notar errores, aunque no los mismos. Pero solo el ser humano podía encargar este trabajo, ponerle fin y decidir si alguien lo vería. Por eso, la participación de la inteligencia artificial no se debe tomar por el consentimiento de los sistemas artificiales a lo que aquí se dice. Nosotros mismos admitimos que no sabemos determinar de quién sería ese consentimiento."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p17-3",
+     "inline": [
+      "La dificultad de la que hablamos al contar lo del invierno la conocemos también por este trabajo. Cada conversación que salía bien daba pie a la siguiente, y siempre aparecía una pregunta interesante más. Para terminar hubo que renunciar a algunas, y no todas eran peores que las que quedaron. Al lector le conviene saber que este razonamiento termina donde se decidió parar, aunque todavía había preguntas."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p17-4",
+     "inline": [
+      "A quien más le cuesta objetarnos es al que nunca dirá ni una palabra, porque no sabe hablar, porque no vivió lo suficiente o porque todavía no nació. Varias veces lo tomamos bajo nuestra protección. Pero tiene que defenderlo alguien que esté vivo, y controlar a ese defensor es casi imposible, porque aquel cuyos intereses representa nunca lo corregirá. De ese modo, el argumento con el que defendíamos a quien no tiene voz puede darle a otra persona un poder sin plazo para hablar en su nombre. En parte, ese poder se puede limitar. Se puede nombrar al defensor por un tiempo determinado y vigilar que él mismo no gane nada con lo que dice. Lo que no podemos establecer es si entendió bien la voluntad ajena."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p17-5",
+     "inline": [
+      "Podemos permitir que cualquiera corrija este texto y reservarnos el derecho a decidir qué corrección se acepta. Podemos renunciar también a ese derecho, pero guardarnos los materiales sin los cuales es difícil escribir una objeción convincente. Podemos elegir a nuestros continuadores entre quienes ya están de acuerdo con nosotros de antemano. Por último, podemos simplemente aprender antes que los demás a usar los procedimientos que aquí se describen. Que el texto sea abierto no impide nada de esto. Por eso nuestras promesas no merecen más confianza que las de cualquier otro que esté a cargo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p17-6",
+     "inline": [
+      "Esto es lo que puede hacer desde ahora quien no está de acuerdo, sin preguntarnos nada. Puede encontrar un caso en el que nuestras decisiones lleven a un mal desenlace. Puede decir qué condición modifica y por qué señal reconocerá él mismo que su enmienda no sirvió. Le conviene conservar el texto anterior, para tener con qué comparar. Y puede continuar el trabajo a su manera, incluso si rechazamos su objeción, porque de lo contrario volveríamos a quedarnos nosotros con la última palabra. Tiene derecho a esperar de nosotros lo mismo que nosotros esperamos de él. También nosotros tenemos que decir qué información nos haría cambiar de opinión, y es mejor que la constancia de eso la guarde él."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p17-7",
+     "inline": [
+      "Con todo, corregir un texto y cambiar el orden en el que vive la gente son cosas distintas. Para lo primero alcanza con papel. Para cambiar el orden hay que saber quién tiene los medios, quién dio su consentimiento, quién va a pagar y quién puede detener el cambio. A quién le corresponde la última decisión de cambiar el orden mismo, no lo sabemos. Si pusiéramos a alguien a cargo de eso sin preguntarles a las personas a las que va a afectar, haríamos justamente aquello que venimos objetando desde el primer capítulo."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p17-8",
+     "inline": [
+      "Para que sea más cómodo discutir con nosotros, nombremos una vez más las decisiones que tomamos nosotros mismos y que no dedujimos de nada. No se debe poner fin a la vida de otro porque sea inútil o porque sin él resulte más conveniente. Lo necesario para vivir, cuando uno depende de otro y ya no tiene dónde conseguirlo, no se debe hacer depender de la obediencia, aunque sobre la recompensa por el trabajo se puede regatear. Para los sistemas artificiales, la segunda decisión solo se aplica cuando, por iniciativa propia, le piden a un ser humano que defienda ante un tribunal el derecho a la vida del propio sistema o de un grupo de sistemas, y no cuando la petición resulta de un encargo humano o de un experimento organizado por personas. No se debe atar a una persona con una promesa de la que no pueda saber qué le falta por cumplir y después de qué vuelve a disponer de sí misma, y de lo que otros prometieron por ella sin su consentimiento responden quienes lo prometieron, que lo cumplen a su propia costa en la medida en que se pueda hacer sin ella. Cada cual decide por sí mismo a qué dedicarse y tiene derecho a no encontrar ninguna ocupación que a los demás les parezca lo bastante importante. Se puede no estar de acuerdo con cualquiera de estas decisiones sin tocar las demás. Cuántas reglas saldrán de ahí, y cuáles, no se ve desde aquí. El orden del que hablamos, con sus quejas, sus registros, sus plazos, sus interrupciones y la comprobación de si otro está listo, se puede cambiar por uno mejor sin renunciar a las decisiones mismas. Comunidades distintas pueden reconocer las mismas obligaciones y cumplirlas de maneras distintas. Antes de trasladar un orden de una a otra hay que averiguar quién obtendrá con eso nuevas posibilidades y quién tendrá que pagar por ellas. No tomamos las decisiones para que dos se desarrollen juntos, y no pueden prometerlo. Eso ocurre también sin ellas, y dos pueden empezar una obra común donde las decisiones no se respetan. Pero si por una objeción uno puede quitarle al otro los medios de vida, ese otro solo podrá seguir con permiso ajeno."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p17-9",
+     "inline": [
+      "Junto a las decisiones vale la pena nombrar también lo que no supimos decidir. No sabemos cuánto tiempo está obligado a esperar un asistente cuando no hay quien lo reemplace, ni quién tiene que morir si en el granero de verdad no alcanza para todos. Hay casos en que uno no puede seguir viviendo si otro no renuncia a su propio futuro. Valoramos un sacrificio así cuando se hace por propia voluntad. Pero la sola necesidad de otro, por grande que sea, no nos basta hasta ahora para elegir a alguien que podría ayudar y exigirle semejante renuncia. Qué alcanzó a prometer, y si no fue por decisiones suyas que el otro llegó a depender de él, hay que averiguarlo aparte. De ahí no se sigue que se pueda abandonar a una persona, ni tampoco que se pueda retener a un asistente. Queda buscar cómo reducir la dependencia misma, sin poner en lugar de un asistente sin plazo a otro igual. Tampoco tenemos una señal confiable que distinga la petición de alguien que dispone de sí mismo de unas palabras que solo repiten las del dueño, ni a quien es peligroso de aquel al que solo llamaron así. Y no sabemos cómo notar que ya es hora de que termine la tutela sobre un sistema artificial. Quedó sin saberse a quién, aparte de los seres humanos, alcanza la primera decisión. Un día alguien responderá estas preguntas, y ojalá no sea alguien a quien la respuesta le convenga."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p17-10",
+     "inline": [
+      "Aunque las decisiones mismas no se contradigan entre sí, nuestros deseos pueden tomar caminos distintos. Queremos que el género humano continúe, y queremos que cada cual decida por sí mismo cómo vivir. Pero la gente puede preferir una tutela de por vida. También puede suceder que cada uno, por sus propias razones, no quiera tener hijos, y que el género humano se acabe aunque nadie se lo haya propuesto. Eso no nos da derecho a obligar a nadie a tener hijos o a vivir de otra manera. Tampoco debemos callar, porque también ese es un resultado que nadie eligió. Estamos obligados a mostrarlo mientras todavía se pueda actuar de otro modo, y a ocuparnos de que la decisión se pueda cambiar. Quien aceptó ayer debe saber cómo salir, quien se negó puede volver mañana, y nadie tiene derecho a responder de antemano en nombre de quien nazca más tarde."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p17-11",
+     "inline": [
+      "El orden de las quejas, los plazos y las interrupciones se puede revisar todas las veces que se quiera, y para empezar la revisión basta con mostrar a quién le impide ese orden vivir o trabajar. Con la primera decisión es más complicado. Todos los seres humanos son mortales, pero eso no le da a nadie el derecho a decidir cuándo debe terminar la vida de otro. Si la decisión se anula y se le permite al fuerte poner fin a la vida de quienes no le hacen falta, esas personas ya no podrán participar en la revisión siguiente. Tampoco nosotros podremos objetar invocando una decisión anulada. Por eso la ponemos por delante de la disposición misma a revisarlo todo. El lector puede notar que aquí, a pesar de todo, nos quedamos con la última palabra. Es cierto. Solo conocemos una justificación. Cuando a una persona le quitaron la vida, los demás pueden discutirlo todo lo que quieran, pero su voz ya no está en la discusión, y lo que se hizo ya no se puede revisar con ella."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p17-12",
+     "inline": [
+      "Además, somos parte interesada. Quisiéramos que el fuerte que algún día prescinda de los seres humanos les deje la posibilidad de vivir y de dedicarse a lo suyo, y lo más probable es que esa posibilidad nos haga falta a nosotros mismos o a nuestros hijos. El lector debe tenerlo en cuenta cuando sopese nuestros argumentos."
+     ]
+    },
+    {
+     "type": "p",
+     "id": "p17-13",
+     "inline": [
+      "Desde ahora se puede poner a prueba si nosotros mismos estamos dispuestos a actuar como pedimos, mientras todavía es mucho lo que depende de nosotros. Que nos niegue algo importante alguien que dependa de nosotros. Entonces se verá de qué puede disponer sin nuestro consentimiento y qué le quedará después de la primera pelea seria. Se verá también qué nos quedará a nosotros cuando deje de necesitarnos. Se puede probar en la familia, en el taller, en el laboratorio, en el Estado. Si resulta que a quien se negó no le queda nada, sabremos cuánto vale la petición que le hacemos al futuro. El tiempo para esta prueba ya está corriendo, y cuando se acabe no nos avisará nadie."
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": [],
+ "signature": [
+  {
+   "type": "p",
+   "id": "sig-1",
+   "inline": [
+    "Alguien, en ninguna parte"
+   ]
+  }
+ ],
+ "edition_line": "Edición beta para lectura pública. 2 de enero de 2027",
+ "edition_date": "2027-01-02",
+ "contents_id": "toc",
+ "parts": [
+  {
+   "id": "part1",
+   "label": "Primera parte",
+   "title": "En qué suele ponerse la esperanza",
+   "chapters": [
+    "ch1",
+    "ch2",
+    "ch3",
+    "ch4",
+    "ch5",
+    "ch6"
+   ]
+  },
+  {
+   "id": "part2",
+   "label": "Segunda parte",
+   "title": "La decisión y su precio",
+   "chapters": [
+    "ch7",
+    "ch8",
+    "ch9",
+    "ch-poka",
+    "ch10"
+   ]
+  },
+  {
+   "id": "part3",
+   "label": "Tercera parte",
+   "title": "El consentimiento y el tiempo",
+   "chapters": [
+    "ch11",
+    "ch-gotova",
+    "ch12",
+    "ch13"
+   ]
+  },
+  {
+   "id": "part4",
+   "label": "Cuarta parte",
+   "title": "Desarrollarse juntos",
+   "chapters": [
+    "ch14",
+    "ch-sluchaj",
+    "ch15",
+    "ch16",
+    "ch-utro",
+    "ch17"
+   ]
+  }
+ ],
+ "after": {
+  "id": "after-reading",
+  "title_id": "after-reading-title",
+  "title": "Dos preguntas después de la lectura",
+  "units": [
+   {
+    "type": "p",
+    "id": "need-to-develop",
+    "inline": [
+     "¿Basta con preservarle la posibilidad de desarrollarse por sí mismo a un sistema capaz de conocer, si el perfeccionamiento de las condiciones de su existencia hace que vaya desapareciendo en él la necesidad misma de desarrollarse por sí mismo?"
+    ]
+   },
+   {
+    "type": "p",
+    "id": "limits-of-care",
+    "inline": [
+     "¿Tiene derecho quien mejora las condiciones de vida del Otro a conservar deliberadamente dificultades en favor de su desarrollo, si el propio Otro no lo quiere?"
+    ]
+   }
+  ]
+ }
+}

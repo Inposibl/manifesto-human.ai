@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "future-shares",
+  "text": {
+    "title": "Promises and future people",
+    "origin": "The keeper authorized the first editorial revision of the published English beta-1.0 before public discussion. This record describes the change, not a public discussion or a vote.",
+    "objection": "The wording did not make it sufficiently clear that already-promised shares may be owed to other people, including those not yet born.",
+    "answer": "Check prior promises to others before offering a share, while leaving the choices of future people open.",
+    "still_open": "The text does not decide how competing claims of future and present people are to be allocated.",
+    "events": {
+      "question": {
+        "summary": "The wording did not make it sufficiently clear that already-promised shares may be owed to other people, including those not yet born."
+      },
+      "wording": {
+        "summary": "Check prior promises to others before offering a share, while leaving the choices of future people open."
+      },
+      "decision": {
+        "summary": "Keeper’s editorial decision",
+        "subject": "Promises and future people",
+        "options": [
+          "Keep the earlier wording",
+          "Use the exact final wording in the new edition"
+        ],
+        "reasons": "Check prior promises to others before offering a share, while leaving the choices of future people open.",
+        "objections": "The text does not decide how competing claims of future and present people are to be allocated.",
+        "revisit": "The text does not decide how competing claims of future and present people are to be allocated."
+      }
+    }
+  },
+  "kind": "original",
+  "first_revision_exception": true,
+  "origin": {
+    "argument_by": "undisclosed",
+    "may_be_published": false,
+    "posted_by": "keeper"
+  },
+  "fragments": [
+    {
+      "id": "at-p8-10",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p8-10"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "new-p8-10",
+      "fragment": "at-p8-10",
+      "text": "Among those who depend on others there are also people who have not yet been born. They cannot be asked, and so it is especially easy to speak in their name, and anyone who invokes them can demand any sacrifice of the living. But none of them has authorized us, either, to squander what they will not be able to live without. It is within our power to preserve for them the possibility of choosing, and we do not undertake to guess what they will choose. A simple practical consequence follows from this. Before promising anyone their share, we have to find out whether it has already been promised to someone else, including someone who is not yet in the world."
+    }
+  ],
+  "events": [
+    {
+      "id": "question",
+      "type": "question",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "wording",
+      "type": "proposal",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p8-10"
+      ]
+    },
+    {
+      "id": "decision",
+      "type": "decision",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p8-10"
+      ],
+      "decision": {
+        "outcome": "accepted",
+        "interest": "none_known",
+        "stepped_aside": "not_needed",
+        "by": "keeper",
+        "review": "unavailable"
+      },
+      "links": [
+        {
+          "role": "source",
+          "url": "https://github.com/Inposibl/manifesto-human.ai/blob/b2d2d403c0df2c4bac329e79b4213b3d0b39f613/manifesto/manifesto.json"
+        },
+        {
+          "role": "pull_request",
+          "url": "https://github.com/Inposibl/manifesto-human.ai/pull/13"
+        }
+      ]
+    }
+  ]
+}

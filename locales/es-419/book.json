@@ -1,0 +1,16 @@
+{
+  "book": {
+    "end_line": "Fin de la edición {edition}.",
+    "numbering": " Los ID son anteriores a los números de capítulo y pueden diferir de ellos: {id} abre el capítulo {chapter}.",
+    "facts": "Edición: {edition}. Estado: {status}.",
+    "facts_released": " Publicado: {date}.",
+    "facts_language": " Idioma: {language}.",
+    "rights": "Derechos: {rights}",
+    "ids": "El código entre corchetes antes de cada párrafo es su ID estable. Úsalo junto con la edición cuando cites o cuestiones el texto.{notes} Una flecha, como en (→ {first}), apunta a otro párrafo.{numbering}",
+    "ids_notes": " Una nota como [^{id}] se cita como {id}.",
+    "complete": "El archivo completo tiene {chapters}, párrafos de {first} a {last}{notes}{signature}. Su última línea es \"{end}\". Si falta esa línea, no lo tienes completo.",
+    "complete_notes": ", notas de {first} a {last}",
+    "complete_note": ", nota {first}",
+    "complete_signature": ", y una firma que termina en {last}"
+  }
+}

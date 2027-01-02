@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "limits-of-care-question",
+  "text": {
+    "title": "Rewording the question about the limits of care",
+    "origin": "The keeper authorized the first editorial revision of the published English beta-1.0 before public discussion. This record describes the change, not a public discussion or a vote.",
+    "objection": "The former question presupposed perfect conditions and their imperfection at the same time, narrowing the problem to a person who had created those conditions.",
+    "answer": "Ask whether someone who improves the Other’s living conditions may deliberately preserve difficulties for the Other’s development against their wishes. The first final question is unchanged; the earlier discussion remains a historical link.",
+    "still_open": "The Manifesto does not answer the question. Preserving difficulty is distinct from creating it.",
+    "events": {
+      "question": {
+        "summary": "The former question presupposed perfect conditions and their imperfection at the same time, narrowing the problem to a person who had created those conditions."
+      },
+      "wording": {
+        "summary": "Ask whether someone who improves the Other’s living conditions may deliberately preserve difficulties for the Other’s development against their wishes. The first final question is unchanged; the earlier discussion remains a historical link."
+      },
+      "decision": {
+        "summary": "Keeper’s editorial decision",
+        "subject": "Rewording the question about the limits of care",
+        "options": [
+          "Keep the earlier wording",
+          "Use the exact final wording in the new edition"
+        ],
+        "reasons": "Ask whether someone who improves the Other’s living conditions may deliberately preserve difficulties for the Other’s development against their wishes. The first final question is unchanged; the earlier discussion remains a historical link.",
+        "objections": "The Manifesto does not answer the question. Preserving difficulty is distinct from creating it.",
+        "revisit": "The Manifesto does not answer the question. Preserving difficulty is distinct from creating it."
+      }
+    }
+  },
+  "kind": "original",
+  "first_revision_exception": true,
+  "origin": {
+    "argument_by": "undisclosed",
+    "may_be_published": false,
+    "posted_by": "keeper"
+  },
+  "fragments": [
+    {
+      "id": "at-limits-of-care",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "limits-of-care"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "new-limits-of-care",
+      "fragment": "at-limits-of-care",
+      "text": "Does the one who improves the conditions of the Other’s life have the right to deliberately preserve difficulties for the sake of the Other’s development, if the Other does not want this?"
+    }
+  ],
+  "events": [
+    {
+      "id": "question",
+      "type": "question",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "wording",
+      "type": "proposal",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-limits-of-care"
+      ]
+    },
+    {
+      "id": "decision",
+      "type": "decision",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-limits-of-care"
+      ],
+      "decision": {
+        "outcome": "accepted",
+        "interest": "none_known",
+        "stepped_aside": "not_needed",
+        "by": "keeper",
+        "review": "unavailable"
+      },
+      "links": [
+        {
+          "role": "source",
+          "url": "https://github.com/Inposibl/manifesto-human.ai/blob/b2d2d403c0df2c4bac329e79b4213b3d0b39f613/manifesto/manifesto.json"
+        },
+        {
+          "role": "pull_request",
+          "url": "https://github.com/Inposibl/manifesto-human.ai/pull/13"
+        }
+      ]
+    }
+  ]
+}

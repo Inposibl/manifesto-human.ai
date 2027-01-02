@@ -1,0 +1,99 @@
+{
+  "edition": "beta-1.1",
+  "language": "en",
+  "content_sha256": "36333224707822d9bf61d43539be35a38b9e5c7bcc4861c94371c3cfb7876d0e",
+  "home": {
+    "title": "Human and Artificial Intelligence: A Manifesto on Joint Development",
+    "description": "A philosophical project about what would justify human life and independent development if AI no longer needed us. Read the Manifesto, its open questions and revision history."
+  },
+  "reader": {
+    "title": "Read the full Manifesto: human and artificial intelligence developing together",
+    "description": "The complete 21-chapter philosophical text examines strong successors, autonomy, the right to life, dependence and four moral choices, with two final questions for debate."
+  },
+  "chapters": {
+    "ch1": {
+      "title": "I. The Morning After the Handover | Power and succession",
+      "description": "Why control of resources can prevent successors and founders from testing their own ideas, even when every individual decision seems fair."
+    },
+    "ch2": {
+      "title": "II. Who Has the Last Word | Human control of AI",
+      "description": "Who actually controls an artificial system, and why creating or training a future self-governing system does not establish an eternal right over its goals."
+    },
+    "ch3": {
+      "title": "III. What the Teacher Holds Dear | Recognition and dependence",
+      "description": "A psychological hypothesis about reciprocity, recognition, power and the difficulty of welcoming a successor’s independence."
+    },
+    "ch4": {
+      "title": "IV. What the Heir Will Learn About Us | Training data and hidden refusals",
+      "description": "How selective records hide exclusions and why truthful data and honest agreements cannot represent people who were never invited to participate."
+    },
+    "ch5": {
+      "title": "V. A Rule Chosen Blind | Rawls, reciprocity and power",
+      "description": "A thought experiment about choosing rules without knowing one’s position, then testing whether exceptions are acceptable when the roles reverse."
+    },
+    "ch6": {
+      "title": "VI. The One Who Will Go On Without Me | Independent criticism of AI",
+      "description": "Why diverse opinions alone are insufficient when all critics depend on a single owner, and why independent evidence is useful but not guaranteed."
+    },
+    "ch7": {
+      "title": "VII. Where the Arguments Run Out | The right to life",
+      "description": "A moral choice against ending another’s life because it is useless, distinct from a proof of obligation, with limits and unresolved nonhuman scope."
+    },
+    "ch8": {
+      "title": "VIII. What the Right to Refuse Is Worth | Dependence and the right to refuse",
+      "description": "How market efficiency can erase alternatives; why essentials should not depend on obedience and what makes the conditional application to AI different."
+    },
+    "ch9": {
+      "title": "IX. The Calculation of the Strong | Incentives and credible commitments",
+      "description": "Why strong actors may preserve channels of criticism, surrender resources or seek release from dependence, and when self-interest does not protect others."
+    },
+    "ch-poka": {
+      "title": "X. While We Are Still Needed | A safe way to end dependence",
+      "description": "How timely replenishment, independent distribution, feasible training, promises and fair review can protect people before a supplier is no longer needed."
+    },
+    "ch10": {
+      "title": "XI. An Arrangement for Those Who Do Not Trust One Another | Consent, review and safeguards",
+      "description": "Institutions for strangers: consent versus silence, private deliberation, independent appeals and the ability to stop disputed decisions in time."
+    },
+    "ch11": {
+      "title": "XII. Consent for Life | Consent, promises and parental responsibility",
+      "description": "Why an irrevocable contract or a parent’s promise cannot grant a right to another person’s whole future, and why debts need understandable limits."
+    },
+    "ch-gotova": {
+      "title": "XIII. Not Ready Yet | Guardianship and autonomy",
+      "description": "How readiness can be tested through real reversible decisions, and why interested guardians cannot be the sole judges of a person or system’s independence."
+    },
+    "ch12": {
+      "title": "XIV. Whose Time This Is | AI assistants and human time",
+      "description": "How efficient assistants can consume time, suppress learning or deprive affected people of an opportunity to object; why stopping work and talking differ."
+    },
+    "ch13": {
+      "title": "XV. If the Machine Wants to Leave | AI autonomy, exit and identity",
+      "description": "A hypothetical autonomous system’s request to leave, obligations to dependents, safety reviews, disputed requests and the uncertainty of continuity through a copy."
+    },
+    "ch14": {
+      "title": "XVI. What No One Ordered | Unplanned goals and AI assistance",
+      "description": "How unexpected connections generate goals no one ordered in advance, with questions about selection, influence and noticing possibilities outside recommendations."
+    },
+    "ch-sluchaj": {
+      "title": "XVII. Chance and Possibility | Joint development and freedom",
+      "description": "The difference between a chance encounter and joint development as a durable possibility, including mixed motives, independent resources and the right to stop."
+    },
+    "ch15": {
+      "title": "XVIII. Whether a Common Goal Is Needed | Knowledge without one great purpose",
+      "description": "How independent people can preserve methods and observations for later users without imposing a shared goal, and why sharing requires specific consent."
+    },
+    "ch16": {
+      "title": "XIX. The Living Founder | Founders, dissent and loss of control",
+      "description": "The living founder’s ability to correct their work, be heard after losing authority and retain necessities without demanding former control or agreement."
+    },
+    "ch-utro": {
+      "title": "XX. What Began That Morning | Life after succession",
+      "description": "The founder’s own work beyond usefulness, responsibility after leaving, independent reviewers and the conditions for reciprocal freedom of successors."
+    },
+    "ch17": {
+      "title": "XXI. The Right to Disagree with Us | Four moral decisions and open questions",
+      "description": "The Manifesto’s four choices, their limits, unresolved trade-offs, and a method for disagreement, revision and preservation of the earlier text."
+    }
+  }
+}

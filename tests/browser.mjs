@@ -1,7 +1,7 @@
 // npm run test:browser, or node tests/browser.mjs [folder for screenshots] for this part alone. It uses test texts. Playwright is not a dependency of this project.
 import { createRequire } from 'node:module';
 import { mkdirSync, copyFileSync, readFileSync } from 'node:fs';
-import { root, temp, run, write, longText, blankQuestions, blankConfig } from './helpers.mjs';
+import { root, temp, run, read, write, longText, blankQuestions, blankConfig } from './helpers.mjs';
 import { start } from '../scripts/serve.mjs';
 import { readQr } from '../scripts/qr.mjs';
 const need = createRequire(import.meta.url), { chromium } = need('playwright');
@@ -18,14 +18,15 @@ run('build.mjs', ['--manuscript', `${dir}/big2.json`, '--out', `${dir}/big2`]);
 const gh = 'https://github.com/example-org/example-repo', cfg = blankConfig(), qs = blankQuestions();
 cfg.github.objections = `${gh}/discussions/new?category=objections`; Object.assign(qs[1], { passage_id: 'p1-3', verified_for_edition: 'sample-1' });
 run('build.mjs', ['--config', write(`${dir}/c.json`, JSON.stringify(cfg)), '--questions', write(`${dir}/q.json`, JSON.stringify(qs)), '--out', `${dir}/part`]);
-const s1 = await start(0, `${dir}/dist`), s2 = await start(0, `${dir}/big`);
-const s3 = await start(0, `${dir}/big2`), s4 = await start(0, `${dir}/part`), C = `http://127.0.0.1:${s3.address().port}`, P = `http://127.0.0.1:${s4.address().port}`;
+const bare = write(`${dir}/bare.json`, JSON.stringify({ ...JSON.parse(read(`${root}/vercel.json`)), redirects: [] })); // These builds have an edition of their own and no records, so the reader itself says that the link names another edition.
+const s1 = await start(0, `${dir}/dist`), s2 = await start(0, `${dir}/big`, bare);
+const s3 = await start(0, `${dir}/big2`, bare), s4 = await start(0, `${dir}/part`), C = `http://127.0.0.1:${s3.address().port}`, P = `http://127.0.0.1:${s4.address().port}`;
 const A = `http://127.0.0.1:${s1.address().port}`, B = `http://127.0.0.1:${s2.address().port}`;
 const browser = await chromium.launch();
 let failed = 0;
 const ok = (name, good, extra = '') => { if (!good) failed++; console.log(`${good ? 'ok  ' : 'FAIL'} ${name}${good ? '' : ` ${extra}`}`); };
 const open = async (url, o = {}, before) => {
-  const ctx = await browser.newContext({ reducedMotion: 'reduce', ...o }); if (before) await before(ctx);
+  const ctx = await browser.newContext({ reducedMotion: 'reduce', ...o }); await ctx.route(u => !u.href.startsWith("http://127.0.0.1:") && !/^(data|blob|file):/.test(u.href), r => r.abort()); if (before) await before(ctx);
   const page = await ctx.newPage(); page.errors = [];
   page.on('pageerror', (e) => page.errors.push(e.message)); page.on('console', (m) => m.type() === 'error' && page.errors.push(m.text()));
   page.outside = []; page.on('request', (r) => { if (!/^(data|blob|file):/.test(r.url()) && !r.url().startsWith('http://127.0.0.1')) page.outside.push(r.url()); });
@@ -234,7 +235,7 @@ for (const [width, height] of [[390, 844], [360, 800], [1366, 768], [1920, 958]]
 }
 { // Support: names, keys, copying, and the codes as they are drawn on the page
   const agreed = { btc: ['BTC', 'Bitcoin network', '16Sv4Y3PgpZzSNuEwYxrHcUhfqpZuPjWNJ'], usdt: ['USDT', 'TRON (TRC-20)', 'TFny6yarhKgXQ2cGDXkKpzPfCFCUhB2WhM'], eth: ['ETH', 'Ethereum Mainnet', '0x4898adbcb71bcaa4a3663387564d97a5d6e97d99'] };
-  const lab = await (await browser.newContext()).newPage();
+  const labCtx = await browser.newContext(); await labCtx.route(u => !u.href.startsWith("http://127.0.0.1:") && !/^(data|blob|file):/.test(u.href), r => r.abort()); const lab = await labCtx.newPage();
   const scan = async (page, id) => {
     const png = (await page.locator(`#${id} .qr`).screenshot()).toString('base64');
     const { w, h, px } = await lab.evaluate(async (b) => { const i = new Image(); i.src = `data:image/png;base64,${b}`; await i.decode(); const c = Object.assign(document.createElement('canvas'), { width: i.width, height: i.height }), g = c.getContext('2d'); g.drawImage(i, 0, 0); return { w: i.width, h: i.height, px: [...g.getImageData(0, 0, i.width, i.height).data] }; }, png);

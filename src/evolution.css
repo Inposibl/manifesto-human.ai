@@ -1,0 +1,32 @@
+/* Evolution of the Manifesto. Uses the colours, fonts and widths of style.css. */
+/* With enlarged text the room around a label shrinks with the screen, the label itself never does. A word longer than the line goes on below. */
+.btn{padding-inline:max(.35rem,min(1.25rem,5.6vw,28vw - 5rem));gap:max(.3em,min(.9em,4.2vw,28vw - 5rem));hyphens:auto;max-width:100%;min-width:0;overflow-wrap:anywhere}.foot>*,.facts li{min-width:0;overflow-wrap:anywhere}
+.doc h1.long{font-size:clamp(1.9rem,3.8vw,2.9rem)}
+.doc .facts{padding:0;margin:1.2rem 0 0}.doc .facts li{margin:0}
+.doc .records,.doc .dates,.doc .byplace{list-style:none;padding:0;margin:0}
+.records>li,.byplace>li{border-top:1px solid var(--rule);padding:.8rem 0}.doc .records>li,.doc .byplace>li{margin:0}
+.records h4{margin:0;font-size:1.15rem;font-weight:600;line-height:1.35}.records p{margin:.3rem 0 0;color:var(--soft)}.records strong{color:var(--fg)}
+.doc .byplace ul{margin:.3rem 0 0}
+.dates>li{border-top:1px solid var(--rule);padding:.7rem 0}.doc .dates>li{margin:0}.dates>li:target,.byplace>li:target,.decision:target,.fragment:target{background:var(--panel);box-shadow:0 0 0 .6rem var(--panel)}
+time{white-space:nowrap;direction:ltr;unicode-bidi:isolate}
+[dir=rtl] .doc :is(.facts,.records,.dates,.byplace){padding-right:0}
+.pid{unicode-bidi:isolate}
+.filters{display:grid;gap:.75rem 1.25rem;margin:1rem 0 0}.filters label{display:block;margin-bottom:.3rem;color:var(--soft)}.filters div{min-width:0}
+.filters .shown{margin:0;min-height:2.75rem;display:flex;flex-wrap:wrap;align-items:center;gap:0 1.25rem}
+@media(min-width:700px){.filters{grid-template-columns:repeat(3,minmax(0,1fr))}.filters .shown{grid-column:1/-1}}
+.result{border-inline-start:2px solid var(--accent);padding-inline-start:1.25rem;margin-top:1.5rem}.doc .result .lead{margin:0}.result p{margin:.4rem 0}
+.doc blockquote{margin:1rem 0;padding-inline-start:1rem;border-inline-start:2px solid var(--accent);font:400 1.125rem/1.6 "Source Serif 4",Georgia,serif;overflow-wrap:anywhere}.doc blockquote p{margin:0}
+.fields{margin:1rem 0;border-top:1px solid var(--rule)}.fields>div{display:grid;gap:.15rem 1.5rem;padding:.7rem 0;border-bottom:1px solid var(--rule)}
+.fields dt{color:var(--soft)}.fields dd{margin:0;min-width:0;overflow-wrap:anywhere}.fields dd p{margin:0 0 .6rem}.fields dd>:last-child{margin-bottom:0}.fields dd ul{margin:0}
+@media(min-width:700px){.fields>div{grid-template-columns:13rem minmax(0,1fr)}}
+.compare{display:grid;gap:1.25rem 2rem}.compare figure{margin:0;min-width:0}.compare blockquote{margin:.4rem 0 0}.compare figcaption{font-size:1rem}
+@media(min-width:900px){.doc .compare{grid-template-columns:repeat(2,minmax(0,1fr))}.doc #comparison,.doc #comparison>.compare,.doc #comparison details{max-width:60rem}}
+.differs{font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}
+.decision{margin-top:1.5rem}.decision+.decision{margin-top:2.5rem}
+.plainlist .note{overflow-wrap:anywhere}
+.doc details summary{padding:.5rem 0}
+.langs>.lacking,.langs li>.lacking{color:var(--soft);padding:.6rem .2rem}.langs li>.lacking{padding:.6rem 1.1rem}
+.archive .box{font:400 1rem/1.5 Figtree,system-ui,sans-serif;margin:1.5rem 0 2.5rem}.archive .acts{position:static;width:auto;padding:0}
+@media print{.compare{grid-template-columns:1fr}.filters{display:none!important}}
+.meta[data-retired]{margin:0 0 .75rem}
+.acts a[href*="/evolution"]{text-decoration:underline;text-decoration-color:var(--accent)}

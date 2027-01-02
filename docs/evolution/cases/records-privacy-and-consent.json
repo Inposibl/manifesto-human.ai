@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "records-privacy-and-consent",
+  "text": {
+    "title": "Records, privacy and specific consent",
+    "origin": "The keeper authorized the first editorial revision of the published English beta-1.0 before public discussion. This record describes the change, not a public discussion or a vote.",
+    "objection": "Counting time spent helping could be interpreted as a compulsory detailed journal. Asking about sharing personal records is not the same as obtaining informed consent.",
+    "answer": "Keep the aggregate optional and under the person’s control; separate dispute evidence; share personal data only with specific informed consent that has not been withdrawn.",
+    "still_open": "The safest balance between evidence and privacy depends on the case.",
+    "events": {
+      "question": {
+        "summary": "Counting time spent helping could be interpreted as a compulsory detailed journal. Asking about sharing personal records is not the same as obtaining informed consent."
+      },
+      "wording": {
+        "summary": "Keep the aggregate optional and under the person’s control; separate dispute evidence; share personal data only with specific informed consent that has not been withdrawn."
+      },
+      "decision": {
+        "summary": "Keeper’s editorial decision",
+        "subject": "Records, privacy and specific consent",
+        "options": [
+          "Keep the earlier wording",
+          "Use the exact final wording in the new edition"
+        ],
+        "reasons": "Keep the aggregate optional and under the person’s control; separate dispute evidence; share personal data only with specific informed consent that has not been withdrawn.",
+        "objections": "The safest balance between evidence and privacy depends on the case.",
+        "revisit": "The safest balance between evidence and privacy depends on the case."
+      }
+    }
+  },
+  "kind": "original",
+  "first_revision_exception": true,
+  "origin": {
+    "argument_by": "undisclosed",
+    "may_be_published": false,
+    "posted_by": "keeper"
+  },
+  "fragments": [
+    {
+      "id": "at-p12-8",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p12-8"
+    },
+    {
+      "id": "at-p15-5",
+      "language": "en",
+      "edition": "beta-1.0",
+      "paragraph": "p15-5"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "new-p12-8",
+      "fragment": "at-p12-8",
+      "text": "Help has another side too, one that the person being helped may not think of. Those who help put off their own work each time. Each concession is small and is made voluntarily. And twenty years later it turns out that a whole life has gone into the plans of others, and no day can be found on which they agreed to this. It is not the first time we have met with an outcome that no one chose. This is how my neighbor and I were left without our workshops, and this is how, one concession after another, the man in charge gave up everything he had wanted to keep. Each person sees the step immediately ahead, and no one sees what the steps add up to. Help can come from someone who is able to show the sum while it is still possible to act differently. An artificial assistant is better suited to this than many. At a person’s request it can say how much time over the year has gone into the affairs of others and what has had to be put off. For this it is not always necessary to keep a record of whom that person helped and when. What to count and whom to show the total is for the person to decide, and they must not be refused help because they have not opened their records. Confirmation in case of a dispute is kept separately, and a list of those who refused is of no use here either."
+    },
+    {
+      "id": "new-p15-5",
+      "fragment": "at-p15-5",
+      "text": "Someone pays for a gift like this, and it is easiest of all to pay with what belongs to others. I can give up my own night at the telescope without asking anyone. It is a different matter with records, if they contain information about people who gave permission to use it for one study only. To ask these people is not enough. Information about them may be given away only if they agree to precisely this, know to whom it is going and what for, and have not taken their consent back. A common undertaking does not give the two of them the right to dispose of someone else’s private life. So sometimes all the outsider will get is a way to make a measurement of his own, and this is no small thing either, because before that he did not know how to make it."
+    }
+  ],
+  "events": [
+    {
+      "id": "question",
+      "type": "question",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "wording",
+      "type": "proposal",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p12-8",
+        "new-p15-5"
+      ]
+    },
+    {
+      "id": "decision",
+      "type": "decision",
+      "date": "2027-01-02",
+      "proposals": [
+        "new-p12-8",
+        "new-p15-5"
+      ],
+      "decision": {
+        "outcome": "accepted",
+        "interest": "none_known",
+        "stepped_aside": "not_needed",
+        "by": "keeper",
+        "review": "unavailable"
+      },
+      "links": [
+        {
+          "role": "source",
+          "url": "https://github.com/Inposibl/manifesto-human.ai/blob/b2d2d403c0df2c4bac329e79b4213b3d0b39f613/manifesto/manifesto.json"
+        },
+        {
+          "role": "pull_request",
+          "url": "https://github.com/Inposibl/manifesto-human.ai/pull/13"
+        }
+      ]
+    }
+  ]
+}

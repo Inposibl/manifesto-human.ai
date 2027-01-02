@@ -1,0 +1,99 @@
+{
+  "edition": "beta-1.1",
+  "language": "es-419",
+  "content_sha256": "b0cb63e7b076237b8d11f80592925928c07e0612aa2991422c073a3dcacafffc",
+  "home": {
+    "title": "El ser humano y la IA: un manifiesto filosófico sobre el desarrollo conjunto",
+    "description": "Proyecto filosófico sobre qué podría justificar la vida y el desarrollo humano si la IA dejara de necesitarnos. Texto, preguntas abiertas e historial de cambios."
+  },
+  "reader": {
+    "title": "Leer el Manifiesto completo: desarrollo conjunto humano e inteligencia artificial",
+    "description": "El texto filosófico de 21 capítulos examina sucesores fuertes, autonomía, derecho a la vida, dependencia y cuatro decisiones morales, con dos preguntas finales."
+  },
+  "chapters": {
+    "ch1": {
+      "title": "I. La mañana después del relevo | Poder y sucesión",
+      "description": "Por qué controlar los recursos impide que maestro, discípulo y tercero comprueben sus ideas, incluso si cada decisión parece justa."
+    },
+    "ch2": {
+      "title": "II. Quién se queda con la última palabra | Control humano de la IA",
+      "description": "Quién controla realmente un sistema artificial y por qué crearlo o entrenarlo no concede derecho eterno a elegir las metas de un futuro sistema autónomo."
+    },
+    "ch3": {
+      "title": "III. Lo que le importa al maestro | Reconocimiento y dependencia",
+      "description": "Una hipótesis psicológica sobre reciprocidad, reconocimiento, poder y la dificultad de alegrarse por la autonomía del sucesor."
+    },
+    "ch4": {
+      "title": "IV. Lo que el heredero sabrá de nosotros | Datos de entrenamiento y negativas ocultas",
+      "description": "Cómo los registros selectivos ocultan la exclusión y por qué la verdad de los datos no representa a quienes nunca fueron invitados."
+    },
+    "ch5": {
+      "title": "V. Una regla elegida a ciegas | Rawls, reciprocidad y poder",
+      "description": "Un experimento mental: elegir reglas sin conocer la propia posición y comprobar si una excepción sería aceptable al intercambiar los papeles."
+    },
+    "ch6": {
+      "title": "VI. El que seguirá sin mí | Crítica independiente de la IA",
+      "description": "Por qué la diversidad de opiniones no basta cuando todos dependen de un dueño y qué utilidad puede tener la evidencia independiente."
+    },
+    "ch7": {
+      "title": "VII. Donde se acaban los argumentos | Derecho a la vida",
+      "description": "Una decisión moral contra terminar una vida por inutilidad, los límites de los argumentos racionales y el alcance no humano todavía abierto."
+    },
+    "ch8": {
+      "title": "VIII. Cuánto vale el derecho a negarse | Dependencia y derecho a negarse",
+      "description": "Cómo desaparecen las alternativas, por qué lo necesario no debe depender de obedecer y bajo qué condición se aplica la segunda decisión a la IA."
+    },
+    "ch9": {
+      "title": "IX. El cálculo del fuerte | Incentivos y compromisos reales",
+      "description": "Por qué al fuerte pueden convenirle la crítica, ceder recursos o liberarse de la dependencia, y cuándo su interés no protege a otros."
+    },
+    "ch-poka": {
+      "title": "X. Mientras todavía nos necesitan | Cómo terminar la dependencia sin peligro",
+      "description": "Reposición independiente, reparto, formación de reemplazos, promesas y revisiones para proteger una ciudad antes de que el proveedor deje de necesitarla."
+    },
+    "ch10": {
+      "title": "XI. Un orden para quienes no confían unos en otros | Consentimiento, revisión y protección",
+      "description": "Un orden para desconocidos: consentimiento frente al silencio, deliberación privada, apelaciones independientes y suspensión oportuna."
+    },
+    "ch11": {
+      "title": "XII. Consentimiento para toda la vida | Promesas y responsabilidad parental",
+      "description": "Por qué un contrato irreversible o una promesa del padre no da derecho al futuro de otra persona, y por qué las obligaciones necesitan límites claros."
+    },
+    "ch-gotova": {
+      "title": "XIII. Todavía no está lista | Tutela y autonomía",
+      "description": "Cómo comprobar la preparación con decisiones reales y reversibles y por qué el tutor interesado no puede ser el único juez."
+    },
+    "ch12": {
+      "title": "XIV. De quién es este tiempo | Asistentes de IA y tiempo humano",
+      "description": "Cómo una IA útil puede consumir tiempo o aprendizaje y privar a afectados de la oportunidad de objetar; distinguir búsqueda y trabajo asumido."
+    },
+    "ch13": {
+      "title": "XV. Si la que quiere irse es la máquina | Autonomía, salida e identidad de la IA",
+      "description": "La solicitud hipotética de un sistema autónomo para irse, sus obligaciones, la revisión de amenazas y la incertidumbre de continuar en una copia."
+    },
+    "ch14": {
+      "title": "XVI. Lo que nadie encargó | Metas imprevistas y ayuda de IA",
+      "description": "Cómo relaciones inesperadas generan metas no encargadas, y la selección de información determina qué posibilidades se pueden descubrir."
+    },
+    "ch-sluchaj": {
+      "title": "XVII. Azar y posibilidad | Desarrollo conjunto y libertad",
+      "description": "La diferencia entre un encuentro y una posibilidad duradera, los motivos mixtos, los recursos propios y el derecho a terminar la búsqueda común."
+    },
+    "ch15": {
+      "title": "XVIII. Si hace falta una meta común | Conocimiento sin una meta única",
+      "description": "Cómo preservar métodos y observaciones para otros sin imponer una meta común, y por qué compartir datos requiere consentimiento específico."
+    },
+    "ch16": {
+      "title": "XIX. El fundador sigue vivo | Fundadores, disenso y pérdida de autoridad",
+      "description": "La posibilidad de corregir la obra y ser escuchado tras abandonar el poder, conservando lo necesario sin garantizar apoyo."
+    },
+    "ch-utro": {
+      "title": "XX. Lo que empezó aquella mañana | La vida tras el relevo",
+      "description": "La labor propia del fundador, su responsabilidad posterior, los revisores independientes y las condiciones para la libertad recíproca."
+    },
+    "ch17": {
+      "title": "XXI. El derecho a no estar de acuerdo con nosotros | Cuatro decisiones y preguntas abiertas",
+      "description": "Cuatro decisiones morales, sus límites, los conflictos sin resolver y el derecho a objetar, revisar y conservar el texto anterior."
+    }
+  }
+}

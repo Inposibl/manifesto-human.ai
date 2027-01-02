@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "irreversibility-and-revising-decisions",
+  "text": {
+    "title": "Deseos divergentes y decisiones irreversibles",
+    "origin": "El responsable autorizó la primera revisión editorial de la beta-1.0 inglesa publicada antes de una discusión pública. Este registro describe el cambio, no una discusión ni una votación pública.",
+    "objection": "El conflicto entre elecciones individuales y continuidad humana se presentaba como una contradicción. Se afirmaba ampliamente que no quedaría nadie para objetar.",
+    "answer": "Separar deseos y contradicción lógica, rechazar la reproducción forzada y explicar la irreversibilidad concreta de privar a alguien de su voz al quitarle la vida.",
+    "still_open": "La primera decisión sigue siendo una elección moral; su alcance no humano sigue abierto.",
+    "events": {
+      "question": {
+        "summary": "El conflicto entre elecciones individuales y continuidad humana se presentaba como una contradicción. Se afirmaba ampliamente que no quedaría nadie para objetar."
+      },
+      "wording": {
+        "summary": "Separar deseos y contradicción lógica, rechazar la reproducción forzada y explicar la irreversibilidad concreta de privar a alguien de su voz al quitarle la vida."
+      },
+      "decision": {
+        "summary": "Decisión editorial del responsable",
+        "subject": "Deseos divergentes y decisiones irreversibles",
+        "options": [
+          "Mantener la formulación anterior",
+          "Adoptar la formulación final exacta"
+        ],
+        "reasons": "Separar deseos y contradicción lógica, rechazar la reproducción forzada y explicar la irreversibilidad concreta de privar a alguien de su voz al quitarle la vida.",
+        "objections": "La primera decisión sigue siendo una elección moral; su alcance no humano sigue abierto.",
+        "revisit": "La primera decisión sigue siendo una elección moral; su alcance no humano sigue abierto."
+      }
+    }
+  }
+}

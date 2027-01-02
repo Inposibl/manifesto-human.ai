@@ -1,0 +1,86 @@
+{
+  "tag": "zh-Hant-TW",
+  "name": "繁體中文（台灣）",
+  "short": "繁體",
+  "prefix": "/zh-hant-tw",
+  "hreflang": "zh-Hant-TW",
+  "dir": "ltr",
+  "numbers": "zh-Hant-TW",
+  "word_count": "segments",
+  "availability": "approved",
+  "dictionary": [
+    "interface.json",
+    "prompts.json",
+    "messages.json",
+    "documents.json",
+    "book.json",
+    "evolution.json"
+  ],
+  "extends": null,
+  "book": "manifesto.json",
+  "questions": "questions.json",
+  "documents": {
+    "RIGHTS.md": "documents/RIGHTS.md",
+    "CONTRIBUTING.md": "documents/CONTRIBUTING.md",
+    "GOVERNANCE.md": "documents/GOVERNANCE.md",
+    "CONTRIBUTORS.md": "documents/CONTRIBUTORS.md",
+    "docs/CREATION.md": "documents/docs/CREATION.md",
+    "docs/DECISION_TEMPLATE.md": "documents/docs/DECISION_TEMPLATE.md",
+    "docs/DEPENDENCIES.md": "documents/docs/DEPENDENCIES.md"
+  },
+  "signature": "某人，無處",
+  "social_card": "social-card.png",
+  "fonts": [],
+  "downloads": {
+    "html": "manifesto-zh-hant-tw.html",
+    "markdown": "manifesto-zh-hant-tw.md"
+  },
+  "import": {
+    "contents": "目錄",
+    "back": "回到目錄",
+    "part_separator": "　",
+    "months": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "date": "{year}年{month}月{day}日"
+  },
+  "licences": [
+    {
+      "scope": "code",
+      "files": [
+        "locales/zh-Hant-TW/language.json",
+        "locales/zh-Hant-TW/release.json",
+        "locales/zh-Hant-TW/interface.json",
+        "locales/zh-Hant-TW/prompts.json",
+        "locales/zh-Hant-TW/messages.json",
+        "locales/zh-Hant-TW/documents.json",
+        "locales/zh-Hant-TW/book.json",
+        "locales/zh-Hant-TW/evolution.json",
+        "locales/zh-Hant-TW/social-card.png"
+      ]
+    },
+    {
+      "scope": "text",
+      "files": [
+        "locales/zh-Hant-TW/manifesto.json",
+        "locales/zh-Hant-TW/questions.json",
+        "locales/zh-Hant-TW/documents/",
+        "locales/zh-Hant-TW/evolution/",
+        "locales/zh-Hant-TW/search-copy.json",
+        "locales/zh-Hant-TW/README.md"
+      ]
+    }
+  ],
+  "release": "release.json"
+}

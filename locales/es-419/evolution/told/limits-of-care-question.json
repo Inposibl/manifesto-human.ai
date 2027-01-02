@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "limits-of-care-question",
+  "text": {
+    "title": "Reformulación de la pregunta sobre los límites del cuidado",
+    "origin": "El responsable autorizó la primera revisión editorial de la beta-1.0 inglesa publicada antes de una discusión pública. Este registro describe el cambio, no una discusión ni una votación pública.",
+    "objection": "La pregunta anterior suponía condiciones perfectas e imperfectas a la vez y limitaba el caso a quien las había creado.",
+    "answer": "Preguntar si quien mejora las condiciones de vida del Otro puede conservar deliberadamente dificultades para su desarrollo cuando el Otro no lo quiere. La primera pregunta no cambia; se conserva la discusión histórica.",
+    "still_open": "El texto no responde la pregunta. Conservar dificultades no es crearlas.",
+    "events": {
+      "question": {
+        "summary": "La pregunta anterior suponía condiciones perfectas e imperfectas a la vez y limitaba el caso a quien las había creado."
+      },
+      "wording": {
+        "summary": "Preguntar si quien mejora las condiciones de vida del Otro puede conservar deliberadamente dificultades para su desarrollo cuando el Otro no lo quiere. La primera pregunta no cambia; se conserva la discusión histórica."
+      },
+      "decision": {
+        "summary": "Decisión editorial del responsable",
+        "subject": "Reformulación de la pregunta sobre los límites del cuidado",
+        "options": [
+          "Mantener la formulación anterior",
+          "Adoptar la formulación final exacta"
+        ],
+        "reasons": "Preguntar si quien mejora las condiciones de vida del Otro puede conservar deliberadamente dificultades para su desarrollo cuando el Otro no lo quiere. La primera pregunta no cambia; se conserva la discusión histórica.",
+        "objections": "El texto no responde la pregunta. Conservar dificultades no es crearlas.",
+        "revisit": "El texto no responde la pregunta. Conservar dificultades no es crearlas."
+      }
+    }
+  }
+}
